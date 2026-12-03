@@ -39,9 +39,10 @@ LANGUAGES = {
         "privacy": "Privacy policy",
         "terms": "Terms of use",
         "home": "Home",
-        "faq": "Questions",
+        "faq": "FAQ",
         "faq_title": "Questions and answers",
         "contact": "Contact",
+        "play": "Google Play",
         "footer": "General advice on training, sleep and food. Not a medical device. "
         "This site has no cookies and no analytics.",
         "skip": "Skip to content",
@@ -53,9 +54,10 @@ LANGUAGES = {
         "privacy": "Integritetspolicy",
         "terms": "Användarvillkor",
         "home": "Start",
-        "faq": "Frågor",
+        "faq": "FAQ",
         "faq_title": "Frågor och svar",
         "contact": "Kontakt",
+        "play": "Google Play",
         "footer": "Allmänna råd om träning, sömn och kost. Inte en medicinteknisk produkt. "
         "Den här sidan har inga kakor och inga analysverktyg.",
         "skip": "Hoppa till innehållet",
@@ -72,6 +74,7 @@ PAGES = {
 }
 
 CONTACT = "novila@joeldenke.se"
+PLAY = "https://play.google.com/store/apps/details?id=se.novila"
 
 DOCUMENTS = {"privacy": ROOT / "docs" / "privacy-policy.md", "terms": ROOT / "docs" / "terms-of-use.md"}
 
@@ -184,6 +187,8 @@ def render(page, lang, title, description, body):
         "faq": PAGES["faq"][lang],
         "faq_label": strings["faq"],
         "contact": CONTACT,
+        "play_url": f"{PLAY}&amp;hl={lang}",
+        "play_label": strings["play"],
         "contact_label": strings["contact"],
         "footer": html.escape(strings["footer"]),
         "skip": strings["skip"],
