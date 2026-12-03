@@ -54,7 +54,7 @@ LANGUAGES = {
         "privacy": "Integritetspolicy",
         "terms": "Användarvillkor",
         "home": "Start",
-        "faq": "Frågor",
+        "faq": "FAQ",
         "faq_title": "Frågor och svar",
         "contact": "Kontakt",
         "play": "Google Play",
