@@ -6,8 +6,8 @@ en vanlig webbsida, inte en PDF): `tools/site/build_site.py` gör `https://novil
 sidan i webbläsaren på appens språk (`privacy_url` i `:feature:settings`). Texten finns alltså bara här: ändra den
 och datumet när appen ändrar vad den hanterar. Se `docs/play-console.md` för hur adressen publiceras.
 
-<!-- [jurist] Rättslig grund i *Why Novila may handle it* / *Varför Novila får hantera det* och testaranmälan i
-*If you were a tester* / *Om du var testare*: låt en jurist läsa formuleringen, och om utvecklaren alls är
+<!-- [jurist] Rättslig grund i *Why Novila may handle it* / *Varför Novila får hantera det*: låt en
+jurist läsa formuleringen, och om utvecklaren alls är
 personuppgiftsansvarig för data som bara finns på telefonen (docs/data-protection.md). Kommentaren står här, före
 första ---, eftersom webbplatsens byggskript inte publicerar den här delen och stoppar på HTML i avsnitten. -->
 
@@ -126,7 +126,7 @@ in Health Connect.
 
 What you log is kept on the phone until you change or delete it, use *Delete all data* or uninstall Novila. The days
 of your period and your symptoms are deleted when you turn off *Follow your cycle*. The copy of what was read from
-Health Connect is replaced at every read and removed when access is turned off or you delete your data. A tester's email address is deleted when the test is over.
+Health Connect is replaced at every read and removed when access is turned off or you delete your data.
 
 ### Why Novila may handle it
 
@@ -163,17 +163,6 @@ Novila is made for adults and is not directed at children. Where a law makes Goo
 (California and Brazil, from 2027), Novila asks Google Play for it each time it opens. If Google Play says you are
 under 18, Novila shows only that it is made for adults. The age range is never saved or sent anywhere, and where no
 such law applies, Novila asks nothing.
-
-### If you were a tester
-
-Before Novila was on Google Play, you could sign up to test it with a button on novila.app. Sign-up is closed now that
-Novila is on Google Play. The button opened a form in Google Forms, where you signed in with your Google account; the
-developer then got that account's email address and your answers. The address is used only to email you about the
-test, is shared with no one but Google Play's tester list, and is deleted when the test is over. Ask, and it is
-deleted sooner. Here the developer is responsible for your address, and the basis is the consent you gave when you
-sent the form, which you can withdraw at any time by asking. Google received your answers as the provider of Google
-Forms and Google Play and may process them in the United States, under the EU-US Data Privacy Framework, which Google
-is certified under. Google Forms follows [Google's privacy policy](https://policies.google.com/privacy).
 
 ### Who is behind Novila
 
@@ -304,7 +293,7 @@ hanteras i Health Connect.
 
 Det du loggar sparas i telefonen tills du ändrar eller raderar det, använder *Radera all data* eller avinstallerar
 Novila. Mensdagarna och symtomen raderas när du stänger av *Mens och träning*. Kopian av det som lästes från Health
-Connect ersätts vid varje läsning och tas bort när åtkomsten stängs av eller du raderar dina data. En testares e-postadress raderas när testet är slut.
+Connect ersätts vid varje läsning och tas bort när åtkomsten stängs av eller du raderar dina data.
 
 ### Varför Novila får hantera det
 
@@ -342,16 +331,6 @@ Novila är gjord för vuxna och riktar sig inte till barn. Där en lag gör att 
 (Kalifornien och Brasilien, från 2027) frågar Novila Google Play om den varje gång appen öppnas. Säger Google Play
 att du är under 18 visar Novila bara att appen är gjord för vuxna. Åldersgruppen sparas aldrig och skickas ingenstans,
 och där ingen sådan lag gäller frågar Novila ingenting.
-
-### Om du var testare
-
-Innan Novila fanns på Google Play kunde du anmäla dig som testare med en knapp på novila.app. Anmälan är stängd nu när
-Novila finns på Google Play. Knappen öppnade ett formulär i Google Formulär, där du loggade in med ditt Google-konto;
-utvecklaren fick då kontots e-postadress och dina svar. Adressen används bara för att mejla dig om testet, delas inte
-med någon utom testlistan i Google Play och raderas när testet är slut. Hör av dig, så raderas den tidigare. Här är
-utvecklaren ansvarig för din adress, och grunden är samtycket du gav när du skickade formuläret, som du när som helst
-kan ta tillbaka genom att höra av dig. Google tog emot dina svar som leverantör av Google Formulär och Google Play och
-kan behandla dem i USA, enligt EU-US Data Privacy Framework, som Google är certifierat under. Google Formulär följer [Googles integritetspolicy](https://policies.google.com/privacy?hl=sv).
 
 ### Vem som står bakom Novila
 
