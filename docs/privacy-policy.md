@@ -7,7 +7,7 @@ sidan i webbläsaren på appens språk (`privacy_url` i `:feature:settings`). Te
 och datumet när appen ändrar vad den hanterar. Se `docs/play-console.md` för hur adressen publiceras.
 
 <!-- [jurist] Rättslig grund i *Why Novila may handle it* / *Varför Novila får hantera det* och testaranmälan i
-*Becoming a tester* / *Bli testare*: låt en jurist läsa formuleringen, och om utvecklaren alls är
+*If you were a tester* / *Om du var testare*: låt en jurist läsa formuleringen, och om utvecklaren alls är
 personuppgiftsansvarig för data som bara finns på telefonen (docs/data-protection.md). Kommentaren står här, före
 första ---, eftersom webbplatsens byggskript inte publicerar den här delen och stoppar på HTML i avsnitten. -->
 
@@ -15,7 +15,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 23 November 2026*
+*Updated 3 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -74,6 +74,13 @@ week's sessions where you have time. It reads only when this week's busy events 
 plan is made: never their titles, places, guests or which calendar they are in, and all-day events and events marked
 free are skipped. Nothing from the calendar is saved, put in your copy or sent anywhere. Turn it off in the coach, or
 take back access in the phone's settings.
+
+### Bedtime mode
+
+On Android 15 and later you can turn on *Bedtime mode* in the sleep coach: a mode in your phone that dims
+notifications from your bedtime goal to your wake-up goal, and moves when you change them. For this you give Novila
+access to Do Not Disturb in the phone's settings. Novila uses it only to add, move and turn this one mode on and off;
+it reads no notifications and sends nothing. Turn it off in the coach or the phone's settings, or take back the access.
 
 ### Your alarm
 
@@ -157,16 +164,16 @@ Novila is made for adults and is not directed at children. Where a law makes Goo
 under 18, Novila shows only that it is made for adults. The age range is never saved or sent anywhere, and where no
 such law applies, Novila asks nothing.
 
-### Becoming a tester
+### If you were a tester
 
-Before Novila is on Google Play, you can sign up to test it with the button *Become a tester* on novila.app. It opens
-a form in Google Forms, where you sign in with your Google account; the developer then gets that account's email
-address and your answers. The address is used only to invite you to the test on Google Play and to email you about
-it, is shared with no one but Google Play's tester list, and is deleted when the test is over. Ask, and it is
-deleted sooner. Here the developer is responsible for your address, and the basis is your consent when you send the
-form, which you can withdraw at any time by asking. Google receives your answers as the provider of Google Forms and
-Google Play and may process them in the United States, under the EU-US Data Privacy Framework, which Google is
-certified under. Google Forms follows [Google's privacy policy](https://policies.google.com/privacy).
+Before Novila was on Google Play, you could sign up to test it with a button on novila.app. Sign-up is closed now that
+Novila is on Google Play. The button opened a form in Google Forms, where you signed in with your Google account; the
+developer then got that account's email address and your answers. The address is used only to email you about the
+test, is shared with no one but Google Play's tester list, and is deleted when the test is over. Ask, and it is
+deleted sooner. Here the developer is responsible for your address, and the basis is the consent you gave when you
+sent the form, which you can withdraw at any time by asking. Google received your answers as the provider of Google
+Forms and Google Play and may process them in the United States, under the EU-US Data Privacy Framework, which Google
+is certified under. Google Forms follows [Google's privacy policy](https://policies.google.com/privacy).
 
 ### Who is behind Novila
 
@@ -183,7 +190,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 23 november 2026*
+*Uppdaterad 3 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -245,6 +252,14 @@ pass där du har tid. Den läser bara när veckans upptagna händelser börjar o
 aldrig titel, plats, deltagare eller vilken kalender de ligger i, och heldagshändelser och händelser markerade som
 lediga hoppas över. Inget från kalendern sparas, kommer med i din kopia eller skickas någonstans. Stäng av det i
 coachen, eller ta tillbaka åtkomsten i telefonens inställningar.
+
+### Läggdagsläge
+
+På Android 15 och senare kan du slå på *Läggdagsläge* i sömncoachen: ett läge i telefonen som dämpar notiser från ditt
+läggtidsmål till ditt uppvakningsmål, och flyttar med när du ändrar dem. För det ger du Novila åtkomst till Stör ej i
+telefonens inställningar. Novila använder den bara för att lägga till, flytta och slå på och av just det här läget;
+den läser inga notiser och skickar inget. Stäng av det i coachen eller telefonens inställningar, eller ta tillbaka
+åtkomsten.
 
 ### Din väckarklocka
 
@@ -328,15 +343,15 @@ Novila är gjord för vuxna och riktar sig inte till barn. Där en lag gör att 
 att du är under 18 visar Novila bara att appen är gjord för vuxna. Åldersgruppen sparas aldrig och skickas ingenstans,
 och där ingen sådan lag gäller frågar Novila ingenting.
 
-### Bli testare
+### Om du var testare
 
-Innan Novila finns på Google Play kan du anmäla dig som testare med knappen *Bli testare* på novila.app. Den öppnar
-ett formulär i Google Formulär, där du loggar in med ditt Google-konto; utvecklaren får då kontots e-postadress och
-dina svar. Adressen används bara för att bjuda in dig till testet på Google Play och mejla dig om det, delas inte med
-någon utom testlistan i Google Play och raderas när testet är slut. Hör av dig, så raderas den tidigare. Här är
-utvecklaren ansvarig för din adress, och grunden är ditt samtycke när du skickar formuläret, som du när som helst kan
-ta tillbaka genom att höra av dig. Google tar emot dina svar som leverantör av Google Formulär och Google Play och kan
-behandla dem i USA, enligt EU-US Data Privacy Framework, som Google är certifierat under. Google Formulär följer [Googles integritetspolicy](https://policies.google.com/privacy?hl=sv).
+Innan Novila fanns på Google Play kunde du anmäla dig som testare med en knapp på novila.app. Anmälan är stängd nu när
+Novila finns på Google Play. Knappen öppnade ett formulär i Google Formulär, där du loggade in med ditt Google-konto;
+utvecklaren fick då kontots e-postadress och dina svar. Adressen används bara för att mejla dig om testet, delas inte
+med någon utom testlistan i Google Play och raderas när testet är slut. Hör av dig, så raderas den tidigare. Här är
+utvecklaren ansvarig för din adress, och grunden är samtycket du gav när du skickade formuläret, som du när som helst
+kan ta tillbaka genom att höra av dig. Google tog emot dina svar som leverantör av Google Formulär och Google Play och
+kan behandla dem i USA, enligt EU-US Data Privacy Framework, som Google är certifierat under. Google Formulär följer [Googles integritetspolicy](https://policies.google.com/privacy?hl=sv).
 
 ### Vem som står bakom Novila
 
