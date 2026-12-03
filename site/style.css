@@ -411,13 +411,13 @@ html[data-light] .horizon {
   font-size: 0.9375rem;
 }
 
-/* The Google Play badge: a black pill like the store's own, without its logo. Novila is on Google Play, so it is the
-   hero's main action and links to the store page in the page's language. */
+/* The Google Play badge: a black pill like the store's own, with the Play logo drawn in SVG. Novila is on Google
+   Play, so it is the hero's main action and links to the store page in the page's language. */
 
 .play {
   display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  gap: 12px;
   padding: 10px 26px 11px;
   border-radius: 14px;
   background: #000000;
@@ -426,6 +426,18 @@ html[data-light] .horizon {
   text-align: left;
   text-decoration: none;
   border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.play-icon {
+  width: 26px;
+  height: 28px;
+  flex: none;
+}
+
+.play-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .play-small {

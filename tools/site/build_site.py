@@ -39,7 +39,7 @@ LANGUAGES = {
         "privacy": "Privacy policy",
         "terms": "Terms of use",
         "home": "Home",
-        "faq": "Questions",
+        "faq": "FAQ",
         "faq_title": "Questions and answers",
         "contact": "Contact",
         "play": "Google Play",
