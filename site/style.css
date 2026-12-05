@@ -411,6 +411,16 @@ html[data-light] .horizon {
   font-size: 0.9375rem;
 }
 
+/* The store badges side by side, wrapping on narrow screens: Google Play first, then Product Hunt (a plain link:
+   the logo is drawn here, so the page loads nothing from Product Hunt). */
+
+.badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 /* The Google Play badge: a black pill like the store's own, with the Play logo drawn in SVG. Novila is on Google
    Play, so it is the hero's main action and links to the store page in the page's language. */
 
