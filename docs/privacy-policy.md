@@ -1,7 +1,7 @@
 # Novila – Privacy policy / Integritetspolicy
 
 Det här är texten för integritetspolicyns publika adress, som Play Console kräver (fältet *Privacy policy*,
-en vanlig webbsida, inte en PDF): `tools/site/build_site.py` gör `https://novila.app/privacy/` och
+en vanlig webbsida, inte en PDF) och App Store Connect likaså (*Privacy Policy URL*, `docs/app-store-connect.md`): `tools/site/build_site.py` gör `https://novila.app/privacy/` och
 `https://novila.app/sv/integritet/` av den. Appen visar ingen egen kopia; Inställningar → *Integritetspolicy* öppnar
 sidan i webbläsaren på appens språk (`privacy_url` i `:feature:settings`). Texten finns alltså bara här: ändra den
 och datumet när appen ändrar vad den hanterar. Se `docs/play-console.md` för hur adressen publiceras.
@@ -15,7 +15,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 3 December 2026*
+*Updated 6 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -157,6 +157,23 @@ Novila. When Novila opens, it asks Google Play whether a newer version is availa
 may ask Google Play to show its rating dialog. Google Play handles both; Novila sends nothing itself and never learns
 whether you wrote a review.
 
+### On iPhone
+
+Novila for iPhone handles the same things in the same way, with Apple's parts in place of Android's and Google's.
+What you log is encrypted on the phone with a key kept in the iPhone's Keychain, only on that phone, and is left out
+of iCloud and computer backups. In place of Health Connect, Novila can read the same kinds of data from the Health
+app (steps, active energy, workouts, sleep, resting heart rate and heart rate variability), only what you allow in
+Apple's own dialog, for the same purposes and with the same limits as above: Novila never writes to the Health app,
+never puts what it read in iCloud and never sends or shares it. You turn off access in the Health app's settings.
+Parts that depend on Android, such as Bedtime mode, Quick Settings tiles and Android's pickers, are not on iPhone
+or use Apple's counterpart, which follows the same rules.
+
+Novila for iPhone is installed through the App Store, or TestFlight while it is being tested, which follow
+[Apple's privacy policy](https://www.apple.com/legal/privacy/). If you share analytics with app developers, Apple
+may give the developer crash reports, which do not contain what you log in Novila. In TestFlight, Apple shows the
+developer the name and email address you were invited with and the feedback you choose to send. Novila sends
+nothing itself, and the app has no tracking and no code that connects to the internet.
+
 ### For adults
 
 Novila is made for adults and is not directed at children. Where a law makes Google Play share your age range
@@ -179,7 +196,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 3 december 2026*
+*Uppdaterad 6 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -324,6 +341,23 @@ diagnostik med Google kan Google Play ge utvecklaren kraschrapporter, som inte i
 När Novila öppnas frågar appen Google Play om det finns en nyare version, och efter ett avslutat pass kan den be
 Google Play visa sin dialog för betyg. Google Play sköter båda; Novila skickar inget själv och får aldrig veta om du
 skrev en recension.
+
+### På iPhone
+
+Novila för iPhone hanterar samma saker på samma sätt, med Apples delar i stället för Androids och Googles. Det du
+loggar krypteras i telefonen med en nyckel i iPhonens nyckelring, bara i den telefonen, och hålls utanför
+säkerhetskopior i iCloud och på datorn. I stället för Health Connect kan Novila läsa samma sorters uppgifter från
+appen Hälsa (steg, aktiva kalorier, träningspass, sömn, vilopuls och hjärtfrekvensvariabilitet), bara det du
+tillåter i Apples egen dialog, för samma syften och med samma gränser som ovan: Novila skriver aldrig till appen
+Hälsa, lägger aldrig det den läst i iCloud och skickar eller delar det aldrig. Du stänger av åtkomsten i
+inställningarna för appen Hälsa. Delar som hänger på Android, som Läggdagsläge, snabbinställningarnas rutor och
+Androids väljare, finns inte på iPhone eller använder Apples motsvarighet, som följer samma regler.
+
+Novila för iPhone installeras via App Store, eller TestFlight medan den testas, som följer
+[Apples integritetspolicy](https://www.apple.com/se/legal/privacy/). Delar du analysdata med apputvecklare kan Apple
+ge utvecklaren kraschrapporter, som inte innehåller det du loggar i Novila. I TestFlight visar Apple utvecklaren
+namnet och e-postadressen du blev inbjuden med och den feedback du väljer att skicka. Novila skickar inget själv,
+och appen har ingen spårning och ingen kod som ansluter till internet.
 
 ### För vuxna
 
