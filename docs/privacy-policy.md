@@ -104,6 +104,12 @@ screen off, as a running workout. For that the watch app has the permissions to 
 keep the watch awake until the session ends and to show a notification, which it asks for the first time you start a
 session. The tile that starts the session shows the summary from the phone and reads nothing else.
 
+If you want, the watch shows your heart rate on the set and rest screens while a session runs. It asks first, when you
+tap *Show your heart rate* before a session, and the session works the same if you say no. The heart rate comes from
+the watch's own sensor through Wear OS (Health Services) and is only shown: it is never saved, never sent to the phone
+or anywhere else, and is gone when the session ends. You can take the permission back in the watch's settings at any
+time.
+
 ### Shared with no one
 
 Novila has no ads, no analytics and no tracking. Your data is not sold, not shared with anyone and not used for
@@ -304,6 +310,11 @@ när setet är slut. Medan ett pass pågår visar klockan det på urtavlan och h
 pågående träningspass. För det har klockappen behörigheterna att köra ett träningspass i bakgrunden, att hålla klockan
 vaken tills passet är slut och att visa en notis, som den frågar om första gången du startar ett pass. Rutan på
 klockan som startar passet visar sammanfattningen från telefonen och läser inget annat.
+
+Om du vill visar klockan din puls på set- och vilosidorna medan ett pass pågår. Den frågar först, när du trycker på
+*Visa din puls* före ett pass, och passet fungerar likadant om du säger nej. Pulsen kommer från klockans egen sensor
+via Wear OS (Health Services) och visas bara: den sparas aldrig, skickas aldrig till telefonen eller någon annanstans
+och är borta när passet är slut. Du kan ta tillbaka behörigheten i klockans inställningar när du vill.
 
 ### Delas inte med någon
 
