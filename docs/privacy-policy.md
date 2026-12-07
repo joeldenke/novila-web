@@ -15,7 +15,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 6 December 2026*
+*Updated 7 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -87,6 +87,15 @@ it reads no notifications and sends nothing. Turn it off in the coach or the pho
 *Set the alarm* in the sleep coach opens your clock app with your wake-up goal filled in, and you save the alarm
 there. For this Novila has the permission to set an alarm, which Android gives at install. The alarm lives in the clock
 app: Novila reads nothing from it and sends nothing.
+
+### On a Wear OS watch
+
+The watch app runs today's strength session on its own: it shares nothing with the phone, has no network and saves
+nothing. During a set it reads the watch's motion sensor to count your repetitions; the readings stay in memory and
+are gone when the set ends. While a session runs, the watch shows it on the watch face and keeps it going with the
+screen off, as a running workout. For that the watch app has the permissions to run a workout in the background, to
+keep the watch awake until the session ends and to show a notification, which it asks for the first time you start a
+session. The tile that starts the session reads nothing either.
 
 ### Shared with no one
 
@@ -196,7 +205,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 6 december 2026*
+*Uppdaterad 7 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -272,6 +281,15 @@ den läser inga notiser och skickar inget. Stäng av det i coachen eller telefon
 *Ställ väckarklockan* i sömncoachen öppnar din klockapp med ditt uppvakningsmål ifyllt, och du sparar larmet där. För
 det har Novila behörigheten att ställa ett larm, som Android ger vid installationen. Larmet finns i klockappen: Novila
 läser inget därifrån och skickar inget.
+
+### På en Wear OS-klocka
+
+Klockappen kör dagens styrkepass på egen hand: den delar inget med telefonen, har inget nätverk och sparar inget. Under
+ett set läser den klockans rörelsesensor för att räkna dina repetitioner; avläsningarna finns bara i minnet och är borta
+när setet är slut. Medan ett pass pågår visar klockan det på urtavlan och håller det igång med skärmen släckt, som ett
+pågående träningspass. För det har klockappen behörigheterna att köra ett träningspass i bakgrunden, att hålla klockan
+vaken tills passet är slut och att visa en notis, som den frågar om första gången du startar ett pass. Rutan på
+klockan som startar passet läser inte heller något.
 
 ### Delas inte med någon
 
