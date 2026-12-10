@@ -12,8 +12,8 @@ on:
       - tools/site/**
       - docs/privacy-policy.md
       - docs/terms-of-use.md
-      - docs/play-icon.png
-      - core/designsystem/src/main/res/font/**
+      - brand/icon/play-icon.png
+      - core/designsystem/src/commonMain/composeResources/font/**
       - .github/workflows/pages.yml
   push:
     branches: [main]
@@ -22,8 +22,8 @@ on:
       - tools/site/**
       - docs/privacy-policy.md
       - docs/terms-of-use.md
-      - docs/play-icon.png
-      - core/designsystem/src/main/res/font/**
+      - brand/icon/play-icon.png
+      - core/designsystem/src/commonMain/composeResources/font/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 

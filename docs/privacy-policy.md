@@ -1,10 +1,10 @@
 # Novila – Privacy policy / Integritetspolicy
 
 Det här är texten för integritetspolicyns publika adress, som Play Console kräver (fältet *Privacy policy*,
-en vanlig webbsida, inte en PDF) och App Store Connect likaså (*Privacy Policy URL*, `docs/app-store-connect.md`): `tools/site/build_site.py` gör `https://novila.app/privacy/` och
+en vanlig webbsida, inte en PDF) och App Store Connect likaså (*Privacy Policy URL*, `brand/store/app-store-connect.md`): `tools/site/build_site.py` gör `https://novila.app/privacy/` och
 `https://novila.app/sv/integritet/` av den. Appen visar ingen egen kopia; Inställningar → *Integritetspolicy* öppnar
 sidan i webbläsaren på appens språk (`privacy_url` i `:feature:settings`). Texten finns alltså bara här: ändra den
-och datumet när appen ändrar vad den hanterar. Se `docs/play-console.md` för hur adressen publiceras.
+och datumet när appen ändrar vad den hanterar. Se `brand/store/play-console.md` för hur adressen publiceras.
 
 <!-- [jurist] Rättslig grund i *Why Novila may handle it* / *Varför Novila får hantera det*: låt en
 jurist läsa formuleringen, och om utvecklaren alls är

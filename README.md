@@ -14,7 +14,7 @@ on a merge to `main`. The custom domain and HTTPS are set under Settings → Pag
 
 ## Nordic light
 
-The site looks like the app: Nordic light (`docs/design/nordic-light-2026-11.md` in the app repository), a dark ink
+The site looks like the app: Nordic light (`brand/sketches/nordic-light-2026-11.md` in the app repository), a dark ink
 ground with the app's lights drawn as radial gradients, cream text, glass cards and one cream stone for the main
 action. The start page's light and the horizon under its title follow the visitor's hour (a small script in
 `site/layout.html` that stores and sends nothing; dusk without it). Every picture on the site is one of the app's own
@@ -33,8 +33,8 @@ them into FAQPage structured data and fails on one it can't read. The ids are li
 When the app changes something an answer describes (a setting's name, what Health Connect reads, the price), change
 the answer in the same pull request as the copied files.
 - `docs/privacy-policy.md`, `docs/terms-of-use.md` – the policy and the terms (the app links to novila.app)
-- `docs/play-icon.png` – the icon
-- `core/designsystem/src/main/res/font/hanken_grotesk_*.ttf` (all text) and
+- `brand/icon/play-icon.png` – the icon
+- `core/designsystem/src/commonMain/composeResources/font/hanken_grotesk_*.ttf` (all text) and
   `bricolage_grotesque_{light,medium,semibold}.ttf` (the h1 and h2 headings, as titles in the app), with their
   licences in `core/designsystem/src/main/assets`
 - `site/screens/*.webp` – the app's screens the phones, the tablet, the foldable and the widget show. Not copied as
