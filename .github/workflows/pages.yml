@@ -12,7 +12,7 @@ on:
       - tools/site/**
       - docs/privacy-policy.md
       - docs/terms-of-use.md
-      - docs/play-icon.png
+      - brand/icon/play-icon.png
       - core/designsystem/src/main/res/font/**
       - .github/workflows/pages.yml
   push:
@@ -22,7 +22,7 @@ on:
       - tools/site/**
       - docs/privacy-policy.md
       - docs/terms-of-use.md
-      - docs/play-icon.png
+      - brand/icon/play-icon.png
       - core/designsystem/src/main/res/font/**
       - .github/workflows/pages.yml
   workflow_dispatch:
