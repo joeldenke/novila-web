@@ -28,7 +28,7 @@ SITE = ROOT / "site"
 OUT = ROOT / "build" / "site"
 DOMAIN = "https://novila.app"
 
-FONTS = ROOT / "core" / "designsystem" / "src" / "main" / "res" / "font"
+FONTS = ROOT / "core" / "designsystem" / "src" / "commonMain" / "composeResources" / "font"
 LICENSES = ROOT / "core" / "designsystem" / "src" / "main" / "assets" / "licenses"
 ICON = ROOT / "brand" / "icon" / "play-icon.png"
 LANGUAGES = {

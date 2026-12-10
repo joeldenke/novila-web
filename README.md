@@ -34,7 +34,7 @@ When the app changes something an answer describes (a setting's name, what Healt
 the answer in the same pull request as the copied files.
 - `docs/privacy-policy.md`, `docs/terms-of-use.md` – the policy and the terms (the app links to novila.app)
 - `brand/icon/play-icon.png` – the icon
-- `core/designsystem/src/main/res/font/hanken_grotesk_*.ttf` (all text) and
+- `core/designsystem/src/commonMain/composeResources/font/hanken_grotesk_*.ttf` (all text) and
   `bricolage_grotesque_{light,medium,semibold}.ttf` (the h1 and h2 headings, as titles in the app), with their
   licences in `core/designsystem/src/main/assets`
 - `site/screens/*.webp` – the app's screens the phones, the tablet, the foldable and the widget show. Not copied as

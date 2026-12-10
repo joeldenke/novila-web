@@ -13,7 +13,7 @@ on:
       - docs/privacy-policy.md
       - docs/terms-of-use.md
       - brand/icon/play-icon.png
-      - core/designsystem/src/main/res/font/**
+      - core/designsystem/src/commonMain/composeResources/font/**
       - .github/workflows/pages.yml
   push:
     branches: [main]
@@ -23,7 +23,7 @@ on:
       - docs/privacy-policy.md
       - docs/terms-of-use.md
       - brand/icon/play-icon.png
-      - core/designsystem/src/main/res/font/**
+      - core/designsystem/src/commonMain/composeResources/font/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
