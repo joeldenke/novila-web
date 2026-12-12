@@ -15,7 +15,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 11 December 2026*
+*Updated 12 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -188,7 +188,10 @@ app (steps, active energy, workouts, sleep, resting heart rate and heart rate va
 Apple's own dialog, for the same purposes and with the same limits as above: Novila never writes to the Health app,
 never puts what it read in iCloud and never sends or shares it. You turn off access in the Health app's settings.
 Parts that depend on Android, such as Bedtime mode, Quick Settings tiles and Android's pickers, are not on iPhone
-or use Apple's counterpart, which follows the same rules.
+or use Apple's counterpart, which follows the same rules. The widget and the Control Center controls show the same
+as on Android. For them, the app keeps a short summary of today and your habits' names on the phone, encrypted with a
+key that only Novila and its own widget can read, and left out of backups; nothing in it leaves the phone. What you
+log from them is logged only once the iPhone is unlocked.
 
 On iPhone, reminders are local notifications. Novila asks whether it may notify only when you turn a reminder on, and
 plans the next few days ahead on the phone, with their words already written, because iOS runs no app code when a
@@ -224,7 +227,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 11 december 2026*
+*Uppdaterad 12 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -400,7 +403,10 @@ appen Hälsa (steg, aktiva kalorier, träningspass, sömn, vilopuls och hjärtfr
 tillåter i Apples egen dialog, för samma syften och med samma gränser som ovan: Novila skriver aldrig till appen
 Hälsa, lägger aldrig det den läst i iCloud och skickar eller delar det aldrig. Du stänger av åtkomsten i
 inställningarna för appen Hälsa. Delar som hänger på Android, som Läggdagsläge, snabbinställningarnas rutor och
-Androids väljare, finns inte på iPhone eller använder Apples motsvarighet, som följer samma regler.
+Androids väljare, finns inte på iPhone eller använder Apples motsvarighet, som följer samma regler. Widgeten och
+reglagen i Kontrollcenter visar samma sak som på Android. För dem sparar appen en kort sammanfattning av dagen och dina
+vanors namn i telefonen, krypterad med en nyckel som bara Novila och dess egen widget kan läsa, och utanför
+säkerhetskopior; inget i den lämnar telefonen. Det du loggar från dem loggas först när iPhonen är upplåst.
 
 På iPhone är påminnelserna lokala notiser. Novila frågar om den får skicka notiser först när du slår på en
 påminnelse, och planerar de närmaste dagarna i förväg i telefonen, med orden redan skrivna, eftersom iOS inte kör
