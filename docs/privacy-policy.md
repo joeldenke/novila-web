@@ -15,7 +15,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 6 December 2026*
+*Updated 11 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -47,7 +47,8 @@ Novila works without a name or an account.
 ### Where it is kept
 
 Only on your phone, encrypted with a key from the phone's Android Keystore. Novila has no account and no server,
-and the app has no access to the internet, so nothing you log can leave the phone through Novila. Novila's data is
+and the app has no access to the internet, so nothing you log can leave the phone through Novila, except the short
+summary for a paired Wear OS watch described under *On a Wear OS watch*. Novila's data is
 left out of Android's backup and of transfers to a new phone. The links to this policy and the terms of use in Settings open
 novila.app in your browser; the site has no cookies, analytics or scripts.
 
@@ -87,6 +88,27 @@ it reads no notifications and sends nothing. Turn it off in the coach or the pho
 *Set the alarm* in the sleep coach opens your clock app with your wake-up goal filled in, and you save the alarm
 there. For this Novila has the permission to set an alarm, which Android gives at install. The alarm lives in the clock
 app: Novila reads nothing from it and sends nothing.
+
+### On a Wear OS watch
+
+The watch app runs today's strength session: it has no network, saves nothing and sends nothing back to the phone.
+If you have paired the watch with your phone, the phone app sends it one short summary for the watch's tile: how long
+you slept last night (as Health Connect or your own log has it) and which of today's strength sessions to do, and at
+what level. Nothing else is sent: no times, stages, heart rate or other nights. The summary goes through Google Play
+services' Wearable Data Layer, directly over Bluetooth when the watch is near the phone, and otherwise end-to-end
+encrypted through Google's servers, so Google can't read it; Google Play services on the phone and the watch keep
+the latest summary until the next one replaces it. Without a paired watch nothing is sent. During a set it reads
+the watch's motion sensor to count your repetitions; the readings stay in memory and
+are gone when the set ends. While a session runs, the watch shows it on the watch face and keeps it going with the
+screen off, as a running workout. For that the watch app has the permissions to run a workout in the background, to
+keep the watch awake until the session ends and to show a notification, which it asks for the first time you start a
+session. The tile that starts the session shows the summary from the phone and reads nothing else.
+
+If you want, the watch shows your heart rate on the set and rest screens while a session runs. It asks first, when you
+tap *Show your heart rate* before a session, and the session works the same if you say no. The heart rate comes from
+the watch's own sensor through Wear OS (Health Services) and is only shown: it is never saved, never sent to the phone
+or anywhere else, and is gone when the session ends. You can take the permission back in the watch's settings at any
+time.
 
 ### Shared with no one
 
@@ -168,6 +190,12 @@ never puts what it read in iCloud and never sends or shares it. You turn off acc
 Parts that depend on Android, such as Bedtime mode, Quick Settings tiles and Android's pickers, are not on iPhone
 or use Apple's counterpart, which follows the same rules.
 
+On iPhone, reminders are local notifications. Novila asks whether it may notify only when you turn a reminder on, and
+plans the next few days ahead on the phone, with their words already written, because iOS runs no app code when a
+notification comes. Until then they wait in the iPhone's own notification list for Novila, and nothing is sent
+anywhere. Whether their text shows on the lock screen follows the iPhone's *Show Previews* setting. Turning a
+reminder off, or *Delete data*, removes what is planned.
+
 Novila for iPhone is installed through the App Store, or TestFlight while it is being tested, which follow
 [Apple's privacy policy](https://www.apple.com/legal/privacy/). If you share analytics with app developers, Apple
 may give the developer crash reports, which do not contain what you log in Novila. In TestFlight, Apple shows the
@@ -196,7 +224,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 6 december 2026*
+*Uppdaterad 11 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -228,7 +256,8 @@ konto.
 ### Var det sparas
 
 Bara i din telefon, krypterat med en nyckel från telefonens Android Keystore. Novila har inget konto och ingen
-server, och appen har ingen åtkomst till internet, så inget du loggar kan lämna telefonen genom Novila. Novilas data lämnas
+server, och appen har ingen åtkomst till internet, så inget du loggar kan lämna telefonen genom Novila, utom den korta
+sammanfattningen till en parkopplad Wear OS-klocka som beskrivs under *På en Wear OS-klocka*. Novilas data lämnas
 utanför Androids säkerhetskopiering och överföringar till en ny telefon. Länkarna till den här policyn och
 användarvillkoren under Inställningar öppnar novila.app i din webbläsare; sajten har inga kakor, analysverktyg eller
 skript.
@@ -272,6 +301,26 @@ den läser inga notiser och skickar inget. Stäng av det i coachen eller telefon
 *Ställ väckarklockan* i sömncoachen öppnar din klockapp med ditt uppvakningsmål ifyllt, och du sparar larmet där. För
 det har Novila behörigheten att ställa ett larm, som Android ger vid installationen. Larmet finns i klockappen: Novila
 läser inget därifrån och skickar inget.
+
+### På en Wear OS-klocka
+
+Klockappen kör dagens styrkepass: den har inget nätverk, sparar inget och skickar inget tillbaka till telefonen. Har du
+parkopplat klockan med telefonen skickar telefonappen en kort sammanfattning till klockans ruta: hur länge du sov i natt
+(som Health Connect eller din egen logg har det) och vilket av dagens styrkepass du ska göra, och på vilken nivå. Inget
+annat skickas: inga klockslag, sömnstadier, puls eller andra nätter. Sammanfattningen går via Google Play-tjänsternas
+Wearable Data Layer, direkt över Bluetooth när klockan är nära telefonen och annars end-to-end-krypterad via Googles
+servrar, så att Google inte kan läsa den; Google Play-tjänsterna på telefonen och klockan behåller den senaste
+sammanfattningen tills nästa ersätter den. Utan parkopplad klocka skickas inget. Under
+ett set läser den klockans rörelsesensor för att räkna dina repetitioner; avläsningarna finns bara i minnet och är borta
+när setet är slut. Medan ett pass pågår visar klockan det på urtavlan och håller det igång med skärmen släckt, som ett
+pågående träningspass. För det har klockappen behörigheterna att köra ett träningspass i bakgrunden, att hålla klockan
+vaken tills passet är slut och att visa en notis, som den frågar om första gången du startar ett pass. Rutan på
+klockan som startar passet visar sammanfattningen från telefonen och läser inget annat.
+
+Om du vill visar klockan din puls på set- och vilosidorna medan ett pass pågår. Den frågar först, när du trycker på
+*Visa din puls* före ett pass, och passet fungerar likadant om du säger nej. Pulsen kommer från klockans egen sensor
+via Wear OS (Health Services) och visas bara: den sparas aldrig, skickas aldrig till telefonen eller någon annanstans
+och är borta när passet är slut. Du kan ta tillbaka behörigheten i klockans inställningar när du vill.
 
 ### Delas inte med någon
 
@@ -352,6 +401,12 @@ tillåter i Apples egen dialog, för samma syften och med samma gränser som ova
 Hälsa, lägger aldrig det den läst i iCloud och skickar eller delar det aldrig. Du stänger av åtkomsten i
 inställningarna för appen Hälsa. Delar som hänger på Android, som Läggdagsläge, snabbinställningarnas rutor och
 Androids väljare, finns inte på iPhone eller använder Apples motsvarighet, som följer samma regler.
+
+På iPhone är påminnelserna lokala notiser. Novila frågar om den får skicka notiser först när du slår på en
+påminnelse, och planerar de närmaste dagarna i förväg i telefonen, med orden redan skrivna, eftersom iOS inte kör
+någon kod i appen när en notis kommer. Tills dess väntar de i iPhonens egen notislista för Novila, och ingenting
+skickas någonstans. Om texten syns på låsskärmen följer iPhonens inställning *Visa förhandsvisningar*. Slår du av en
+påminnelse, eller väljer *Radera data*, försvinner det som är planerat.
 
 Novila för iPhone installeras via App Store, eller TestFlight medan den testas, som följer
 [Apples integritetspolicy](https://www.apple.com/se/legal/privacy/). Delar du analysdata med apputvecklare kan Apple
