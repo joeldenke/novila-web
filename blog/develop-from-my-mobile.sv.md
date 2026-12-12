@@ -21,7 +21,7 @@ kommer från fasta, testade regler på telefonen, och appen säger alltid varfö
 
 ## Hur en kväll ser ut
 
-Jag skriver till Claude Code på svenska vad jag vill: "Idag-fliken ska inte visa en nolla innan man loggat något", eller
+Jag skriver till [Claude Code](https://claude.com/product/claude-code) på svenska vad jag vill: "Idag-fliken ska inte visa en nolla innan man loggat något", eller
 "lägg till en övning för bålen". En session i molnet hämtar koden, läser reglerna för just den delen av appen, gör
 ändringen, kör testerna och öppnar en pull request. Jag läser, frågar, ber om ändringar och bestämmer.
 
@@ -36,16 +36,16 @@ sker på samma ställe, några sekunder ifrån varandra.
 
 Det som gör det möjligt är att allt tungt händer någon annanstans, i ett par verktyg som jobbar ihop:
 
-- **Claude, i många sessioner samtidigt.** Varje session i molnet har en enda uppgift: en funktion, en rättning, en text.
+- **[Claude Code](https://claude.com/product/claude-code), i många sessioner samtidigt.** Varje session i molnet har en enda uppgift: en funktion, en rättning, en text.
   Flera sessioner arbetar parallellt på var sin gren, och jag hoppar mellan dem i telefonen.
 - **En egen verifieringskedja.** Ett skript bygger appen och kör testerna, och skriver ett kvitto som hör till exakt den
   versionen av koden. Inget räknas som klart utan ett kvitto som håller. Varje skärm renderas också till en skärmdump,
   så en ändring i utseendet syns som bild.
 - **En pool som verifierar.** En övervakande session tar emot grenar från de andra, låter varma verifieringssessioner
   bygga och testa dem i ordning, låter en session granska utseendet och mergar det som är grönt.
-- **Hive.** Ett ställe där agenter delar upp ett större jobb i parallella delar, var och en på sin egen maskin och sin
+- **[Hive](https://hive.codes).** Ett ställe där agenter delar upp ett större jobb i parallella delar, var och en på sin egen maskin och sin
   egen gren. Hives maskiner bygger också Novila när GitHubs vanliga byggen inte räcker till.
-- **Revyl.** Det mesta av Novila är delad kod med iOS. iPhone-appen byggs på Revyls Mac-datorer i molnet och körs där, och
+- **[Revyl](https://revyl.com).** Det mesta av Novila är delad kod med iOS. iPhone-appen byggs på Revyls Mac-datorer i molnet och körs där, och
   jag styr och ser den från telefonen.
 
 Det tog tid att få kedjan på plats. Men när den väl satt blev det tryggare än att bygga lokalt, eftersom ingenting
