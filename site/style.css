@@ -965,16 +965,6 @@ body > main.document {
   border-radius: 24px;
 }
 
-.post-date {
-  margin-bottom: 4px;
-  color: var(--unlit);
-  font-size: 0.875rem;
-}
-
-.document p.post-date {
-  color: var(--unlit);
-}
-
 .blog-intro {
   margin-bottom: 24px;
 }

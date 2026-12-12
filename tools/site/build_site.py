@@ -56,7 +56,6 @@ LANGUAGES = {
         "blog_intro": "Notes from Novila: what is new in the app, and the thinking behind it.",
         "blog_empty": "No posts yet.",
         "all_posts": "All posts",
-        "months": "January February March April May June July August September October November December",
     },
     "sv": {
         "prefix": "sv/",
@@ -76,7 +75,6 @@ LANGUAGES = {
         "blog_intro": "Anteckningar från Novila: vad som är nytt i appen och tankarna bakom.",
         "blog_empty": "Inga inlägg än.",
         "all_posts": "Alla inlägg",
-        "months": "januari februari mars april maj juni juli augusti september oktober november december",
     },
 }
 
@@ -345,15 +343,6 @@ def post_paths(slug, translations):
     return {lang: f"{PAGES['blog'][lang]}{slug}/" for lang in LANGUAGES if lang in translations}
 
 
-def long_date(day, lang):
-    month = LANGUAGES[lang]["months"].split()[day.month - 1]
-    return f"{day.day} {month} {day.year}"
-
-
-def time_tag(day, lang):
-    return f'<time datetime="{day.isoformat()}">{long_date(day, lang)}</time>'
-
-
 def feed_link(lang):
     title = html.escape(f"{LANGUAGES[lang]['blog']} – Novila")
     href = f"/{PAGES['blog'][lang]}feed.xml"
@@ -387,7 +376,6 @@ def post(entry, lang, translations):
     data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     content = (
         '<article class="document post">\n'
-        f'<p class="post-date">{time_tag(entry["date"], lang)}</p>\n'
         f"<h1>{html.escape(entry['title'])}</h1>\n{body}\n"
         f'<p class="post-back"><a href="/{PAGES["blog"][lang]}">{strings["all_posts"]}</a></p>\n'
         f'</article>\n<script type="application/ld+json">{data_json}</script>'
@@ -405,7 +393,6 @@ def blog(lang, entries):
         address = post_paths(entry["slug"], {lang: entry})[lang]
         items.append(
             '<li class="post-item">\n'
-            f'  <p class="post-date">{time_tag(entry["date"], lang)}</p>\n'
             f'  <h2><a href="/{address}">{html.escape(entry["title"])}</a></h2>\n'
             f'  <p>{html.escape(entry["description"])}</p>\n'
             "</li>"
