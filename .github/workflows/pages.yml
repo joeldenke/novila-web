@@ -1,4 +1,4 @@
-# Novila's website, novila.app: the home page, the privacy policy and the terms of use in English and Swedish, built
+# Novila's website, novila.app: the home page, the blog, the privacy policy and the terms of use in English and Swedish, built
 # by tools/site/build_site.py from site/ and the two documents in docs/. A PR that changes them builds the site, so
 # a document the builder can't render fails there; a merge to main publishes it with GitHub Pages. The custom domain
 # and HTTPS are set in the repository's Settings → Pages (source: GitHub Actions), not in a CNAME file.
@@ -12,6 +12,7 @@ on:
       - tools/site/**
       - docs/privacy-policy.md
       - docs/terms-of-use.md
+      - blog/**
       - brand/icon/play-icon.png
       - core/designsystem/src/commonMain/composeResources/font/**
       - .github/workflows/pages.yml
@@ -22,6 +23,7 @@ on:
       - tools/site/**
       - docs/privacy-policy.md
       - docs/terms-of-use.md
+      - blog/**
       - brand/icon/play-icon.png
       - core/designsystem/src/commonMain/composeResources/font/**
       - .github/workflows/pages.yml

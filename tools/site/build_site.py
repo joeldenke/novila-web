@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds Novila's website (novila.app) into build/site, which pages.yml publishes with GitHub Pages.
 
-The site has a home page, questions and answers, the privacy policy and the terms of use, in English (at the root) and
-Swedish (under /sv). The home pages and the questions are written by hand in site/; the policy and the terms are made
+The site has a home page, questions and answers, a blog, the privacy policy and the terms of use, in English (at the
+root) and Swedish (under /sv). The home pages and the questions are written by hand in site/; the policy and the terms are made
 from docs/privacy-policy.md and docs/terms-of-use.md, the only copy of each: the app links here instead of showing
 them. The site is in Nordic light like the app, and every picture is the app itself: the fonts are copied from the
 app, and the phones, the tablet, the foldable and the widget show its own screens, which tools/site/screens.py cuts
@@ -13,6 +13,9 @@ from its screenshot references into site/screens.
 Needs only the standard library. It understands the subset of Markdown the two documents use: ## and ### headings,
 paragraphs, "- " lists, *emphasis*, **strong**, `code` and [links](https://...). Anything it cannot place fails the
 build instead of reaching the page.
+
+The blog is made from blog/<slug>.<lang>.md, one file per post and language; see blog/README.md. Every post gets its
+own address (/blog/<slug>/, /sv/blogg/<slug>/), and each language has a list of its posts and an RSS feed.
 """
 
 import hashlib
@@ -21,6 +24,8 @@ import json
 import re
 import shutil
 import sys
+from datetime import date, datetime, timezone
+from email.utils import format_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -31,6 +36,7 @@ DOMAIN = "https://novila.app"
 FONTS = ROOT / "core" / "designsystem" / "src" / "commonMain" / "composeResources" / "font"
 LICENSES = ROOT / "core" / "designsystem" / "src" / "main" / "assets" / "licenses"
 ICON = ROOT / "brand" / "icon" / "play-icon.png"
+BLOG = ROOT / "blog"
 LANGUAGES = {
     "en": {
         "prefix": "",
@@ -46,6 +52,11 @@ LANGUAGES = {
         "footer": "General advice on training, sleep and food. Not a medical device. "
         "This site has no cookies and no analytics.",
         "skip": "Skip to content",
+        "blog": "Blog",
+        "blog_intro": "Notes from Novila: what is new in the app, and the thinking behind it.",
+        "blog_empty": "No posts yet.",
+        "all_posts": "All posts",
+        "months": "January February March April May June July August September October November December",
     },
     "sv": {
         "prefix": "sv/",
@@ -61,6 +72,11 @@ LANGUAGES = {
         "footer": "Allmänna råd om träning, sömn och kost. Inte en medicinteknisk produkt. "
         "Den här sidan har inga kakor och inga analysverktyg.",
         "skip": "Hoppa till innehållet",
+        "blog": "Blogg",
+        "blog_intro": "Anteckningar från Novila: vad som är nytt i appen och tankarna bakom.",
+        "blog_empty": "Inga inlägg än.",
+        "all_posts": "Alla inlägg",
+        "months": "januari februari mars april maj juni juli augusti september oktober november december",
     },
 }
 
@@ -71,6 +87,7 @@ PAGES = {
     "faq": {"en": "faq/", "sv": "sv/fragor/"},
     "privacy": {"en": "privacy/", "sv": "sv/integritet/"},
     "terms": {"en": "terms/", "sv": "sv/villkor/"},
+    "blog": {"en": "blog/", "sv": "sv/blogg/"},
 }
 
 CONTACT = "novila@joeldenke.se"
@@ -98,8 +115,9 @@ def inline(text):
     return out
 
 
-def markdown_to_html(lines):
-    """Renders a document section: ### becomes <h2>, since the page title is the <h1>."""
+def markdown_to_html(lines, headings=(("### ", "h2"),), image=None):
+    """Renders Markdown lines. In a document section ### becomes <h2>, since the page title is the <h1>; a blog post
+    passes its own headings, and an image function for lines that are only ![alt](file)."""
     blocks, paragraph, items = [], [], []
 
     def flush():
@@ -114,11 +132,15 @@ def markdown_to_html(lines):
         line = raw.strip()
         if not line:
             flush()
-        elif line.startswith("### "):
-            flush()
-            blocks.append(f"<h2>{inline(line[4:])}</h2>")
         elif line.startswith("#"):
-            sys.exit(f"Unexpected heading in a document section: {line}")
+            flush()
+            tag = next((tag for mark, tag in headings if line.startswith(mark)), None)
+            if not tag:
+                sys.exit(f"Unexpected heading: {line}")
+            blocks.append(f"<{tag}>{inline(line.split(' ', 1)[1])}</{tag}>")
+        elif image and IMAGE.fullmatch(line):
+            flush()
+            blocks.append(image(*IMAGE.fullmatch(line).groups()))
         elif line.startswith("- "):
             if paragraph:
                 flush()
@@ -131,6 +153,9 @@ def markdown_to_html(lines):
             paragraph.append(line)
     flush()
     return "\n".join(blocks)
+
+
+IMAGE = re.compile(r"!\[([^\]]+)\]\(([\w./-]+)\)")
 
 
 def document_section(path, section):
@@ -161,23 +186,31 @@ def url(path):
     return f"{DOMAIN}/{path}"
 
 
-def render(page, lang, title, description, body):
-    """Puts a page body in site/layout.html and writes it to its path."""
+def render(page, lang, title, description, body, paths=None, switch=None, head=""):
+    """Puts a page body in site/layout.html and writes it to its path. paths are the page's addresses per language
+    (PAGES[page] unless given; a blog post may have only one), switch the language link when a translation is
+    missing, head extra lines for <head>."""
     strings = LANGUAGES[lang]
     other = "sv" if lang == "en" else "en"
-    path = PAGES[page][lang]
+    paths = paths or PAGES[page]
+    path = paths[lang]
     page_title = "Novila" if page == "home" else f"{title} – Novila"
+    alternates = [f'<link rel="alternate" hreflang="{code}" href="{url(paths[code])}">' for code in paths]
+    if "en" in paths:
+        alternates.append(f'<link rel="alternate" hreflang="x-default" href="{url(paths["en"])}">')
     values = {
         "lang": lang,
         "title": html.escape(page_title),
         "description": html.escape(description),
         "canonical": url(path),
-        "alternate_en": url(PAGES[page]["en"]),
-        "alternate_sv": url(PAGES[page]["sv"]),
+        "alternates": "\n  ".join(alternates),
+        "head": head,
         "root": "../" * path.count("/"),
         "home": PAGES["home"][lang],
         "home_label": strings["home"],
-        "switch": PAGES[page][other],
+        "blog": PAGES["blog"][lang],
+        "blog_label": strings["blog"],
+        "switch": paths.get(other) or switch or PAGES["blog"][other],
         "switch_lang": other,
         "switch_label": strings["switch"],
         "privacy": PAGES["privacy"][lang],
@@ -265,6 +298,150 @@ def document(page, lang):
     render(page, lang, title, f"Novila – {title}", content)
 
 
+FRONT = re.compile(r"(title|date|description): *(.+)")
+
+
+def posts():
+    """The blog's posts, newest first: {slug: {lang: post}}, read from blog/<slug>.<lang>.md."""
+    found = {}
+    for source in sorted(BLOG.glob("*.md")):
+        match = re.fullmatch(r"([a-z0-9]+(?:-[a-z0-9]+)*)\.(en|sv)\.md", source.name)
+        if not match:
+            if source.name == "README.md":
+                continue
+            sys.exit(f"blog/{source.name}: name a post <slug>.<en|sv>.md, slug in a-z, 0-9 and -")
+        slug, lang = match.groups()
+        lines = source.read_text(encoding="utf-8").splitlines()
+        if "---" not in lines:
+            sys.exit(f"blog/{source.name} must start with title:, date: and description:, then a line ---")
+        split = lines.index("---")
+        fields = {}
+        for line in lines[:split]:
+            field = FRONT.fullmatch(line.strip())
+            if not field:
+                if line.strip():
+                    sys.exit(f"blog/{source.name}: unknown line before ---: {line}")
+                continue
+            fields[field.group(1)] = field.group(2).strip()
+        missing = {"title", "date", "description"} - fields.keys()
+        if missing:
+            sys.exit(f"blog/{source.name} is missing {', '.join(sorted(missing))}")
+        try:
+            day = date.fromisoformat(fields["date"])
+        except ValueError:
+            sys.exit(f"blog/{source.name}: date must be YYYY-MM-DD, not {fields['date']}")
+        found.setdefault(slug, {})[lang] = {
+            "slug": slug,
+            "title": fields["title"],
+            "description": fields["description"],
+            "date": day,
+            "lines": lines[split + 1 :],
+            "source": source,
+        }
+    return found
+
+
+def post_paths(slug, translations):
+    return {lang: f"{PAGES['blog'][lang]}{slug}/" for lang in LANGUAGES if lang in translations}
+
+
+def long_date(day, lang):
+    month = LANGUAGES[lang]["months"].split()[day.month - 1]
+    return f"{day.day} {month} {day.year}"
+
+
+def time_tag(day, lang):
+    return f'<time datetime="{day.isoformat()}">{long_date(day, lang)}</time>'
+
+
+def feed_link(lang):
+    title = html.escape(f"{LANGUAGES[lang]['blog']} – Novila")
+    href = f"/{PAGES['blog'][lang]}feed.xml"
+    return f'<link rel="alternate" type="application/rss+xml" title="{title}" href="{href}">'
+
+
+def blog_image(alt, name):
+    """An image in a post: one of the app's screens (screens/today.webp) or a file in blog/images/."""
+    if name.startswith("screens/"):
+        source, src = SITE / name, f"/{name}"
+    else:
+        source, src = BLOG / "images" / name, f"/blog/images/{name}"
+    if not source.is_file() or ".." in name:
+        sys.exit(f"A post shows an image that isn't there: {name}")
+    return f'<figure><img src="{src}" alt="{html.escape(alt)}" loading="lazy"></figure>'
+
+
+def post(entry, lang, translations):
+    strings = LANGUAGES[lang]
+    body = markdown_to_html(entry["lines"], headings=(("## ", "h2"), ("### ", "h3")), image=blog_image)
+    data = {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": entry["title"],
+        "description": entry["description"],
+        "datePublished": entry["date"].isoformat(),
+        "inLanguage": lang,
+        "url": url(post_paths(entry["slug"], translations)[lang]),
+        "publisher": {"@type": "Organization", "name": "Novila", "url": DOMAIN},
+    }
+    data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    content = (
+        '<article class="document post">\n'
+        f'<p class="post-date">{time_tag(entry["date"], lang)}</p>\n'
+        f"<h1>{html.escape(entry['title'])}</h1>\n{body}\n"
+        f'<p class="post-back"><a href="/{PAGES["blog"][lang]}">{strings["all_posts"]}</a></p>\n'
+        f'</article>\n<script type="application/ld+json">{data_json}</script>'
+    )
+    head = feed_link(lang) + f'\n  <meta property="og:type" content="article">'
+    render("blog", lang, entry["title"], entry["description"], content, post_paths(entry["slug"], translations),
+           head=head)
+
+
+def blog(lang, entries):
+    """The list of a language's posts, newest first, and its RSS feed."""
+    strings = LANGUAGES[lang]
+    items = []
+    for entry in entries:
+        address = post_paths(entry["slug"], {lang: entry})[lang]
+        items.append(
+            '<li class="post-item">\n'
+            f'  <p class="post-date">{time_tag(entry["date"], lang)}</p>\n'
+            f'  <h2><a href="/{address}">{html.escape(entry["title"])}</a></h2>\n'
+            f'  <p>{html.escape(entry["description"])}</p>\n'
+            "</li>"
+        )
+    listing = '<ul class="post-list">\n' + "\n".join(items) + "\n</ul>" if items else f"<p>{strings['blog_empty']}</p>"
+    content = (
+        f'<section class="document blog">\n<h1>{strings["blog"]}</h1>\n'
+        f'<p class="blog-intro">{strings["blog_intro"]}</p>\n{listing}\n</section>'
+    )
+    render("blog", lang, strings["blog"], strings["blog_intro"], content, head=feed_link(lang))
+
+    rss_items = "\n".join(
+        "    <item>\n"
+        f"      <title>{html.escape(entry['title'])}</title>\n"
+        f"      <link>{url(post_paths(entry['slug'], {lang: entry})[lang])}</link>\n"
+        f"      <guid>{url(post_paths(entry['slug'], {lang: entry})[lang])}</guid>\n"
+        f"      <pubDate>{rss_date(entry['date'])}</pubDate>\n"
+        f"      <description>{html.escape(entry['description'])}</description>\n"
+        "    </item>"
+        for entry in entries
+    )
+    (OUT / PAGES["blog"][lang] / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n'
+        f"    <title>{html.escape(strings['blog'])} – Novila</title>\n"
+        f"    <link>{url(PAGES['blog'][lang])}</link>\n"
+        f"    <description>{html.escape(strings['blog_intro'])}</description>\n"
+        f"    <language>{lang}</language>\n"
+        f"{rss_items}\n  </channel>\n</rss>\n",
+        encoding="utf-8",
+    )
+
+
+def rss_date(day):
+    return format_datetime(datetime(day.year, day.month, day.day, 8, tzinfo=timezone.utc))
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -274,6 +451,15 @@ def main():
         faq(lang)
         document("privacy", lang)
         document("terms", lang)
+    found = posts()
+    for slug, translations in found.items():
+        for lang, entry in translations.items():
+            post(entry, lang, translations)
+    for lang in LANGUAGES:
+        entries = sorted((t[lang] for t in found.values() if lang in t), key=lambda e: (e["date"], e["slug"]))
+        blog(lang, entries[::-1])
+    if (BLOG / "images").is_dir():
+        shutil.copytree(BLOG / "images", OUT / "blog" / "images")
 
     shutil.copy(SITE / "style.css", OUT / "style.css")
     shutil.copy(ICON, OUT / "icon.png")
@@ -289,7 +475,9 @@ def main():
 
     # GitHub Pages serves it for every missing path, at any depth, so its links are written from the root.
     shutil.copy(SITE / "404.html", OUT / "404.html")
-    sitemap = "\n".join(f"  <url><loc>{url(paths[lang])}</loc></url>" for paths in PAGES.values() for lang in paths)
+    addresses = [paths[lang] for paths in PAGES.values() for lang in paths]
+    addresses += [path for slug, t in found.items() for path in post_paths(slug, t).values()]
+    sitemap = "\n".join(f"  <url><loc>{url(path)}</loc></url>" for path in addresses)
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

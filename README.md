@@ -12,6 +12,11 @@ python3 tools/site/build_site.py   # builds build/site, standard library only
 on a merge to `main`. The custom domain and HTTPS are set under Settings → Pages (source: GitHub Actions), not in a
 `CNAME` file.
 
+## The blog
+
+Posts are Markdown files in `blog/` (`<slug>.en.md`, `<slug>.sv.md`), each at its own address (`/blog/<slug>/`,
+`/sv/blogg/<slug>/`), with a list and an RSS feed per language. How to write one: `blog/README.md`.
+
 ## Nordic light
 
 The site looks like the app: Nordic light (`brand/sketches/nordic-light-2026-11.md` in the app repository), a dark ink
