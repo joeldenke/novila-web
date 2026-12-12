@@ -8,9 +8,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B110F">
   <link rel="canonical" href="{{canonical}}">
-  <link rel="alternate" hreflang="en" href="{{alternate_en}}">
-  <link rel="alternate" hreflang="sv" href="{{alternate_sv}}">
-  <link rel="alternate" hreflang="x-default" href="{{alternate_en}}">
+  {{alternates}}
+  {{head}}
   <link rel="icon" type="image/png" href="/icon.png">
   <link rel="apple-touch-icon" href="/icon.png">
   <link rel="stylesheet" href="/style.css">
@@ -40,6 +39,7 @@
     <div class="top-inner">
       <a class="brand" href="/{{home}}"><img src="/icon.png" alt="" width="28" height="28"><span>Novila</span></a>
       <nav class="top-links">
+        <a href="/{{blog}}">{{blog_label}}</a>
         <a href="/{{faq}}">{{faq_label}}</a>
         <a class="language" href="/{{switch}}" hreflang="{{switch_lang}}" lang="{{switch_lang}}">{{switch_label}}</a>
       </nav>
@@ -51,6 +51,7 @@
   <footer class="bottom">
     <nav>
       <a href="/{{home}}">{{home_label}}</a>
+      <a href="/{{blog}}">{{blog_label}}</a>
       <a href="/{{faq}}">{{faq_label}}</a>
       <a href="/{{privacy}}">{{privacy_label}}</a>
       <a href="/{{terms}}">{{terms_label}}</a>
