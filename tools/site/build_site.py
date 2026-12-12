@@ -429,6 +429,28 @@ def rss_date(day):
     return format_datetime(datetime(day.year, day.month, day.day, 8, tzinfo=timezone.utc))
 
 
+# Addresses that moved: old path → new path. Each old one gets a small page that sends the visitor on, so a shared
+# link keeps working.
+REDIRECTS = {
+    "blog/fran-mobilen/": "blog/develop-from-my-mobile/",
+    "sv/blogg/fran-mobilen/": "sv/blogg/develop-from-my-mobile/",
+}
+
+
+def redirect(old, new):
+    if not (OUT / new / "index.html").is_file():
+        sys.exit(f"A redirect points to a page that isn't there: {new}")
+    target = url(new)
+    page = (
+        '<!doctype html>\n<html>\n<head>\n  <meta charset="utf-8">\n  <title>Novila</title>\n'
+        f'  <link rel="canonical" href="{target}">\n  <meta name="robots" content="noindex">\n'
+        f'  <meta http-equiv="refresh" content="0; url={target}">\n</head>\n'
+        f'<body><p><a href="{target}">{target}</a></p></body>\n</html>\n'
+    )
+    (OUT / old).mkdir(parents=True, exist_ok=True)
+    (OUT / old / "index.html").write_text(page, encoding="utf-8")
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -462,6 +484,8 @@ def main():
 
     # GitHub Pages serves it for every missing path, at any depth, so its links are written from the root.
     shutil.copy(SITE / "404.html", OUT / "404.html")
+    for source, target in REDIRECTS.items():
+        redirect(source, target)
     addresses = [paths[lang] for paths in PAGES.values() for lang in paths]
     addresses += [path for slug, t in found.items() for path in post_paths(slug, t).values()]
     sitemap = "\n".join(f"  <url><loc>{url(path)}</loc></url>" for path in addresses)
