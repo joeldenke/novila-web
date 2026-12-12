@@ -23,6 +23,8 @@ The text. ## and ### are headings; paragraphs, "- " lists, *emphasis*, **strong*
 ![What the picture shows](screens/today.webp)
 ```
 
+The date orders the posts and goes into the feed and the structured data; it isn't shown on the pages.
+
 A line that is only an image shows one of the app's screens (`screens/<name>.webp`, from `site/screens/`) or a file
 put in `blog/images/`. The alt text is required. The builder fails on anything it can't render, so a pull request's
 build shows the mistake before it is published. A merge to `main` publishes the post.
