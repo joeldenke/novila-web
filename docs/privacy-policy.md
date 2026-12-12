@@ -117,14 +117,14 @@ advertising. The developer never receives it.
 
 ### Sharing a picture
 
-You can choose to share a recipe you wrote, an insight or an experiment's answer as pictures. Novila draws them on the
-phone and shows them before you share, and you choose which go. A picture holds only what Novila concluded or what you
-wrote, in words: never the data as it was read from Health Connect or logged (no nights, steps, heart rate or hours),
-never your name and never a date. An insight or an experiment's answer is health information, so it is shared only
-after you have ticked, each time, that you want to share it. The pictures are handed to the app you pick through
-Android's own share sheet, and that app's terms then apply to them. Novila sends nothing itself and never learns where
-they went. Only the latest pictures stay in the app's temporary storage on the phone, until you share again or Android
-clears it.
+You can choose to share a recipe you wrote, an insight, an experiment's answer or what went well in the Sunday letter as
+pictures. Novila draws them on the phone and shows them before you share, and you choose which go. A picture holds only
+what Novila concluded or what you wrote, in words: never the data as it was read from Health Connect or logged (no
+nights, steps, heart rate or hours), never your name and never a date. An insight, an experiment's answer or the letter
+is health information, so it is shared only after you have ticked, each time, that you want to share it. The pictures
+are handed to the app you pick through Android's own share sheet, and that app's terms then apply to them. Novila sends
+nothing itself and never learns where they went. Only the latest pictures stay in the app's temporary storage on the
+phone, until you share again or Android clears it.
 
 ### Notifications, the widget and the tiles
 
@@ -332,14 +332,14 @@ används inte för reklam. Utvecklaren får aldrig del av den.
 
 ### Dela en bild
 
-Du kan själv välja att dela ett recept du skrivit, en insikt eller ett experiments svar som bilder. Novila ritar dem
-på telefonen och visar dem innan du delar, och du väljer vilka som ska med. En bild innehåller bara det Novila kommit
-fram till eller det du skrivit, i ord: aldrig uppgifterna som de lästes från Health Connect eller loggades (inga
-nätter, steg, puls eller timmar), aldrig ditt namn och aldrig ett datum. En insikt eller ett experiments svar är
-hälsouppgifter, så de delas bara sedan du varje gång kryssat i att du vill dela dem. Bilderna lämnas med Androids egen
-delningsmeny till den app du väljer, och den appens villkor gäller sedan för dem. Novila skickar inget själv och får
-aldrig veta vart de gick. Bara de senaste bilderna ligger kvar i appens tillfälliga minne på telefonen, tills du delar
-igen eller Android rensar det.
+Du kan själv välja att dela ett recept du skrivit, en insikt, ett experiments svar eller det som gick bra i
+söndagsbrevet som bilder. Novila ritar dem på telefonen och visar dem innan du delar, och du väljer vilka som ska med.
+En bild innehåller bara det Novila kommit fram till eller det du skrivit, i ord: aldrig uppgifterna som de lästes från
+Health Connect eller loggades (inga nätter, steg, puls eller timmar), aldrig ditt namn och aldrig ett datum. En insikt,
+ett experiments svar eller brevet är hälsouppgifter, så de delas bara sedan du varje gång kryssat i att du vill dela
+dem. Bilderna lämnas med Androids egen delningsmeny till den app du väljer, och den appens villkor gäller sedan för dem.
+Novila skickar inget själv och får aldrig veta vart de gick. Bara de senaste bilderna ligger kvar i appens tillfälliga
+minne på telefonen, tills du delar igen eller Android rensar det.
 
 ### Notiser, widgeten och rutorna
 
