@@ -1,10 +1,10 @@
 title: Jag byggde en hel app från mobilen
 date: 2026-12-12
-description: Ingen dator, ingen Android Studio, ingen emulator. Så byggdes Novila, från första rad kod till Google Play, med bara en telefon.
+description: Utvecklad och testad i samma telefon. Så byggdes Novila med Claude, många sessioner samtidigt, Hive, Revyl och en egen verifieringskedja.
 ---
-Novila finns på Google Play. Varje rad kod, varje test och varje release är startad från min telefon. Jag har inte
-öppnat Android Studio en enda gång för Novila, och appen har aldrig körts i en emulator. Det här är berättelsen om hur
-det gick till, och varför det fungerade bättre än jag trodde.
+Novila finns på Google Play. Varje rad kod, varje test och varje release är startad från min telefon, och det är samma
+telefon som jag testar appen i. Det här är berättelsen om hur det gick till, och varför det fungerade bättre än jag
+trodde.
 
 ## Varför från mobilen?
 
@@ -28,23 +28,27 @@ Jag skriver till Claude Code på svenska vad jag vill: "Idag-fliken ska inte vis
 Som erfaren utvecklare var det den stora omställningen. Mitt jobb flyttade från att skriva kod till att bestämma vad som
 ska byggas, hur det ska kännas och när det är klart. Tangentbordet var aldrig flaskhalsen. Det var tydligheten.
 
-## Det svåraste: allt måste hända i molnet
+## Samma telefon bygger och testar
 
-Utan dator finns ingen emulator, ingen `adb` och ingen knapp som säger "kör". Allt bevis på att något fungerar måste
-skapas någon annanstans och komma tillbaka till telefonen.
+Telefonen är både min arbetsplats och min testenhet. Jag ber om en ändring, läser pull requesten, tittar på skärmarna och
+installerar sedan testbygget i samma telefon för att känna hur det faktiskt är att använda. Utvecklingen och testandet
+sker på samma ställe, några sekunder ifrån varandra.
 
-- **Ett kvitto, inte ett löfte.** Ett skript bygger appen och kör testerna i en molnsession och skriver ett kvitto som
-  hör till exakt den versionen av koden. Inget räknas som klart utan ett kvitto som håller.
-- **Skärmar som bilder.** Varje skärm i appen har en förhandsvisning som renderas till en skärmdump i testerna. Ändras
-  något i utseendet syns skillnaden som bild, och den bilden tittar jag på i telefonen.
-- **En egen byggpool.** När GitHubs vanliga byggen inte räckte byggde vi en pool av molnsessioner som verifierar
-  varandras ändringar, kör dem i ordning och mergar det som är grönt. Behövs mer kraft finns en egen byggmaskin i en
-  virtuell maskin.
-- **Även iPhone.** Det mesta av Novila är delad kod med iOS. iPhone-appen byggs på Mac-datorer i molnet och körs i en
-  simulator där, och jag ser resultatet i telefonen.
+Det som gör det möjligt är att allt tungt händer någon annanstans, i ett par verktyg som jobbar ihop:
 
-Det tog tid att få på plats. Men när det väl satt blev det tryggare än att bygga lokalt, eftersom ingenting byggde på
-"det fungerar på min dator".
+- **Claude, i många sessioner samtidigt.** Varje session i molnet har en enda uppgift: en funktion, en rättning, en text.
+  Flera sessioner arbetar parallellt på var sin gren, och jag hoppar mellan dem i telefonen.
+- **En egen verifieringskedja.** Ett skript bygger appen och kör testerna, och skriver ett kvitto som hör till exakt den
+  versionen av koden. Inget räknas som klart utan ett kvitto som håller. Varje skärm renderas också till en skärmdump,
+  så en ändring i utseendet syns som bild.
+- **En pool som verifierar.** En övervakande session tar emot grenar från de andra, låter varma verifieringssessioner
+  bygga och testa dem i ordning, låter en session granska utseendet och mergar det som är grönt.
+- **Hive.** Byggmaskiner i egna virtuella maskiner som tar över byggena när GitHubs vanliga inte räcker till.
+- **Revyl.** Det mesta av Novila är delad kod med iOS. iPhone-appen byggs på Revyls Mac-datorer i molnet och körs där, och
+  jag styr och ser den från telefonen.
+
+Det tog tid att få kedjan på plats. Men när den väl satt blev det tryggare än att bygga lokalt, eftersom ingenting
+byggde på "det fungerar på min dator".
 
 ## Ordning är allt
 
@@ -57,15 +61,15 @@ samma misstag aldrig gjort två gånger, oavsett vilken session som skriver kode
 
 ## Det som gick fortast
 
-Den första pull requesten öppnades den 14 oktober 2026. Ett slutet test på Google Play startade den 17 november, och i
-december blev Novila publik.
+Från den första pull requesten till en app på Google Play gick det fort, och mycket hände parallellt.
 
 - Runt 690 pull requests, nästan alla mergade.
 - Omkring 160 000 rader Kotlin, i 8 funktionsdelar och 25 kärnmoduler.
 - Hundratals testfiler och en skärmdump för varje förhandsvisning.
 
-Kalendern säger två månader, men det är inte två månader av arbete. Den tid jag faktiskt har lagt är otroligt kort.
-Mycket hände medan jag gjorde annat, och jag kom tillbaka till en färdig pull request att läsa.
+Novila är inget heltidsjobb. Allt är byggt sporadiskt, på kvällar och helger, en stund här och en stund där. Kalendern
+säger två månader, men den tid jag faktiskt har lagt är otroligt kort. Mycket hände medan jag gjorde annat: flera
+sessioner arbetade samtidigt, och jag kom tillbaka till färdiga pull requests att läsa.
 
 ![Idag-fliken i Novila](screens/today.webp)
 

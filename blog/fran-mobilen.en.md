@@ -1,10 +1,9 @@
 title: I built a whole app from my phone
 date: 2026-12-12
-description: No computer, no Android Studio, no emulator. How Novila was built, from the first line of code to Google Play, with nothing but a phone.
+description: Developed and tested on the same phone. How Novila was built with Claude, many sessions at once, Hive, Revyl and a verification pipeline of its own.
 ---
-Novila is on Google Play. Every line of code, every test and every release was started from my phone. I have not
-opened Android Studio once for Novila, and the app has never run in an emulator. This is the story of how that worked,
-and why it worked better than I expected.
+Novila is on Google Play. Every line of code, every test and every release was started from my phone, and it is the same
+phone I test the app on. This is the story of how that worked, and why it worked better than I expected.
 
 ## Why from a phone?
 
@@ -28,23 +27,28 @@ tests and opens a pull request. I read, ask, request changes and decide.
 As an experienced developer, that was the big shift. My job moved from writing code to deciding what gets built, how it
 should feel and when it is done. The keyboard was never the bottleneck. Clarity was.
 
-## The hard part: everything has to happen in the cloud
+## One phone builds and tests
 
-Without a computer there is no emulator, no `adb` and no button that says "run". Every proof that something works has
-to be made somewhere else and come back to the phone.
+The phone is both my workplace and my test device. I ask for a change, read the pull request, look at the screens and
+then install the test build on the same phone to feel what it is actually like to use. Development and testing happen in
+the same place, seconds apart.
 
-- **A receipt, not a promise.** A script builds the app and runs the tests in a cloud session, and writes a receipt that
-  belongs to exactly that version of the code. Nothing counts as done without a receipt that holds.
-- **Screens as pictures.** Every screen in the app has a preview that the tests render to a screenshot. When the look
-  changes, the difference shows as a picture, and I look at it on my phone.
-- **Our own build pool.** When GitHub's usual builds weren't enough, we built a pool of cloud sessions that verify each
-  other's changes, run them in order and merge what is green. When more power is needed, there is a build machine of
-  our own in a virtual machine.
-- **iPhone too.** Most of Novila is code shared with iOS. The iPhone app is built on Macs in the cloud and runs in a
-  simulator there, and I see the result on my phone.
+What makes that possible is that everything heavy happens somewhere else, in a few tools that work together:
 
-It took time to get in place. But once it was, it felt safer than building locally, because nothing relied on "it works
-on my machine".
+- **Claude, in many sessions at once.** Each session in the cloud has one task: a feature, a fix, a text. Several
+  sessions work in parallel on their own branches, and I move between them on my phone.
+- **A verification pipeline of our own.** A script builds the app and runs the tests, and writes a receipt that belongs
+  to exactly that version of the code. Nothing counts as done without a receipt that holds. Every screen is also
+  rendered to a screenshot, so a change in the look shows as a picture.
+- **A pool that verifies.** A supervising session takes branches from the others, has warm verifier sessions build and
+  test them in order, has one session review the look, and merges what is green.
+- **Hive.** Build machines in virtual machines of our own that take over the builds when GitHub's usual ones aren't
+  enough.
+- **Revyl.** Most of Novila is code shared with iOS. The iPhone app is built on Revyl's Macs in the cloud and runs there,
+  and I drive it and watch it from my phone.
+
+It took time to get the pipeline in place. But once it was, it felt safer than building locally, because nothing relied
+on "it works on my machine".
 
 ## Order is everything
 
@@ -58,15 +62,15 @@ last resort. So the same mistake is never made twice, whichever session writes t
 
 ## What went fastest
 
-The first pull request was opened on 14 October 2026. A closed test on Google Play started on 17 November, and in
-December Novila went public.
+From the first pull request to an app on Google Play went fast, and a lot happened in parallel.
 
 - Around 690 pull requests, nearly all of them merged.
 - About 160,000 lines of Kotlin, in 8 feature parts and 25 core modules.
 - Hundreds of test files and a screenshot for every preview.
 
-The calendar says two months, but that isn't two months of work. The time I actually put in is remarkably short. A lot
-happened while I was doing other things, and I came back to a finished pull request to read.
+Novila isn't a full-time job. All of it was built now and then, on evenings and weekends, a while here and a while
+there. The calendar says two months, but the time I actually put in is remarkably short. A lot happened while I was
+doing other things: several sessions worked at once, and I came back to finished pull requests to read.
 
 ![The Today tab in Novila](screens/today.webp)
 
