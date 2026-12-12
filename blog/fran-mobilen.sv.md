@@ -19,7 +19,7 @@ Tre skäl, och alla tre är sanna.
 En sak för att undvika missförstånd: AI:n är verktyget jag bygger *med*. Appen själv har ingen AI. Varje råd i Novila
 kommer från fasta, testade regler på telefonen, och appen säger alltid varför.
 
-## Hur en dag ser ut
+## Hur en kväll ser ut
 
 Jag skriver till Claude Code på svenska vad jag vill: "Idag-fliken ska inte visa en nolla innan man loggat något", eller
 "lägg till en övning för bålen". En session i molnet hämtar koden, läser reglerna för just den delen av appen, gör

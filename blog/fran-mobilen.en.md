@@ -18,7 +18,7 @@ Three reasons, and all three are true.
 One thing, to avoid a misunderstanding: AI is the tool I build *with*. The app itself has no AI. Every piece of advice in
 Novila comes from fixed, tested rules on the phone, and the app always says why.
 
-## What a day looks like
+## What an evening looks like
 
 I tell Claude Code what I want: "Today shouldn't show a zero before anything is logged", or "add an exercise for the
 core". A session in the cloud fetches the code, reads the rules for that part of the app, makes the change, runs the
