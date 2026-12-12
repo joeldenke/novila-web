@@ -42,8 +42,8 @@ What makes that possible is that everything heavy happens somewhere else, in a f
   rendered to a screenshot, so a change in the look shows as a picture.
 - **A pool that verifies.** A supervising session takes branches from the others, has warm verifier sessions build and
   test them in order, has one session review the look, and merges what is green.
-- **Hive.** Build machines in virtual machines of our own that take over the builds when GitHub's usual ones aren't
-  enough.
+- **Hive.** A place where agents split a bigger job into parallel pieces, each on its own machine and its own branch.
+  Hive's machines also build Novila when GitHub's usual builds aren't enough.
 - **Revyl.** Most of Novila is code shared with iOS. The iPhone app is built on Revyl's Macs in the cloud and runs there,
   and I drive it and watch it from my phone.
 
