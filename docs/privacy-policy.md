@@ -22,7 +22,7 @@ kept, who can see it and what you can do about it.
 
 ### What Novila handles
 
-What you enter yourself: your name, birth year, height, weight and body measurements, the town you pick so Novila can work out sunrise and sunset on the phone (chosen from a list, never your location), and the results of *Stand steady*'s two tests (how many times you rose from a chair in 30 seconds and the balance stage you held), shown only as your own results over time; your sleep (with what may have
+What you enter yourself: your name, the name you may give your coach, birth year, height, weight and body measurements, the town you pick so Novila can work out sunrise and sunset on the phone (chosen from a list, never your location), and the results of *Stand steady*'s two tests (how many times you rose from a chair in 30 seconds and the balance stage you held), shown only as your own results over time; your sleep (with what may have
 affected a night, such as your period, and causes you write yourself, like sauna, with the nights you mark them), food (with the meals you write in your own words and star, for quick logging, and the time of day you
 log a meal, to draw the day's meals),
 drinks and workouts, with the repetitions and weights you did and effort and pain after a session; how much energy you
@@ -234,7 +234,7 @@ vem som kan se det och vad du kan göra åt det.
 
 ### Vad Novila hanterar
 
-Det du själv fyller i: ditt namn, födelseår, längd, vikt och kroppsmått, orten du väljer så att Novila kan räkna ut när solen går upp och ner på telefonen (vald ur en lista, aldrig din plats), och resultaten av *Stå stadigts* två tester (hur många gånger du reste dig från en stol på 30 sekunder och balanssteget du klarade), som bara visas som dina egna resultat över tid, din sömn (med det som kan ha påverkat natten,
+Det du själv fyller i: ditt namn, namnet du kan ge din coach, födelseår, längd, vikt och kroppsmått, orten du väljer så att Novila kan räkna ut när solen går upp och ner på telefonen (vald ur en lista, aldrig din plats), och resultaten av *Stå stadigts* två tester (hur många gånger du reste dig från en stol på 30 sekunder och balanssteget du klarade), som bara visas som dina egna resultat över tid, din sömn (med det som kan ha påverkat natten,
 till exempel mens, och orsaker du skriver själv, som bastu, med nätterna du markerar dem), kost (med måltiderna du skriver med egna ord och stjärnmärker, för snabbloggning, och klockslaget du
 loggar en måltid, för att rita dagens måltider), dryck och dina
 pass, med repetitionerna och vikterna du gjorde och ansträngning och smärta efter ett pass, hur mycket ork du säger att du
