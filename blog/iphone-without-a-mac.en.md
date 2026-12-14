@@ -57,6 +57,8 @@ The trial ran on 5 December on an iPhone simulator on [Revyl](https://revyl.com)
 recording on my phone and decided: this holds. Two days later the whole app started for the first time, with the intro
 in Swedish, four tabs and navigation back and forth.
 
+![Novila's intro on iPhone, recorded on Revyl](images/iphone-intro.webp)
+
 ## How it's built without a Mac
 
 The missing piece came from [Hive](https://hive.codes). That's where I got the tip about Revyl, and Revyl is
@@ -98,7 +100,7 @@ recipes, so your session shows on the lock screen and in the Dynamic Island.
 And the same promise as on Android: your data stays on your phone. The app collects nothing, sends nothing and has no
 AI.
 
-![The Today tab in Novila](screens/today.webp)
+![The Today tab in Novila on iPhone, with the SwiftUI tab bar, recorded on Revyl](images/iphone-today.webp)
 
 ## Where it stands
 

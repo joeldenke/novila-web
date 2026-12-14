@@ -57,6 +57,8 @@ Provet kördes den 5 december på en iPhone-simulator i [Revyl](https://revyl.co
 inspelningen i telefonen och bestämde: det här håller. Två dagar senare startade hela appen för första gången, med
 introduktionen på svenska, fyra flikar och navigering fram och tillbaka.
 
+![Novilas introduktion på iPhone, inspelad i Revyl](images/iphone-intro.webp)
+
 ## Så byggs den utan Mac
 
 Pusselbiten som saknades kom från [Hive](https://hive.codes). Där fick jag tipset om Revyl, och Revyl är integrerat i
@@ -97,7 +99,7 @@ passet syns på låsskärmen och i Dynamic Island.
 
 Och samma löfte som på Android: din data stannar på din telefon. Appen samlar inget, skickar inget och har ingen AI.
 
-![Idag-fliken i Novila](screens/today.webp)
+![Idag-fliken i Novila på iPhone, med flikraden i SwiftUI, inspelad i Revyl](images/iphone-today.webp)
 
 ## Var det står nu
 
