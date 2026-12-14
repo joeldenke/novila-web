@@ -13,9 +13,13 @@ An iPhone app can only be built on a Mac. I don't have one, and I develop from m
 So the question wasn't only *how* the app should look on iPhone, but how much of it could be built and tested without
 a Mac at all.
 
-## Two roads
+## Three roads
 
-I thought for a long time about two ways to share the code. One was Rust: write the core once and reach it from both
+The first road was the classic one: a fully native iPhone app in Swift, with everything built a second time. It gives
+the most iPhone feel, but also two apps to build, test and keep in step, forever. For a project built on evenings and
+weekends, it wasn't worth it.
+
+Then I thought for a long time about two ways to share the code. One was Rust: write the core once and reach it from both
 Kotlin and Swift through [UniFFI](https://mozilla.github.io/uniffi-rs/), which generates the bridge between the
 languages. The other was Compose Multiplatform, where the Kotlin code Novila already has runs on both.
 
@@ -40,8 +44,8 @@ Multiplatform the same screens do too. That became the foundation:
   iPhone app and gets iOS's glass where it belongs.
 - **What only exists on iPhone is Swift.** The widget, Live Activities, Apple Health, Siri and Shortcuts.
 
-The alternative was to rewrite every screen in SwiftUI. But the interface is around 54,000 lines, and anything that only
-exists in Swift can only be proven on a Mac. Writing it twice, and keeping two versions in step, was the big risk. The
+Rewriting every screen in SwiftUI stayed as the fallback. But the interface is around 54,000 lines, and anything that
+only exists in Swift can only be proven on a Mac. The
 price of sharing is a slightly larger app, and I took it.
 
 ## The test that decided it
@@ -52,6 +56,8 @@ right, the whole plan would be swapped for SwiftUI everywhere.
 The trial ran on 5 December on an iPhone simulator on [Revyl](https://revyl.com)'s Macs in the cloud. I watched the
 recording on my phone and decided: this holds. Two days later the whole app started for the first time, with the intro
 in Swedish, four tabs and navigation back and forth.
+
+![Novila's intro on iPhone, recorded on Revyl](iphone-intro.webp)
 
 ## How it's built without a Mac
 
@@ -94,7 +100,7 @@ recipes, so your session shows on the lock screen and in the Dynamic Island.
 And the same promise as on Android: your data stays on your phone. The app collects nothing, sends nothing and has no
 AI.
 
-![The Today tab in Novila](screens/today.webp)
+![The Today tab in Novila on iPhone, with the SwiftUI tab bar, recorded on Revyl](iphone-today.webp)
 
 ## Where it stands
 

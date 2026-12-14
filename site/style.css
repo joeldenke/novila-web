@@ -438,6 +438,14 @@ html[data-light] .horizon {
   border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
+/* iPhone, coming soon: the same pill, quieter (no store yet, so it links to the blog post about it). The phone is
+   drawn as an outline, not Apple's logo. */
+
+.play.soon {
+  background: transparent;
+  border-style: dashed;
+}
+
 .play-icon {
   width: 26px;
   height: 28px;
