@@ -13,9 +13,13 @@ En iPhone-app kan bara byggas på en Mac. Jag har ingen, och jag utvecklar från
 Så frågan var inte bara *hur* appen skulle se ut på iPhone, utan hur mycket som över huvud taget kunde byggas och
 testas utan en Mac.
 
-## Två vägar
+## Tre vägar
 
-Jag funderade länge på två sätt att dela koden. Det ena var Rust: skriva kärnan en gång och nå den från både Kotlin och
+Den första vägen var den klassiska: en helt egen iPhone-app i Swift, där allt byggs en gång till. Det ger mest
+iPhone-känsla, men också två appar att bygga, testa och hålla i takt, för alltid. För ett projekt som byggs på kvällar
+och helger var det inte värt det.
+
+Sedan funderade jag länge på två sätt att dela koden. Det ena var Rust: skriva kärnan en gång och nå den från både Kotlin och
 Swift via [UniFFI](https://mozilla.github.io/uniffi-rs/), som genererar bryggan mellan språken. Det andra var Compose
 Multiplatform, där Kotlin-koden Novila redan har körs på båda.
 
@@ -40,8 +44,8 @@ Multiplatform även samma skärmar. Det blev grunden:
   iPhone-app och får iOS-glaset där det hör hemma.
 - **Det som bara finns på iPhone är Swift.** Widgeten, Live Activities, Apple Hälsa, Siri och Genvägar.
 
-Alternativet var att skriva om varje skärm i SwiftUI. Men gränssnittet är runt 54 000 rader, och allt som bara finns i
-Swift kan bara bevisas på en Mac. Att skriva det två gånger, och hålla två versioner i takt, var den stora risken. Priset
+Att skriva om varje skärm i SwiftUI fanns kvar som reserv. Men gränssnittet är runt 54 000 rader, och allt som bara
+finns i Swift kan bara bevisas på en Mac. Priset
 för att dela är en något större app, och det tog jag.
 
 ## Testet som avgjorde
