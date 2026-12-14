@@ -478,7 +478,8 @@ html[data-light] .horizon {
   width: 100%;
   max-width: 300px;
   padding: 8px;
-  border-radius: 46px;
+  /* As a share of the phone, so a small phone keeps the shape of a big one (46 px on a 300 px wide phone). */
+  border-radius: 15.3% / 7.1%;
   background: #151917;
   box-shadow:
     inset 0 0 0 1.5px rgba(243, 239, 230, 0.14),
@@ -509,7 +510,7 @@ html[data-light] .horizon {
   position: relative;
   overflow: hidden;
   aspect-ratio: 1078 / 2400;
-  border-radius: 38px;
+  border-radius: 13.4% / 6%;
   background: var(--ink);
 }
 
