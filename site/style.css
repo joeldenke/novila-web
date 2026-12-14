@@ -564,6 +564,8 @@ html[data-light] .horizon {
 
 .pair {
   gap: 16px;
+  /* The second phone sits lower; without this the first is stretched to the pair's height, a band below its screen. */
+  align-items: flex-start;
 }
 
 .pair .phone {
