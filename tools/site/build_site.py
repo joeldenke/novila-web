@@ -357,7 +357,11 @@ def blog_image(alt, name):
         source, src = BLOG / "images" / name, f"/blog/images/{name}"
     if not source.is_file() or ".." in name:
         sys.exit(f"A post shows an image that isn't there: {name}")
-    return f'<figure><img src="{src}" alt="{html.escape(alt)}" loading="lazy"></figure>'
+    img = f'<img src="{src}" alt="{html.escape(alt)}" loading="lazy">'
+    if name.startswith("iphone-"):
+        # A whole iPhone screen, recorded with its status bar and Dynamic Island: shown in an iPhone's frame.
+        return f'<figure><div class="iphone">{img}</div></figure>'
+    return f"<figure>{img}</figure>"
 
 
 def post(entry, lang, translations):

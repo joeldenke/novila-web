@@ -976,6 +976,57 @@ body > main.document {
   border-radius: 24px;
 }
 
+/* A blog post's iPhone screen (blog/images/iphone-*.webp, a whole screen with its own Dynamic Island): a slim dark
+   frame with evenly round corners, the side button on the right and the action and volume buttons on the left.
+   Corners are a share of the phone, so it keeps its shape at any width. */
+
+.iphone {
+  position: relative;
+  width: min(100%, 300px);
+  margin: 0 auto;
+  padding: 7px;
+  border-radius: 16% / 7.4%;
+  background: #151917;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(243, 239, 230, 0.14),
+    0 40px 80px -30px rgba(0, 0, 0, 0.8);
+}
+
+.iphone::before,
+.iphone::after {
+  content: "";
+  position: absolute;
+  width: 3px;
+}
+
+.iphone::before {
+  right: -3px;
+  top: 27%;
+  height: 11%;
+  border-radius: 0 2px 2px 0;
+  background: #262b28;
+}
+
+.iphone::after {
+  left: -3px;
+  top: 18%;
+  height: 23%;
+  border-radius: 2px 0 0 2px;
+  background: linear-gradient(
+    #262b28 0 17%,
+    transparent 17% 30%,
+    #262b28 30% 60%,
+    transparent 60% 70%,
+    #262b28 70% 100%
+  );
+}
+
+.document .iphone img {
+  width: 100%;
+  max-width: none;
+  border-radius: 14% / 6.4%;
+}
+
 .blog-intro {
   margin-bottom: 24px;
 }
