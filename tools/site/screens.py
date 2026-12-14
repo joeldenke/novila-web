@@ -22,9 +22,9 @@ REFS = "src/test/screenshots/se.novila.feature"
 # A phone shows the top of a screen at 20:9 (1078 x 2400 px on a 2.625x phone); the page sets it at most 300 px wide.
 PHONE = 2400 / 1078
 PHONE_WIDTH = 600
-# The previews start at the very top, where the camera sits; the phone's status bar (24 dp of a 411 dp wide screen) is
-# added above them in the screen's own top colour, so nothing is drawn under the camera.
-STATUS_BAR = 24 / 411
+# The previews start at the very top; the site draws them in an iPhone, so its status bar (54 pt of a 393 pt wide
+# screen) is added above them in the screen's own top colour, so nothing is drawn under the Dynamic Island.
+STATUS_BAR = 54 / 393
 QUALITY = 82
 
 T = "feature/training/" + REFS + ".training."
