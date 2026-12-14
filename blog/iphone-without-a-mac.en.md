@@ -13,6 +13,16 @@ An iPhone app can only be built on a Mac. I don't have one, and I develop from m
 So the question wasn't only *how* the app should look on iPhone, but how much of it could be built and tested without
 a Mac at all.
 
+## Two roads
+
+I thought for a long time about two ways to share the code. One was Rust: write the core once and reach it from both
+Kotlin and Swift through [UniFFI](https://mozilla.github.io/uniffi-rs/), which generates the bridge between the
+languages. The other was Compose Multiplatform, where the Kotlin code Novila already has runs on both.
+
+Rust would have given a neat, fast core, but the screens would still have had to be written twice, and every piece on
+the iPhone side would have needed a Mac just to be tested. Testing is hard to get right when you don't own a computer
+or an iPhone. That settled it.
+
 ## The decision: share everything that can be shared
 
 Novila is written in Kotlin. With Kotlin Multiplatform the same code runs on both Android and iPhone, and with Compose
@@ -41,11 +51,15 @@ in Swedish, four tabs and navigation back and forth.
 
 ## How it's built without a Mac
 
+The missing piece came from [Hive](https://hive.codes). That's where I got the tip about Revyl, and Revyl is
+integrated into Hive. It worked straight away: now I can build the iPhone app and run it both in a simulator and on a
+real iPhone in the cloud, from my phone.
+
 The work is split between two kinds of machines:
 
 - **Linux in the cloud** writes the code, runs the tests for the shared logic and checks that the Kotlin code for
   iPhone compiles. That's where nearly everything happens.
-- **Revyl's Macs** build the iPhone app and run it in a simulator. I watch and drive it in my phone's browser. They're
+- **Revyl's Macs** build the iPhone app and run it in a simulator or on a real iPhone. I watch and drive it in my phone's browser. They're
   used only when something on iPhone needs proving, not for every change.
 
 The more that is shared, the more can be proven on Linux, and the less often a Mac is needed.
@@ -82,8 +96,7 @@ AI.
 
 The Apple account, the app's place in App Store Connect, the texts and the privacy details are done. The next step is
 the first real build for TestFlight, signed and uploaded from a Mac in the cloud. Then the first testers get to try it
-on their own iPhones, and only there can some things really be felt: the haptics, VoiceOver and the bounce when you
-scroll.
+on their own iPhones and say how the haptics, VoiceOver and the bounce when you scroll feel in the hand.
 
 I'll write here when it's ready to try. Until then, Novila is on
 [Google Play](https://play.google.com/store/apps/details?id=se.novila).

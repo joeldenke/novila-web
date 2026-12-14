@@ -13,6 +13,16 @@ En iPhone-app kan bara byggas på en Mac. Jag har ingen, och jag utvecklar från
 Så frågan var inte bara *hur* appen skulle se ut på iPhone, utan hur mycket som över huvud taget kunde byggas och
 testas utan en Mac.
 
+## Två vägar
+
+Jag funderade länge på två sätt att dela koden. Det ena var Rust: skriva kärnan en gång och nå den från både Kotlin och
+Swift via [UniFFI](https://mozilla.github.io/uniffi-rs/), som genererar bryggan mellan språken. Det andra var Compose
+Multiplatform, där Kotlin-koden Novila redan har körs på båda.
+
+Rust hade gett en snygg, snabb kärna, men skärmarna hade fortfarande behövt skrivas två gånger, och varje bit på
+iPhone-sidan hade krävt en Mac för att ens testas. Det är svårt att få till testning när man inte äger en dator eller en
+iPhone. Det fällde avgörandet.
+
 ## Beslutet: dela allt som går
 
 Novila är skrivet i Kotlin. Med Kotlin Multiplatform kan samma kod köras på både Android och iPhone, och med Compose
@@ -41,11 +51,15 @@ introduktionen på svenska, fyra flikar och navigering fram och tillbaka.
 
 ## Så byggs den utan Mac
 
+Pusselbiten som saknades kom från [Hive](https://hive.codes). Där fick jag tipset om Revyl, och Revyl är integrerat i
+Hive. Det fungerade direkt: nu kan jag bygga iPhone-appen och köra den både i en simulator och på en riktig iPhone i
+molnet, från min telefon.
+
 Arbetet delas mellan två sorters maskiner:
 
 - **Linux i molnet** skriver koden, kör testerna för den delade logiken och kontrollerar att Kotlin-koden för iPhone
   kompilerar. Det är där nästan allt händer.
-- **Revyls Mac-datorer** bygger iPhone-appen och kör den i en simulator. Jag ser och styr den i telefonens webbläsare.
+- **Revyls Mac-datorer** bygger iPhone-appen och kör den i en simulator eller på en riktig iPhone. Jag ser och styr den i telefonens webbläsare.
   De används bara när något på iPhone behöver bevisas, inte för varje ändring.
 
 Ju mer som är delat, desto mer kan bevisas på Linux, och desto mer sällan behövs en Mac.
@@ -81,8 +95,7 @@ Och samma löfte som på Android: din data stannar på din telefon. Appen samlar
 
 Apple-kontot, appens plats i App Store Connect, texterna och integritetsuppgifterna är klara. Nästa steg är det första
 riktiga bygget till TestFlight, signerat och uppladdat från en Mac i molnet. Sedan får de första testarna prova den på
-sina egna iPhones, och det är först där vissa saker kan kännas på riktigt: vibrationerna, VoiceOver och hur det
-studsar när man scrollar.
+sina egna iPhones och säga hur vibrationerna, VoiceOver och studsen när man scrollar känns i handen.
 
 Jag skriver här när den finns att prova. Tills dess finns Novila på
 [Google Play](https://play.google.com/store/apps/details?id=se.novila&hl=sv).
