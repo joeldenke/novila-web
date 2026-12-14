@@ -22,6 +22,9 @@ REFS = "src/test/screenshots/se.novila.feature"
 # A phone shows the top of a screen at 20:9 (1078 x 2400 px on a 2.625x phone); the page sets it at most 300 px wide.
 PHONE = 2400 / 1078
 PHONE_WIDTH = 600
+# The previews start at the very top, where the camera sits; the phone's status bar (24 dp of a 411 dp wide screen) is
+# added above them in the screen's own top colour, so nothing is drawn under the camera.
+STATUS_BAR = 24 / 411
 QUALITY = 82
 
 T = "feature/training/" + REFS + ".training."
@@ -68,6 +71,11 @@ def main() -> None:
     for name, (source, part, width) in SCREENS.items():
         image = Image.open(app / source).convert("RGB")
         if part:
+            bar = round(image.width * STATUS_BAR)
+            padded = Image.new("RGB", (image.width, image.height + bar))
+            padded.paste(image.crop((0, 0, image.width, 1)).resize((image.width, bar)), (0, 0))
+            padded.paste(image, (0, bar))
+            image = padded
             height = round(image.width * part)
             if image.height < height:
                 sys.exit(f"{source} is {image.size}, shorter than the {height} px a device shows")
