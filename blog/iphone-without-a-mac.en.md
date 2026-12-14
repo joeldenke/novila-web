@@ -1,9 +1,9 @@
 title: An iPhone app without a Mac
 date: 2026-12-14
-description: Novila is on Android. Now the iPhone app is on its way, built from the same phone, without a Mac of my own. How it went, with Kotlin Multiplatform, SwiftUI and Revyl's Macs in the cloud.
+description: Novila is on Android. Now the iPhone app is in TestFlight, built from the same phone, without a Mac of my own. How it went, with Kotlin Multiplatform, SwiftUI and Revyl's Macs in the cloud.
 ---
 Novila was built from my phone, and that phone is an Android. Even so, people asked early: is it coming to iPhone? The
-answer is yes, and it is nearly there. This is the story of building an iPhone app without owning a Mac.
+answer is yes, and the first version is now in TestFlight. This is the story of building an iPhone app without owning a Mac.
 
 ## The problem
 
@@ -98,8 +98,9 @@ AI.
 
 ## Where it stands
 
-The Apple account, the app's place in App Store Connect, the texts and the privacy details are done. The next step is
-the first real build for TestFlight, signed and uploaded from a Mac in the cloud. Then the first testers get to try it
+The Apple account, the app's place in App Store Connect, the texts and the privacy details are done. And the first real
+build is finished in TestFlight, signed and uploaded from a Mac in the cloud, without me touching a Mac. Now the first
+testers get to try it
 on their own iPhones and say how the haptics, VoiceOver and the bounce when you scroll feel in the hand.
 
 I'll write here when it's ready to try. Until then, Novila is on

@@ -1,9 +1,9 @@
 title: En iPhone-app utan Mac
 date: 2026-12-14
-description: Novila finns på Android. Nu är iPhone-appen på väg, byggd från samma telefon, utan en egen Mac. Så gick resan, med Kotlin Multiplatform, SwiftUI och Revyls Mac-datorer i molnet.
+description: Novila finns på Android. Nu finns iPhone-appen i TestFlight, byggd från samma telefon, utan en egen Mac. Så gick resan, med Kotlin Multiplatform, SwiftUI och Revyls Mac-datorer i molnet.
 ---
 Novila byggdes från min telefon, och den telefonen är en Android. Ändå frågade folk tidigt: kommer den till iPhone? Svaret
-är ja, och den är nästan där. Det här är berättelsen om hur man bygger en iPhone-app utan att äga en Mac.
+är ja, och den första versionen finns nu i TestFlight. Det här är berättelsen om hur man bygger en iPhone-app utan att äga en Mac.
 
 ## Problemet
 
@@ -97,8 +97,8 @@ Och samma löfte som på Android: din data stannar på din telefon. Appen samlar
 
 ## Var det står nu
 
-Apple-kontot, appens plats i App Store Connect, texterna och integritetsuppgifterna är klara. Nästa steg är det första
-riktiga bygget till TestFlight, signerat och uppladdat från en Mac i molnet. Sedan får de första testarna prova den på
+Apple-kontot, appens plats i App Store Connect, texterna och integritetsuppgifterna är klara. Och det första
+riktiga bygget är färdigt i TestFlight, signerat och uppladdat från en Mac i molnet, utan att jag rört en Mac. Nu får de första testarna prova den på
 sina egna iPhones och säga hur vibrationerna, VoiceOver och studsen när man scrollar känns i handen.
 
 Jag skriver här när den finns att prova. Tills dess finns Novila på
