@@ -23,6 +23,10 @@ Rust would have given a neat, fast core, but the screens would still have had to
 the iPhone side would have needed a Mac just to be tested. Testing is hard to get right when you don't own a computer
 or an iPhone. That settled it.
 
+The ground was also prepared. While Novila was still Android only, I built its modules with Kotlin Multiplatform in
+mind, and chose AndroidX libraries that support it: Room for the day log, DataStore for the settings, and Jetpack's
+ViewModel and lifecycle. When it was time for iPhone, the code mostly had to move, not be rewritten.
+
 ## The decision: share everything that can be shared
 
 Novila is written in Kotlin. With Kotlin Multiplatform the same code runs on both Android and iPhone, and with Compose
