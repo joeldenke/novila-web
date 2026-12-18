@@ -101,8 +101,8 @@ the latest summary until the next one replaces it. Without a paired watch nothin
 the watch's motion sensor to count your repetitions; the readings stay in memory and
 are gone when the set ends. While a session runs, the watch shows it on the watch face and keeps it going with the
 screen off, as a running workout. For that the watch app has the permissions to run a workout in the background, to
-keep the watch awake until the session ends and to show a notification, which it asks for the first time you start a
-session. The tile that starts the session shows the summary from the phone and reads nothing else.
+keep the watch awake until the session ends, to vibrate when a rest is over and to show a notification, which it asks
+for the first time you start a session. The tile that starts the session shows the summary from the phone and reads nothing else.
 
 If you want, the watch shows your heart rate on the set and rest screens while a session runs. It asks first, when you
 tap *Show your heart rate* before a session, and the session works the same if you say no. The heart rate comes from
