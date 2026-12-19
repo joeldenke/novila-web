@@ -15,7 +15,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 12 December 2026*
+*Updated 18 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -23,12 +23,12 @@ kept, who can see it and what you can do about it.
 ### What Novila handles
 
 What you enter yourself: your name, the name you may give your coach, birth year, height, weight and body measurements, the town you pick so Novila can work out sunrise and sunset on the phone (chosen from a list, never your location), and the results of *Stand steady*'s two tests (how many times you rose from a chair in 30 seconds and the balance stage you held), shown only as your own results over time; your sleep (with what may have
-affected a night, such as your period, and causes you write yourself, like sauna, with the nights you mark them), food (with the meals you write in your own words and star, for quick logging, and the time of day you
+affected a night, such as your period or night sweats, and causes you write yourself, like sauna, with the nights you mark them), food (with the meals you write in your own words and star, for quick logging, and the time of day you
 log a meal, to draw the day's meals),
-drinks and workouts, with the repetitions and weights you did and effort and pain after a session; how much energy you
+drinks and workouts, with the repetitions and weights you did, effort and pain after a session and the short note you may write on an activity; a short line about what was good in your day, if you follow *A good thing today*; how much energy you
 say you have on a day, if you answer Today's question about it; your answers to the training and
 sleep coaches (with your shifts, if you turn on shift work); your food preferences, including allergies, the recipes you write yourself and the ones you have cooked lately; if you turn on *Follow
-your cycle*, the days of your period and the symptoms you log, which are deleted when you turn it off; and your goals (with the direction you choose and, toward a race, its date, sport and distance),
+your cycle* (*Periods and menopause*), the days of your period and the symptoms you log, also those of menopause such as hot flashes and night sweats, and whether you use the pill, a ring, a patch or an implant (never which), which are deleted when you turn it off; and your goals (with the direction you choose and, toward a race, its date, sport and distance),
 the habits you choose to keep (with the days you kept them, your monthly answers on how automatic each feels, and
 the ones you let go), quiet mode (whether it is on, whether little energy turns it on, the habits you pick as most important on a quiet day, the days it
 was on and, when you pause the week because life happens, the reason you pick (a cold, travel, a heavy week or a new parent) and its length), the experiments you start (the question, which
@@ -147,7 +147,7 @@ in Health Connect.
 ### How long it is kept
 
 What you log is kept on the phone until you change or delete it, use *Delete all data* or uninstall Novila. The days
-of your period and your symptoms are deleted when you turn off *Follow your cycle*. The copy of what was read from
+of your period and your symptoms are deleted when you turn off *Periods and menopause*, each part's when you turn off that part. The copy of what was read from
 Health Connect is replaced at every read and removed when access is turned off or you delete your data.
 
 ### Why Novila may handle it
@@ -183,8 +183,8 @@ whether you wrote a review.
 
 Novila for iPhone handles the same things in the same way, with Apple's parts in place of Android's and Google's.
 What you log is encrypted on the phone with a key kept in the iPhone's Keychain, only on that phone, and is left out
-of iCloud and computer backups. In place of Health Connect, Novila can read the same kinds of data from the Health
-app (steps, active energy, workouts, sleep, resting heart rate and heart rate variability), only what you allow in
+of iCloud and computer backups. In place of Health Connect, Novila can read steps, active energy, workouts and sleep
+from the Health app (resting heart rate and heart rate variability are not read on iPhone), only what you allow in
 Apple's own dialog, for the same purposes and with the same limits as above: Novila never writes to the Health app,
 never puts what it read in iCloud and never sends or shares it. You turn off access in the Health app's settings.
 Parts that depend on Android, such as Bedtime mode, Quick Settings tiles and Android's pickers, are not on iPhone
@@ -209,8 +209,12 @@ nothing itself, and the app has no tracking and no code that connects to the int
 
 Novila is made for adults and is not directed at children. Where a law makes Google Play share your age range
 (California and Brazil, from 2027), Novila asks Google Play for it each time it opens. If Google Play says you are
-under 18, Novila shows only that it is made for adults. The age range is never saved or sent anywhere, and where no
-such law applies, Novila asks nothing.
+under 18, Novila shows only that it is made for adults. The age range is never saved or sent anywhere. Novila keeps
+only a yes or no on your phone, encrypted like everything else, that says Google Play last said you are under 18;
+while it is there, Novila sends no reminders or notifications, its widget says only that Novila is made for adults,
+its quick settings tiles do nothing and it reads nothing from Health Connect. Nothing you logged is deleted, and
+automatic backups go on. When Google Play no longer says you are under 18, or can't say, the yes or no is removed and
+everything works as before. Where no such law applies, Novila asks nothing.
 
 ### Who is behind Novila
 
@@ -227,7 +231,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 12 december 2026*
+*Uppdaterad 18 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -235,12 +239,12 @@ vem som kan se det och vad du kan göra åt det.
 ### Vad Novila hanterar
 
 Det du själv fyller i: ditt namn, namnet du kan ge din coach, födelseår, längd, vikt och kroppsmått, orten du väljer så att Novila kan räkna ut när solen går upp och ner på telefonen (vald ur en lista, aldrig din plats), och resultaten av *Stå stadigts* två tester (hur många gånger du reste dig från en stol på 30 sekunder och balanssteget du klarade), som bara visas som dina egna resultat över tid, din sömn (med det som kan ha påverkat natten,
-till exempel mens, och orsaker du skriver själv, som bastu, med nätterna du markerar dem), kost (med måltiderna du skriver med egna ord och stjärnmärker, för snabbloggning, och klockslaget du
+till exempel mens eller nattsvettningar, och orsaker du skriver själv, som bastu, med nätterna du markerar dem), kost (med måltiderna du skriver med egna ord och stjärnmärker, för snabbloggning, och klockslaget du
 loggar en måltid, för att rita dagens måltider), dryck och dina
-pass, med repetitionerna och vikterna du gjorde och ansträngning och smärta efter ett pass, hur mycket ork du säger att du
+pass, med repetitionerna och vikterna du gjorde, ansträngning och smärta efter ett pass och den korta anteckning du kan skriva på en aktivitet, en kort rad om vad som var bra under dagen om du följer *En bra sak i dag*, hur mycket ork du säger att du
 har en dag, om du svarar på frågan om det på Idag, dina svar till tränings- och sömncoachen (med dina skift, om du slår på skiftarbete),
-dina matpreferenser, även allergier, recepten du själv skriver och de du har lagat på sistone, om du slår på *Mens och träning* även dina mensdagar
-och symtomen du loggar, som raderas när du stänger av den, och dina mål (med riktningen du väljer och, mot ett lopp, dess datum, gren och distans), vanorna du väljer att behålla (med dagarna
+dina matpreferenser, även allergier, recepten du själv skriver och de du har lagat på sistone, om du slår på *Mens och klimakteriet* även dina mensdagar
+och symtomen du loggar, också klimakteriets som värmevallningar och nattsvettningar, och om du tar p-piller eller har p-ring, p-plåster eller p-stav (aldrig vilket), som raderas när du stänger av den, och dina mål (med riktningen du väljer och, mot ett lopp, dess datum, gren och distans), vanorna du väljer att behålla (med dagarna
 du höll dem, dina svar varje månad om hur automatisk varje vana känns och de du har släppt), lugnt läge (om det är på,
 om lite ork ska slå på det, vanorna du väljer som viktigast en lugn dag, dagarna det var på och, när du pausar veckan för att livet händer, orsaken du väljer (förkylning, resa, en tung vecka eller nybliven förälder) och hur länge), experimenten du startar (frågan, vilka dagar som var med och utan och dagarna du säger att du inte
 följde; svaret räknas ut ur dina nätter varje gång och sparas aldrig), det du säger till Novila när du svarar *Passar
@@ -361,7 +365,7 @@ hanteras i Health Connect.
 ### Hur länge det sparas
 
 Det du loggar sparas i telefonen tills du ändrar eller raderar det, använder *Radera all data* eller avinstallerar
-Novila. Mensdagarna och symtomen raderas när du stänger av *Mens och träning*. Kopian av det som lästes från Health
+Novila. Mensdagarna och symtomen raderas när du stänger av *Mens och klimakteriet*, varje dels när du stänger av den delen. Kopian av det som lästes från Health
 Connect ersätts vid varje läsning och tas bort när åtkomsten stängs av eller du raderar dina data.
 
 ### Varför Novila får hantera det
@@ -398,8 +402,8 @@ skrev en recension.
 
 Novila för iPhone hanterar samma saker på samma sätt, med Apples delar i stället för Androids och Googles. Det du
 loggar krypteras i telefonen med en nyckel i iPhonens nyckelring, bara i den telefonen, och hålls utanför
-säkerhetskopior i iCloud och på datorn. I stället för Health Connect kan Novila läsa samma sorters uppgifter från
-appen Hälsa (steg, aktiva kalorier, träningspass, sömn, vilopuls och hjärtfrekvensvariabilitet), bara det du
+säkerhetskopior i iCloud och på datorn. I stället för Health Connect kan Novila läsa steg, aktiva kalorier,
+träningspass och sömn från appen Hälsa (vilopuls och hjärtfrekvensvariabilitet läses inte på iPhone), bara det du
 tillåter i Apples egen dialog, för samma syften och med samma gränser som ovan: Novila skriver aldrig till appen
 Hälsa, lägger aldrig det den läst i iCloud och skickar eller delar det aldrig. Du stänger av åtkomsten i
 inställningarna för appen Hälsa. Delar som hänger på Android, som Läggdagsläge, snabbinställningarnas rutor och
@@ -424,8 +428,12 @@ och appen har ingen spårning och ingen kod som ansluter till internet.
 
 Novila är gjord för vuxna och riktar sig inte till barn. Där en lag gör att Google Play delar din åldersgrupp
 (Kalifornien och Brasilien, från 2027) frågar Novila Google Play om den varje gång appen öppnas. Säger Google Play
-att du är under 18 visar Novila bara att appen är gjord för vuxna. Åldersgruppen sparas aldrig och skickas ingenstans,
-och där ingen sådan lag gäller frågar Novila ingenting.
+att du är under 18 visar Novila bara att appen är gjord för vuxna. Åldersgruppen sparas aldrig och skickas ingenstans.
+Novila sparar bara ett ja eller nej på telefonen, krypterat som allt annat, om att Google Play senast sa att du är under
+18; så länge det finns skickar Novila inga påminnelser eller notiser, widgeten säger bara att appen är gjord för vuxna,
+snabbinställningsrutorna gör ingenting och Novila läser inget från Health Connect. Inget du har loggat raderas, och
+automatiska säkerhetskopior fortsätter. När Google Play inte längre säger att du är under 18, eller inte kan säga det,
+tas ja-eller-nejet bort och allt fungerar som förut. Där ingen sådan lag gäller frågar Novila ingenting.
 
 ### Vem som står bakom Novila
 
