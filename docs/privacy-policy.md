@@ -1,10 +1,13 @@
 # Novila – Privacy policy / Integritetspolicy
 
 Det här är texten för integritetspolicyns publika adress, som Play Console kräver (fältet *Privacy policy*,
-en vanlig webbsida, inte en PDF) och App Store Connect likaså (*Privacy Policy URL*, `brand/store/app-store-connect.md`): `tools/site/build_site.py` gör `https://novila.app/privacy/` och
+en vanlig webbsida, inte en PDF) och App Store Connect likaså (*Privacy Policy URL*, `brand/store/app-store-connect.md`): webbplatsen (repot `joeldenke/novila-web`, som har en kopia av filen) gör `https://novila.app/privacy/` och
 `https://novila.app/sv/integritet/` av den. Appen visar ingen egen kopia; Inställningar → *Integritetspolicy* öppnar
 sidan i webbläsaren på appens språk (`privacy_url` i `:feature:settings`). Texten finns alltså bara här: ändra den
 och datumet när appen ändrar vad den hanterar. Se `brand/store/play-console.md` för hur adressen publiceras.
+
+Health Connects länk till integritetsinformation (*Privacy policy / rationale screen* i `brand/store/play-console.md`) öppnar
+`HealthDataInfoActivity` i `:feature:settings`, en sammanfattning med en knapp till den här sidan.
 
 <!-- [jurist] Rättslig grund i *Why Novila may handle it* / *Varför Novila får hantera det*: låt en
 jurist läsa formuleringen, och om utvecklaren alls är
@@ -15,7 +18,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 18 December 2026*
+*Updated 19 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -167,7 +170,9 @@ can reach it. If you save it in a cloud service, that service's terms apply to t
 what Novila has on the phone.
 
 If you want, you can choose a folder with Android's own folder picker, and Novila then saves a new copy there once a
-week by itself, keeping the four latest. Novila gets access to that folder only, and loses it when you turn the
+week by itself, keeping the four latest. These copies are not encrypted either. If the folder belongs to a cloud
+service, that service's app sends each new copy off your phone, and its terms apply to them; choose a folder on the
+phone if you want them to stay there. Novila gets access to that folder only, and loses it when you turn the
 automatic copy off or delete all data. If there has been no copy for a month, Novila reminds you once with a
 notification. Novila remembers the date of the last copy on the phone, to show it in Settings.
 
@@ -231,7 +236,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 18 december 2026*
+*Uppdaterad 19 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -385,7 +390,9 @@ du kommer åt den. Sparar du den i en molntjänst gäller den tjänstens villkor
 ersätts det Novila har i telefonen.
 
 Om du vill kan du välja en mapp med Androids egen mappväljare, så sparar Novila en ny kopia där en gång i veckan av sig
-själv och behåller de fyra senaste. Novila får bara tillgång till den mappen, och förlorar den när du stänger av den
+själv och behåller de fyra senaste. De kopiorna är inte heller krypterade. Hör mappen till en molntjänst skickar den
+tjänstens app varje ny kopia från telefonen, och dess villkor gäller för dem; välj en mapp i telefonen om du vill att
+de stannar där. Novila får bara tillgång till den mappen, och förlorar den när du stänger av den
 automatiska kopian eller raderar all data. Har det gått en månad utan en kopia påminner Novila dig en gång med en
 notis. Novila minns datumet för den senaste kopian i telefonen, för att visa det i Inställningar.
 
