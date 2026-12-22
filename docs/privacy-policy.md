@@ -176,6 +176,10 @@ phone if you want them to stay there. Novila gets access to that folder only, an
 automatic copy off or delete all data. If there has been no copy for a month, Novila reminds you once with a
 notification. Novila remembers the date of the last copy on the phone, to show it in Settings.
 
+Under Training you can also read exercises into your own program from a file (CSV or JSON) you pick with the system's
+own file picker. Novila reads only that file, once, and keeps only the exercises you choose to add; the file itself is
+not kept or sent anywhere.
+
 ### Google Play and Android
 
 Novila is installed through Google Play, and Health Connect is part of Android made by Google. They follow [Google's privacy policy](https://policies.google.com/privacy). If you share usage and
@@ -395,6 +399,10 @@ tjänstens app varje ny kopia från telefonen, och dess villkor gäller för dem
 de stannar där. Novila får bara tillgång till den mappen, och förlorar den när du stänger av den
 automatiska kopian eller raderar all data. Har det gått en månad utan en kopia påminner Novila dig en gång med en
 notis. Novila minns datumet för den senaste kopian i telefonen, för att visa det i Inställningar.
+
+Under Träning kan du också läsa in övningar till ditt eget program från en fil (CSV eller JSON) som du väljer med
+systemets egen filväljare. Novila läser bara den filen, en gång, och sparar bara de övningar du väljer att lägga till;
+själva filen sparas inte och skickas ingenstans.
 
 ### Google Play och Android
 
