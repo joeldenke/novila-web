@@ -18,7 +18,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 19 December 2026*
+*Updated 23 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -51,7 +51,7 @@ Novila works without a name or an account.
 
 Only on your phone, encrypted with a key from the phone's Android Keystore. Novila has no account and no server,
 and the app has no access to the internet, so nothing you log can leave the phone through Novila, except the short
-summary for a paired Wear OS watch described under *On a Wear OS watch*. Novila's data is
+summary for a paired Wear OS watch, described under *On a Wear OS watch*. Novila's data is
 left out of Android's backup and of transfers to a new phone. The links to this policy and the terms of use in Settings open
 novila.app in your browser; the site has no cookies, analytics or scripts.
 
@@ -94,18 +94,30 @@ app: Novila reads nothing from it and sends nothing.
 
 ### On a Wear OS watch
 
-The watch app runs today's strength session: it has no network, saves nothing and sends nothing back to the phone.
+The watch app runs today's strength session: it has no network and saves nothing itself.
 If you have paired the watch with your phone, the phone app sends it one short summary for the watch's tile: how long
 you slept last night (as Health Connect or your own log has it) and which of today's strength sessions to do, and at
-what level. Nothing else is sent: no times, stages, heart rate or other nights. The summary goes through Google Play
+what level. It also sends your next step today, so the watch can show it: which step it is (your sleep log,
+training, the next meal, water or that the day is done) and whether sleep, training, food and water are done or left.
+In quiet mode it sends no step. Nothing else is sent to the watch: not what you ate, no amounts, food choices or allergies, no times, stages, heart rate or other nights. Both go through Google Play
 services' Wearable Data Layer, directly over Bluetooth when the watch is near the phone, and otherwise end-to-end
-encrypted through Google's servers, so Google can't read it; Google Play services on the phone and the watch keep
-the latest summary until the next one replaces it. Without a paired watch nothing is sent. During a set it reads
-the watch's motion sensor to count your repetitions; the readings stay in memory and
+encrypted through Google's servers, so Google can't read them; Google Play services on the phone and the watch keep
+the latest of each until the next one replaces it. Without a paired watch nothing is sent.
+
+A strength session you do on the watch is sent the other way, to Novila on your phone, so it is in your log like a
+session done there: the day, how many minutes it took, how hard it felt if you say so, and for each exercise its target
+and what you did in each set, with a random number that keeps it from being logged twice. Never your heart rate, sensor
+readings or clock times. It goes the same way as the summary, end-to-end encrypted when it passes Google's servers.
+Google Play services on the watch and the phone keep it until the phone has logged it, also if the phone is away for a
+while, and then Novila deletes it there. Your phone remembers the random number for 60 days. *Delete data* also removes
+the sessions that are waiting, and one from that day or before is never logged.
+
+During a set the watch reads
+its motion sensor to count your repetitions; the readings stay in memory and
 are gone when the set ends. While a session runs, the watch shows it on the watch face and keeps it going with the
 screen off, as a running workout. For that the watch app has the permissions to run a workout in the background, to
 keep the watch awake until the session ends, to vibrate when a rest is over and to show a notification, which it asks
-for the first time you start a session. The tile that starts the session shows the summary from the phone and reads nothing else.
+for the first time you start a session. The tile that starts the session shows the summary from the phone, and the quick actions' tile and the menu show your next step from the phone; they read nothing else.
 
 If you want, the watch shows your heart rate on the set and rest screens while a session runs. It asks first, when you
 tap *Show your heart rate* before a session, and the session works the same if you say no. The heart rate comes from
@@ -240,7 +252,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 19 december 2026*
+*Uppdaterad 23 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -320,18 +332,30 @@ läser inget därifrån och skickar inget.
 
 ### På en Wear OS-klocka
 
-Klockappen kör dagens styrkepass: den har inget nätverk, sparar inget och skickar inget tillbaka till telefonen. Har du
+Klockappen kör dagens styrkepass: den har inget nätverk och sparar inget själv. Har du
 parkopplat klockan med telefonen skickar telefonappen en kort sammanfattning till klockans ruta: hur länge du sov i natt
-(som Health Connect eller din egen logg har det) och vilket av dagens styrkepass du ska göra, och på vilken nivå. Inget
-annat skickas: inga klockslag, sömnstadier, puls eller andra nätter. Sammanfattningen går via Google Play-tjänsternas
+(som Health Connect eller din egen logg har det) och vilket av dagens styrkepass du ska göra, och på vilken nivå. Den skickar
+också ditt nästa steg idag, så att klockan kan visa det: vilket steg det är (att logga sömnen, träning, nästa måltid,
+vatten eller att dagen är klar) och om sömn, träning, mat och vatten är klart eller kvar. I lugnt läge skickas inget
+steg. Inget annat skickas till klockan: inte vad du ätit, inga mängder, matval eller allergier, inga klockslag, sömnstadier, puls eller andra nätter. Båda går via Google Play-tjänsternas
 Wearable Data Layer, direkt över Bluetooth när klockan är nära telefonen och annars end-to-end-krypterad via Googles
-servrar, så att Google inte kan läsa den; Google Play-tjänsterna på telefonen och klockan behåller den senaste
-sammanfattningen tills nästa ersätter den. Utan parkopplad klocka skickas inget. Under
-ett set läser den klockans rörelsesensor för att räkna dina repetitioner; avläsningarna finns bara i minnet och är borta
+servrar, så att Google inte kan läsa dem; Google Play-tjänsterna på telefonen och klockan behåller det senaste
+av varje tills nästa ersätter det. Utan parkopplad klocka skickas inget.
+
+Ett styrkepass du gör på klockan skickas åt andra hållet, till Novila i telefonen, så att det finns i din logg som ett
+pass du gjort där: dagen, hur många minuter det tog, hur jobbigt det kändes om du säger det, och för varje övning målet
+och vad du gjorde i varje set, med ett slumpat nummer som gör att det inte loggas två gånger. Aldrig puls, avläsningar
+från sensorer eller klockslag. Det går samma väg som sammanfattningen, end-to-end-krypterat när det passerar Googles
+servrar. Google Play-tjänsterna på klockan och telefonen behåller det tills telefonen har loggat det, även om telefonen
+är borta ett tag, och sedan raderar Novila det där. Telefonen minns det slumpade numret i 60 dagar. *Radera data* tar
+också bort passen som väntar, och ett pass från den dagen eller tidigare loggas aldrig.
+
+Under ett set läser klockan sin rörelsesensor för att räkna dina repetitioner; avläsningarna finns bara i minnet och är borta
 när setet är slut. Medan ett pass pågår visar klockan det på urtavlan och håller det igång med skärmen släckt, som ett
 pågående träningspass. För det har klockappen behörigheterna att köra ett träningspass i bakgrunden, att hålla klockan
 vaken tills passet är slut och att visa en notis, som den frågar om första gången du startar ett pass. Rutan på
-klockan som startar passet visar sammanfattningen från telefonen och läser inget annat.
+klockan som startar passet visar sammanfattningen från telefonen, och snabbvalens ruta och menyn visar ditt nästa steg
+från telefonen; de läser inget annat.
 
 Om du vill visar klockan din puls på set- och vilosidorna medan ett pass pågår. Den frågar först, när du trycker på
 *Visa din puls* före ett pass, och passet fungerar likadant om du säger nej. Pulsen kommer från klockans egen sensor
