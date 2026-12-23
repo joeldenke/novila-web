@@ -117,7 +117,8 @@ its motion sensor to count your repetitions; the readings stay in memory and
 are gone when the set ends. While a session runs, the watch shows it on the watch face and keeps it going with the
 screen off, as a running workout. For that the watch app has the permissions to run a workout in the background, to
 keep the watch awake until the session ends, to vibrate when a rest is over and to show a notification, which it asks
-for the first time you start a session. The tile that starts the session shows the summary from the phone, and the quick actions' tile and the menu show your next step from the phone; they read nothing else.
+for the first time you start a session. The tile that starts the session shows the summary from the phone, and the quick actions' tile and the menu show your next step from the phone, where
+a session just done on the watch counts at once; they read nothing else.
 
 If you want, the watch shows your heart rate on the set and rest screens while a session runs. It asks first, when you
 tap *Show your heart rate* before a session, and the session works the same if you say no. The heart rate comes from
@@ -355,7 +356,7 @@ när setet är slut. Medan ett pass pågår visar klockan det på urtavlan och h
 pågående träningspass. För det har klockappen behörigheterna att köra ett träningspass i bakgrunden, att hålla klockan
 vaken tills passet är slut och att visa en notis, som den frågar om första gången du startar ett pass. Rutan på
 klockan som startar passet visar sammanfattningen från telefonen, och snabbvalens ruta och menyn visar ditt nästa steg
-från telefonen; de läser inget annat.
+från telefonen, där ett pass du nyss gjort på klockan räknas direkt; de läser inget annat.
 
 Om du vill visar klockan din puls på set- och vilosidorna medan ett pass pågår. Den frågar först, när du trycker på
 *Visa din puls* före ett pass, och passet fungerar likadant om du säger nej. Pulsen kommer från klockans egen sensor
