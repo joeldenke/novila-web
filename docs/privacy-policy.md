@@ -99,7 +99,8 @@ If you have paired the watch with your phone, the phone app sends it one short s
 you slept last night (as Health Connect or your own log has it) and which of today's strength sessions to do, and at
 what level. It also sends your next step today, so the watch can show it: which step it is (your sleep log,
 training, the next meal, water or that the day is done) and whether sleep, training, food and water are done or left.
-In quiet mode it sends no step. Nothing else is sent to the watch: not what you ate, no amounts, food choices or allergies, no times, stages, heart rate or other nights. Both go through Google Play
+The phone works that out the same way as the Today tab, from what you have logged and what you let Novila read from
+Health Connect, such as workouts; only the answer is sent. In quiet mode it sends no step. Nothing else is sent to the watch: not what you ate, no amounts, food choices or allergies, no times, stages, heart rate or other nights. Both go through Google Play
 services' Wearable Data Layer, directly over Bluetooth when the watch is near the phone, and otherwise end-to-end
 encrypted through Google's servers, so Google can't read them; Google Play services on the phone and the watch keep
 the latest of each until the next one replaces it. Without a paired watch nothing is sent.
@@ -118,7 +119,7 @@ are gone when the set ends. While a session runs, the watch shows it on the watc
 screen off, as a running workout. For that the watch app has the permissions to run a workout in the background, to
 keep the watch awake until the session ends, to vibrate when a rest is over and to show a notification, which it asks
 for the first time you start a session. The tile that starts the session shows the summary from the phone, and the quick actions' tile and the menu show your next step from the phone, where
-a session just done on the watch counts at once; they read nothing else.
+a session just done on the watch is not offered again; they read nothing else.
 
 If you want, the watch shows your heart rate on the set and rest screens while a session runs. It asks first, when you
 tap *Show your heart rate* before a session, and the session works the same if you say no. The heart rate comes from
@@ -337,7 +338,8 @@ Klockappen kör dagens styrkepass: den har inget nätverk och sparar inget själ
 parkopplat klockan med telefonen skickar telefonappen en kort sammanfattning till klockans ruta: hur länge du sov i natt
 (som Health Connect eller din egen logg har det) och vilket av dagens styrkepass du ska göra, och på vilken nivå. Den skickar
 också ditt nästa steg idag, så att klockan kan visa det: vilket steg det är (att logga sömnen, träning, nästa måltid,
-vatten eller att dagen är klar) och om sömn, träning, mat och vatten är klart eller kvar. I lugnt läge skickas inget
+vatten eller att dagen är klar) och om sömn, träning, mat och vatten är klart eller kvar. Telefonen räknar ut det på samma sätt som fliken Idag, från
+det du loggat och det du låter Novila läsa från Health Connect, till exempel träningspass; bara svaret skickas. I lugnt läge skickas inget
 steg. Inget annat skickas till klockan: inte vad du ätit, inga mängder, matval eller allergier, inga klockslag, sömnstadier, puls eller andra nätter. Båda går via Google Play-tjänsternas
 Wearable Data Layer, direkt över Bluetooth när klockan är nära telefonen och annars end-to-end-krypterad via Googles
 servrar, så att Google inte kan läsa dem; Google Play-tjänsterna på telefonen och klockan behåller det senaste
@@ -356,7 +358,7 @@ när setet är slut. Medan ett pass pågår visar klockan det på urtavlan och h
 pågående träningspass. För det har klockappen behörigheterna att köra ett träningspass i bakgrunden, att hålla klockan
 vaken tills passet är slut och att visa en notis, som den frågar om första gången du startar ett pass. Rutan på
 klockan som startar passet visar sammanfattningen från telefonen, och snabbvalens ruta och menyn visar ditt nästa steg
-från telefonen, där ett pass du nyss gjort på klockan räknas direkt; de läser inget annat.
+från telefonen, där ett pass du nyss gjort på klockan inte föreslås igen; de läser inget annat.
 
 Om du vill visar klockan din puls på set- och vilosidorna medan ett pass pågår. Den frågar först, när du trycker på
 *Visa din puls* före ett pass, och passet fungerar likadant om du säger nej. Pulsen kommer från klockans egen sensor
