@@ -113,6 +113,13 @@ Google Play services on the watch and the phone keep it until the phone has logg
 while, and then Novila deletes it there. Your phone remembers the random number for 60 days. *Delete data* also removes
 the sessions that are waiting, and one from that day or before is never logged.
 
+While the session runs, the watch also sends the phone where you are in it, so you can follow it there: the exercise,
+which set and its target, or the rest and what comes next, how many sets are done, and when the step began and ends, with
+the same random number. Never your repetitions so far, your heart rate or sensor readings. It goes the same way. Novila
+on the phone only shows it, on the screen and, if you allow notifications, in a silent notification, and never saves it.
+Each step replaces the one before, and the last is deleted when the session ends; if the watch stops in the middle of a
+session, Google Play services keep that last step until the watch app starts again.
+
 During a set the watch reads
 its motion sensor to count your repetitions; the readings stay in memory and
 are gone when the set ends. While a session runs, the watch shows it on the watch face and keeps it going with the
@@ -352,6 +359,13 @@ från sensorer eller klockslag. Det går samma väg som sammanfattningen, end-to
 servrar. Google Play-tjänsterna på klockan och telefonen behåller det tills telefonen har loggat det, även om telefonen
 är borta ett tag, och sedan raderar Novila det där. Telefonen minns det slumpade numret i 60 dagar. *Radera data* tar
 också bort passen som väntar, och ett pass från den dagen eller tidigare loggas aldrig.
+
+Medan passet pågår skickar klockan också var i passet du är, så att du kan följa det i telefonen: övningen, vilket set
+och dess mål, eller vilan och vad som kommer sedan, hur många set som är klara och när steget började och slutar, med
+samma slumpade nummer. Aldrig dina repetitioner så långt, din puls eller avläsningar från sensorer. Det går samma väg.
+Novila i telefonen bara visar det, på skärmen och, om du tillåter notiser, i en tyst notis, och sparar det aldrig. Varje
+steg ersätter det förra, och det sista raderas när passet är slut; stannar klockan mitt i ett pass behåller Google
+Play-tjänsterna det sista steget tills klockappen startar igen.
 
 Under ett set läser klockan sin rörelsesensor för att räkna dina repetitioner; avläsningarna finns bara i minnet och är borta
 när setet är slut. Medan ett pass pågår visar klockan det på urtavlan och håller det igång med skärmen släckt, som ett
