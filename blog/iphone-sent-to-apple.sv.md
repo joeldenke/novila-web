@@ -1,12 +1,58 @@
 title: Novila för iPhone är inskickad till Apple
 date: 2026-12-25
-description: Novila för iPhone ligger hos Apple för granskning. Vad appen gör, hur Compose Multiplatform låter två telefoner dela samma app, och hur man testar på iPhone utan en Mac.
+description: Tjugo dagar efter den första skärmen på en iPhone är Novila inskickad till App Store. Om vad som ligger hos Apple nu, och ett tack till Revyl, Hive och de andra som gjorde det möjligt.
 ---
-"iPhone-vänner, jag har inte glömt er." Så skrev jag när Novila visades upp på Product Hunt i början av december. På
-juldagen skickade jag in iPhone-appen till Apple.
+"iPhone-vänner, jag har inte glömt er." Så skrev jag när Novila visades upp på Product Hunt i början av december.
 
-Den går inte att ladda ner än. Först ska Apple granska den, och sedan släpper jag den i App Store. Men appen är byggd,
-provad på riktiga iPhones och inskickad. Så här är den.
+Den 5 december syntes en enda skärm från Novila på en iPhone för första gången. På juldagen, tjugo dagar senare, skickade
+jag in hela appen till App Store. Jag äger fortfarande ingen Mac.
+
+Den går inte att ladda ner än. Först ska Apple granska den. Men den är inskickad, och det är värt att stanna upp vid. Dels
+för att det är en stor dag för en liten app, dels för att jag inte hade kommit hit själv.
+
+## Vad som ligger hos Apple nu
+
+Att skicka in en app är mer än att skicka en fil. Det här är vad de som granskar Novila har framför sig:
+
+- **Appen.** Version 1.0, provad på riktiga iPhones först.
+- **Sidan i App Store.** Texterna på svenska och engelska, och åtta skärmbilder på varje språk. Alla visar iPhone-appens
+  egna skärmar, med påhittad data.
+- **Svaret om din data.** Alla appar måste berätta vad de samlar in om dig. Novilas svar är det kortaste som finns:
+  ingenting.
+- **Ett brev till granskaren.** Hur man kommer igång, varför appen vill läsa från Apple Hälsa och att allt fungerar även
+  om man säger nej. Och att Novila ger allmänna råd och inte är vård.
+
+Det svåra var inte att fylla i det. Det svåra var att allt som står där skulle vara sant. Varje mening på butikssidan är
+jämförd med hur appen faktiskt fungerar, och det som inte stämde fick skrivas om.
+
+## Tack vare Revyl och kompisarna
+
+En iPhone-app kan bara byggas på en Mac. Jag bygger Novila från en Android-telefon. Egentligen borde berättelsen ha tagit
+slut där.
+
+**[Revyl](https://revyl.com)** är skälet till att den inte gjorde det. De har Mac-datorer i molnet, och en iPhone som jag
+kan se och styra i telefonens webbläsare. Där provade vi den allra första skärmen. Jag såg inspelningen på min telefon och
+bestämde att det här håller. Två dagar senare startade hela appen där för första gången. Den första versionen i TestFlight
+byggdes också hos dem, och skärmbilderna i App Store är tagna på deras iPhone. Utan Revyl hade iPhone-appen fortfarande
+varit en rad på en lista.
+
+**[Hive](https://hive.codes)** är skälet till att jag hittade Revyl. Det var där jag fick tipset. Hive låter flera agenter
+dela på ett större jobb, var och en på sin egen maskin, och det har burit mycket av arbetet.
+
+**[Claude Code](https://claude.com/product/claude-code)** är den jag bygger med varje dag. Jag säger på svenska vad jag
+vill, och den skriver koden, kör testerna och visar mig resultatet. Appen själv har ingen AI, men den är byggd med en.
+
+**[Kotlin och Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/)** från JetBrains gjorde att
+Android-appen kunde bli en iPhone-app i stället för att skrivas en gång till.
+
+**[fastlane](https://fastlane.tools), [GitHub](https://github.com) och [1Password](https://1password.com)** tog den sista
+biten. GitHubs Mac-datorer bygger versionen som går till Apple, fastlane skickar in den, och 1Password vaktar nycklarna.
+
+Det är lätt att säga att man har byggt något själv. Jag har bestämt vad Novila ska vara och hur den ska kännas. Men vägen
+till iPhone är byggd av många, och de flesta av dem har jag aldrig träffat. Tack.
+
+Vill du veta hur det gick till i detalj, med alla vägval och allt som bråkade, finns det i
+[En iPhone-app utan Mac](https://novila.app/sv/blogg/iphone-without-a-mac/).
 
 ## En app för den som undrar
 
@@ -72,101 +118,6 @@ och det som är särskilt med iPhone får vara det:
 En app på iPhone kan inte läsa klockans alarm eller slå på ett fokusläge. De delarna finns bara på Android, och appen
 låtsas inte något annat. Någon egen app för Apple Watch finns inte heller än.
 
-## Samma app, två telefoner
-
-Nu till det som är roligt om du undrar hur sådant här byggs.
-
-Vanligtvis skriver man en app två gånger: en gång i Kotlin för Android och en gång i Swift för iPhone. Två appar att
-bygga, testa och hålla lika. Novila är i stället till största delen en enda app, med två olika ramar.
-
-![Hur Novila är byggd: en delad del i mitten, med en Android-ram och en iPhone-ram](how-shared-sv.webp)
-
-- **Kotlin Multiplatform delar tänkandet.** Allt som räknar och bestämmer, som experimentens lottning, träningsplanen
-  och din sömn, är samma kod på båda telefonerna. Samma dagar ger samma svar.
-- **Compose Multiplatform delar det du ser.** Compose är Androids sätt att bygga skärmar: man beskriver hur skärmen ska
-  se ut, och Compose ritar den. Med Compose Multiplatform kan samma beskrivning ritas på iPhone. Korten, diagrammen och
-  figuren som visar övningarna är alltså inte kopior. De är samma.
-- **SwiftUI är ramen.** Flikraden, svepet tillbaka och vibrationerna är Apples egna. Compose ritar allt själv, så det
-  kan inte göra Apples riktiga glas. Därför får Apple göra det Apple gör bäst.
-
-I siffror är det drygt 70 000 rader kod som båda telefonerna delar. Drygt 9 000 rader finns bara för iPhone, och knappt
-2 000 av dem är Swift. Tomma rader, kommentarer och tester är inte medräknade.
-
-Det finns ett pris. Appen blir några megabyte större, och två sätt att bygga skärmar möts i varje kant. Men när jag
-rättar något i sömnloggen blir det rättat på båda telefonerna samtidigt. Det är värt mycket när man är ensam.
-
-## Vägarna jag valde bort
-
-Compose Multiplatform var inte det enda sättet. Två andra låg länge på bordet.
-
-### Allt i SwiftUI
-
-Det är Apples eget sätt, och det som ger mest iPhone-känsla. Allt nytt från Apple fungerar från första dagen, och appen
-blir mindre.
-
-Men varje skärm hade behövt skrivas en gång till, och sedan hållas lika för alltid. Bara skärmarna är nästan 50 000 rader.
-Och Swift-koden till en iPhone-app kan jag bara bygga och prova på en Mac. Varje liten ändring hade fått vänta på en
-Mac i molnet, i stället för att testas direkt där koden skrivs.
-
-Så SwiftUI fick bli ramen, inte hela huset. Och det var reservplanen om provet med Sömn inte hade hållit.
-
-### Rust med UniFFI
-
-Rust är ett snabbt och strikt språk som fungerar på båda telefonerna. [UniFFI](https://mozilla.github.io/uniffi-rs/),
-från Mozilla, bygger bryggan så att både Kotlin och Swift kan anropa samma Rust-kod. Tanken var en gemensam kärna i
-Rust, med en egen app runt den på varje telefon. Den lockade länge.
-
-Tre saker fällde den:
-
-- **Skärmarna delas inte.** UniFFI delar det som räknar, inte det du ser. Alla skärmar hade ändå behövt skrivas två
-  gånger, och det är där det mesta av jobbet finns.
-- **Logiken fanns redan, i Kotlin.** Den var skriven och testad. Att flytta den till Rust hade varit att skriva om något
-  som fungerade.
-- **En brygga till att sköta.** Tre språk i stället för två, och en gräns mellan dem där fel kan gömma sig. iPhone-sidan
-  hade fortfarande krävt en Mac för att testas.
-
-Rust är snabbt, men Novila räknar på dina dagar, inte på miljontals saker i sekunden. Farten var aldrig problemet.
-
-### Därför Compose Multiplatform
-
-Koden var redan i Kotlin och skärmarna redan i Compose, så det mesta kunde flyttas i stället för att skrivas om. Det var
-också det enda av de tre som delar både det som tänker och det du ser. För ett stort team med en iPhone-grupp hade
-svaret kunnat bli ett annat. För en person med en telefon var det rätt.
-
-## Varför Revyl?
-
-iPhone-appar kan bara byggas på en Mac, och jag har ingen. Jag utvecklar från min Android-telefon, och koden skrivs i
-molnet på datorer med Linux. De kan bygga nästan allt i Novila, men inte själva iPhone-appen.
-
-[Revyl](https://revyl.com) fyller det hålet. Där finns Mac-datorer i molnet som bygger appen, och en iPhone-simulator
-som startar den. Jag får en länk, öppnar den i telefonens webbläsare och ser appen köra. Jag kan trycka, svepa och titta,
-på en iPhone som inte finns, från en telefon som är en Android.
-
-Det går också att be om saker med vanliga ord, som "öppna Sömn och logga en natt", och få tillbaka en bild av vad som
-hände. Skärmbilderna av appen till App Store är tagna där.
-
-Det var också där hela idén avgjordes. Innan jag flyttade alla skärmar provade vi en enda, Sömn, i en iPhone-ram. Hade
-den inte känts rätt hade det blivit SwiftUI överallt.
-
-## Så testas den
-
-Jag använder inte Revyl för varje liten ändring. Det tar tid och kostar pengar. Regeln är i stället att så lite som
-möjligt ska behöva en Mac för att bevisas:
-
-- **Först logiken.** Novila har runt 3 500 tester, och de flesta behöver ingen telefon alls. De kontrollerar till
-  exempel att ett experiment med för få nätter säger just det.
-- **Sedan utseendet.** Nästan 600 sparade bilder visar hur skärmarna ska se ut. Ändras något syns skillnaden direkt.
-  Eftersom skärmarna är delade hjälper bilderna iPhone också.
-- **Sedan att inget glömts.** Ett test går igenom varje skärm på Android och säger ifrån om den saknas på iPhone.
-- **Till sist det som bara iPhone kan svara på.** Widgeten, Dynamic Island och svepen provas i Revyl, och känslan i
-  handen på en riktig telefon.
-
-Ett favoritfel: figuren som visar övningarna blev alldeles svart på iPhone. På Android såg den helt rätt ut. De två
-telefonerna blandade färger på olika sätt, och på iPhone blev allt gånger svart. När felet var hittat skrev vi ett test
-som ritar figuren på samma sätt som iPhone gör. Nu märks det utan en iPhone, om det skulle hända igen.
-
-Hela resan dit finns i [En iPhone-app utan Mac](https://novila.app/sv/blogg/iphone-without-a-mac/).
-
 ## Din data stannar hos dig
 
 Löftet är detsamma som på Android. Inget konto, ingen reklam och inga analysverktyg. Det du loggar ligger krypterat i
@@ -178,10 +129,12 @@ så byter du telefon kan du ta med dig dina dagar.
 
 ## Vad som händer nu
 
-Apple går igenom appen. De kan ha frågor eller vilja att jag ändrar något, så jag lovar inget datum.
+Nu är det Apples tur. De kan godkänna appen, ställa frågor eller vilja att jag ändrar något. Får jag ett nej rättar jag
+det och skickar in den igen. Därför lovar jag inget datum.
 
-Jag skriver här den dag den går att ladda ner. Vill du ställa en fråga eller berätta vad du skulle vilja testa på dig
-själv, skriv till novila@joeldenke.se.
+När de säger ja släpps den inte av sig själv. Jag trycker på knappen, från telefonen förstås, och skriver här samma dag.
+
+Vill du ställa en fråga eller berätta vad du skulle vilja testa på dig själv, skriv till novila@joeldenke.se.
 
 Har du en Android-telefon behöver du inte vänta. Novila finns redan på
 [Google Play](https://play.google.com/store/apps/details?id=se.novila&hl=sv).
