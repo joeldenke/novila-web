@@ -1,12 +1,12 @@
 title: Novila för iPhone är inskickad till Apple
 date: 2026-12-25
-description: Den första versionen av Novila för iPhone ligger hos Apple för granskning. Vad appen gör, hur ett experiment på dig själv går till, vad som är annorlunda på iPhone och hur juldagen gick.
+description: Den första versionen av Novila för iPhone ligger hos Apple för granskning. Vad appen gör, hur ett experiment på dig själv går till och vad som är annorlunda på iPhone.
 ---
 "iPhone-vänner, jag har inte glömt er." Så skrev jag när Novila visades upp på Product Hunt i början av december. På
 juldagen skickade jag in iPhone-appen till Apple.
 
 Den går inte att ladda ner än. Först ska Apple granska den, och sedan släpper jag den i App Store. Men appen är byggd,
-provad på riktiga iPhones och inskickad. Så här är den, och så här gick det till.
+provad på riktiga iPhones och inskickad. Så här är den.
 
 ## En app för den som undrar
 
@@ -74,21 +74,6 @@ och det som är särskilt med iPhone får vara det:
 En app på iPhone kan inte läsa klockans alarm eller slå på ett fokusläge. De delarna finns bara på Android, och appen
 låtsas inte något annat. Någon egen app för Apple Watch finns inte heller än.
 
-## Juldagen, från telefonen
-
-Jag har tidigare berättat [hur man bygger en iPhone-app utan Mac](https://novila.app/sv/blogg/iphone-without-a-mac/).
-Den sista biten, att få in den till Apple, visade sig vara ett eget litet äventyr.
-
-- **Nyckeln med fel namn.** Det första bygget stannade direkt. Apples nyckel är en liten fil, och min Android-telefon
-  hade sparat den med en extra ändelse på slutet. Nu tar bygget emot namnen som telefoner hittar på.
-- **41 minuter.** Så lång tid tar ett färdigt, signerat bygge på en Mac i molnet. Jag startar det från telefonen.
-- **Frågan jag hade missat.** Den första inskickningen tog stopp. Apple ville veta om appen använder något som andra har
-  gjort, och om jag har rätt till det. Det gör den, och det har jag: matens namn kommer från Livsmedelsverket och
-  typsnitten är fria att använda. Med svaret på plats gick den igenom.
-
-Butikssidans texter, åtta skärmbilder per språk och bilden högst upp blev också klara samma dag. Sedan var den
-inskickad.
-
 ## Din data stannar hos dig
 
 Löftet är detsamma som på Android. Inget konto, ingen reklam och inga analysverktyg. Det du loggar ligger krypterat i
@@ -111,6 +96,9 @@ När den är godkänd gäller det här:
 
 Jag skriver här den dag den går att ladda ner. Vill du ställa en fråga eller berätta vad du skulle vilja testa på dig
 själv, skriv till novila@joeldenke.se.
+
+Är du nyfiken på hur den byggdes finns berättelsen i
+[En iPhone-app utan Mac](https://novila.app/sv/blogg/iphone-without-a-mac/).
 
 Har du en Android-telefon behöver du inte vänta. Novila finns redan på
 [Google Play](https://play.google.com/store/apps/details?id=se.novila&hl=sv).

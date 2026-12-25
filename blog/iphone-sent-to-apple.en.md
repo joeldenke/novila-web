@@ -1,12 +1,12 @@
 title: Novila for iPhone has been sent to Apple
 date: 2026-12-25
-description: The first version of Novila for iPhone is with Apple for review. What the app does, how an experiment on yourself works, what's different on iPhone and how Christmas Day went.
+description: The first version of Novila for iPhone is with Apple for review. What the app does, how an experiment on yourself works and what's different on iPhone.
 ---
 "iPhone friends, I haven't forgotten you." That's what I wrote when Novila was shown on Product Hunt in early December.
 On Christmas Day I sent the iPhone app to Apple.
 
 You can't download it yet. First Apple reviews it, and then I release it on the App Store. But the app is built, tried
-on real iPhones and sent in. Here's what it is, and how it went.
+on real iPhones and sent in. Here's what it is.
 
 ## An app for the curious
 
@@ -76,21 +76,6 @@ what's special about iPhone gets to be special:
 An app on iPhone can't read the Clock app's alarms or turn on a Focus. Those parts are only on Android, and the app
 doesn't pretend otherwise. There's no app for Apple Watch yet either.
 
-## Christmas Day, from my phone
-
-I've written before about [building an iPhone app without a Mac](https://novila.app/blog/iphone-without-a-mac/). The last
-bit, getting it to Apple, turned out to be a small adventure of its own.
-
-- **The key with the wrong name.** The first build stopped right away. Apple's key is a small file, and my Android phone
-  had saved it with something extra at the end of its name. Now the build accepts the names phones come up with.
-- **41 minutes.** That's how long a finished, signed build takes on a Mac in the cloud. I start it from my phone.
-- **The question I'd missed.** The first attempt to send it in was stopped. Apple wanted to know whether the app uses
-  anything made by others, and whether I have the right to. It does, and I do: the names of the foods come from the
-  Swedish Food Agency, and the fonts are free to use. With that answered, it went through.
-
-The store page's texts, eight screenshots per language and the picture at the top were finished the same day too. And
-then it was sent.
-
 ## Your data stays with you
 
 The promise is the same as on Android. No account, no ads and no analytics. What you log is stored encrypted on your
@@ -113,6 +98,9 @@ Once it's approved, this is how it starts:
 
 I'll write here the day you can download it. If you have a question, or want to tell me what you'd like to test on
 yourself, write to novila@joeldenke.se.
+
+If you're curious how it was built, the story is in
+[An iPhone app without a Mac](https://novila.app/blog/iphone-without-a-mac/).
 
 If you have an Android phone, you don't have to wait. Novila is already on
 [Google Play](https://play.google.com/store/apps/details?id=se.novila).
