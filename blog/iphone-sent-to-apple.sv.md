@@ -89,10 +89,49 @@ bygga, testa och hålla lika. Novila är i stället till största delen en enda 
 - **SwiftUI är ramen.** Flikraden, svepet tillbaka och vibrationerna är Apples egna. Compose ritar allt själv, så det
   kan inte göra Apples riktiga glas. Därför får Apple göra det Apple gör bäst.
 
-I siffror är det runt 72 000 rader delad kod, och ungefär 2 400 rader Swift.
+I siffror är det drygt 70 000 rader kod som båda telefonerna delar. Drygt 9 000 rader finns bara för iPhone, och knappt
+2 000 av dem är Swift. Tomma rader, kommentarer och tester är inte medräknade.
 
 Det finns ett pris. Appen blir några megabyte större, och två sätt att bygga skärmar möts i varje kant. Men när jag
 rättar något i sömnloggen blir det rättat på båda telefonerna samtidigt. Det är värt mycket när man är ensam.
+
+## Vägarna jag valde bort
+
+Compose Multiplatform var inte det enda sättet. Två andra låg länge på bordet.
+
+### Allt i SwiftUI
+
+Det är Apples eget sätt, och det som ger mest iPhone-känsla. Allt nytt från Apple fungerar från första dagen, och appen
+blir mindre.
+
+Men varje skärm hade behövt skrivas en gång till, och sedan hållas lika för alltid. Bara skärmarna är nästan 50 000 rader.
+Och Swift-koden till en iPhone-app kan jag bara bygga och prova på en Mac. Varje liten ändring hade fått vänta på en
+Mac i molnet, i stället för att testas direkt där koden skrivs.
+
+Så SwiftUI fick bli ramen, inte hela huset. Och det var reservplanen om provet med Sömn inte hade hållit.
+
+### Rust med UniFFI
+
+Rust är ett snabbt och strikt språk som fungerar på båda telefonerna. [UniFFI](https://mozilla.github.io/uniffi-rs/),
+från Mozilla, bygger bryggan så att både Kotlin och Swift kan anropa samma Rust-kod. Tanken var en gemensam kärna i
+Rust, med en egen app runt den på varje telefon. Den lockade länge.
+
+Tre saker fällde den:
+
+- **Skärmarna delas inte.** UniFFI delar det som räknar, inte det du ser. Alla skärmar hade ändå behövt skrivas två
+  gånger, och det är där det mesta av jobbet finns.
+- **Logiken fanns redan, i Kotlin.** Den var skriven och testad. Att flytta den till Rust hade varit att skriva om något
+  som fungerade.
+- **En brygga till att sköta.** Tre språk i stället för två, och en gräns mellan dem där fel kan gömma sig. iPhone-sidan
+  hade fortfarande krävt en Mac för att testas.
+
+Rust är snabbt, men Novila räknar på dina dagar, inte på miljontals saker i sekunden. Farten var aldrig problemet.
+
+### Därför Compose Multiplatform
+
+Koden var redan i Kotlin och skärmarna redan i Compose, så det mesta kunde flyttas i stället för att skrivas om. Det var
+också det enda av de tre som delar både det som tänker och det du ser. För ett stort team med en iPhone-grupp hade
+svaret kunnat bli ett annat. För en person med en telefon var det rätt.
 
 ## Varför Revyl?
 
@@ -107,7 +146,7 @@ Det går också att be om saker med vanliga ord, som "öppna Sömn och logga en 
 hände. Skärmbilderna av appen till App Store är tagna där.
 
 Det var också där hela idén avgjordes. Innan jag flyttade alla skärmar provade vi en enda, Sömn, i en iPhone-ram. Hade
-den inte känts rätt hade varje skärm fått skrivas om i Swift.
+den inte känts rätt hade det blivit SwiftUI överallt.
 
 ## Så testas den
 
