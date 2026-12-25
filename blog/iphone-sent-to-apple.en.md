@@ -23,8 +23,6 @@ just unknown, not failed. Rest days count too.
 
 ## Test it on yourself
 
-This is the part I'd most like you to try.
-
 Say you wonder whether the screen in bed changes how you sleep. You can read what's true for people in general, but that
 doesn't tell you how it is for you. In Novila you can find out:
 

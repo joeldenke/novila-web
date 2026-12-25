@@ -23,8 +23,6 @@ Och den gör det snällt. Inget betyg på din natt, inga röda siffror och inga 
 
 ## Testa på dig själv
 
-Det här är det jag helst vill att du provar.
-
 Säg att du undrar om skärmen i sängen påverkar hur du sover. Du kan läsa vad som gäller för folk i allmänhet, men det
 svarar inte på hur det är för dig. I Novila kan du ta reda på det:
 
