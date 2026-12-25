@@ -1,6 +1,6 @@
 title: Novila for iPhone has been sent to Apple
 date: 2026-12-25
-description: The first version of Novila for iPhone is with Apple for review. What the app does, how an experiment on yourself works and what's different on iPhone.
+description: Novila for iPhone is with Apple for review. What the app does, how Compose Multiplatform lets two phones share one app, and how you test on iPhone without a Mac.
 ---
 "iPhone friends, I haven't forgotten you." That's what I wrote when Novila was shown on Product Hunt in early December.
 On Christmas Day I sent the iPhone app to Apple.
@@ -76,6 +76,63 @@ what's special about iPhone gets to be special:
 An app on iPhone can't read the Clock app's alarms or turn on a Focus. Those parts are only on Android, and the app
 doesn't pretend otherwise. There's no app for Apple Watch yet either.
 
+## One app, two phones
+
+Now for the fun part, if you wonder how something like this is built.
+
+Usually you write an app twice: once in Kotlin for Android and once in Swift for iPhone. Two apps to build, test and keep
+alike. Novila is mostly one single app instead, with two different frames.
+
+![How Novila is built: a shared part in the middle, with an Android frame and an iPhone frame](how-shared-en.webp)
+
+- **Kotlin Multiplatform shares the thinking.** Everything that counts and decides, like the experiments' shuffle, the
+  training plan and your sleep, is the same code on both phones. The same days give the same answer.
+- **Compose Multiplatform shares what you see.** Compose is Android's way of building screens: you describe what the
+  screen should look like, and Compose draws it. With Compose Multiplatform the same description can be drawn on iPhone.
+  So the cards, the charts and the figure showing the exercises aren't copies. They're the same.
+- **SwiftUI is the frame.** The tab bar, the swipe back and the haptics are Apple's own. Compose draws everything itself,
+  so it can't make Apple's real glass. So Apple gets to do what Apple does best.
+
+In numbers, that's around 72,000 lines of shared code, and about 2,400 lines of Swift.
+
+There's a price. The app gets a few megabytes bigger, and two ways of building screens meet at every edge. But when I fix
+something in the sleep log, it's fixed on both phones at once. That's worth a lot when you're on your own.
+
+## Why Revyl?
+
+iPhone apps can only be built on a Mac, and I don't have one. I develop from my Android phone, and the code is written in
+the cloud on computers running Linux. They can build almost everything in Novila, but not the iPhone app itself.
+
+[Revyl](https://revyl.com) fills that gap. It has Macs in the cloud that build the app, and an iPhone simulator that
+starts it. I get a link, open it in my phone's browser and see the app running. I can tap, swipe and look around, on an
+iPhone that doesn't exist, from a phone that's an Android.
+
+You can also ask for things in plain words, like "open Sleep and log a night", and get a picture back of what happened.
+The screenshots of the app for the App Store were taken there.
+
+It's also where the whole idea was decided. Before I moved all the screens we tried a single one, Sleep, in an iPhone
+frame. If it hadn't felt right, every screen would have had to be rewritten in Swift.
+
+## How it's tested
+
+I don't use Revyl for every little change. It takes time and costs money. The rule is instead that as little as possible
+should need a Mac to be proven:
+
+- **First the logic.** Novila has around 3,500 tests, and most need no phone at all. They check, for example, that an
+  experiment with too few nights says exactly that.
+- **Then the looks.** Almost 600 saved pictures show what the screens should look like. If something changes, the
+  difference shows right away. Because the screens are shared, the pictures help iPhone too.
+- **Then that nothing is forgotten.** One test goes through every screen on Android and speaks up if it's missing on
+  iPhone.
+- **Last, what only an iPhone can answer.** The widget, the Dynamic Island and the swipes are tried on Revyl, and how it
+  feels in the hand on a real phone.
+
+A favourite bug: the figure showing the exercises turned completely black on iPhone. On Android it looked just right. The
+two phones mixed colors in different ways, and on iPhone everything was multiplied by black. Once we'd found it, we wrote
+a test that draws the figure the way iPhone does. Now we'd notice without an iPhone, if it ever happened again.
+
+The whole journey there is in [An iPhone app without a Mac](https://novila.app/blog/iphone-without-a-mac/).
+
 ## Your data stays with you
 
 The promise is the same as on Android. No account, no ads and no analytics. What you log is stored encrypted on your
@@ -98,9 +155,6 @@ Once it's approved, this is how it starts:
 
 I'll write here the day you can download it. If you have a question, or want to tell me what you'd like to test on
 yourself, write to novila@joeldenke.se.
-
-If you're curious how it was built, the story is in
-[An iPhone app without a Mac](https://novila.app/blog/iphone-without-a-mac/).
 
 If you have an Android phone, you don't have to wait. Novila is already on
 [Google Play](https://play.google.com/store/apps/details?id=se.novila).
