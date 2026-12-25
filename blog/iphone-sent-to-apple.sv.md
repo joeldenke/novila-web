@@ -143,13 +143,6 @@ så byter du telefon kan du ta med dig dina dagar.
 
 Apple går igenom appen. De kan ha frågor eller vilja att jag ändrar något, så jag lovar inget datum.
 
-När den är godkänd gäller det här:
-
-- **Sverige och resten av EU först.** Reglerna för åldersgränser skiljer sig mellan länder, och jag vill göra det
-  ordentligt innan fler får den.
-- **iOS 26 eller senare.**
-- **För vuxna.** Novila är gjord för vuxna, så åldersgränsen i App Store är 18 år.
-
 Jag skriver här den dag den går att ladda ner. Vill du ställa en fråga eller berätta vad du skulle vilja testa på dig
 själv, skriv till novila@joeldenke.se.
 

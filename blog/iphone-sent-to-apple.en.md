@@ -146,13 +146,6 @@ Android and iPhone, so if you change phones you can bring your days with you.
 
 Apple goes through the app. They may have questions or want me to change something, so I won't promise a date.
 
-Once it's approved, this is how it starts:
-
-- **Sweden and the rest of the EU first.** The rules on age limits differ between countries, and I want to do it properly
-  before more people get it.
-- **iOS 26 or later.**
-- **For adults.** Novila is made for adults, so the age rating on the App Store is 18+.
-
 I'll write here the day you can download it. If you have a question, or want to tell me what you'd like to test on
 yourself, write to novila@joeldenke.se.
 
