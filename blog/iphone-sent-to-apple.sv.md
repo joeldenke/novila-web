@@ -1,58 +1,15 @@
-title: Novila för iPhone är inskickad till Apple
-date: 2026-12-25
-description: Tjugo dagar efter den första skärmen på en iPhone är Novila inskickad till App Store. Om vad som ligger hos Apple nu, och ett tack till Revyl, Hive och de andra som gjorde det möjligt.
+title: Novila finns nu på iPhone
+date: 2026-12-26
+description: Novila finns i App Store, tre veckor efter den första skärmen på en iPhone. Om vad appen gör, vad som är särskilt på iPhone, och ett tack till Revyl, Hive och de andra som gjorde det möjligt.
 ---
-"iPhone-vänner, jag har inte glömt er." Så skrev jag när Novila visades upp på Product Hunt i början av december.
+"iPhone-vänner, jag har inte glömt er." Så skrev jag när Novila visades upp på Product Hunt i början av december. Nu är
+den här: **[hämta Novila i App Store](https://apps.apple.com/se/app/id6846831843)**.
 
-Den 5 december syntes en enda skärm från Novila på en iPhone för första gången. På juldagen, tjugo dagar senare, skickade
-jag in hela appen till App Store. Jag äger fortfarande ingen Mac.
+Den är gratis, utan konto och utan reklam. Du behöver en iPhone med iOS 26 eller senare, och än så länge finns den i App
+Store i stora delar av Europa.
 
-Den går inte att ladda ner än. Först ska Apple granska den. Men den är inskickad, och det är värt att stanna upp vid. Dels
-för att det är en stor dag för en liten app, dels för att jag inte hade kommit hit själv.
-
-## Vad som ligger hos Apple nu
-
-Att skicka in en app är mer än att skicka en fil. Det här är vad de som granskar Novila har framför sig:
-
-- **Appen.** Version 1.0, provad på riktiga iPhones först.
-- **Sidan i App Store.** Texterna på svenska och engelska, och åtta skärmbilder på varje språk. Alla visar iPhone-appens
-  egna skärmar, med påhittad data.
-- **Svaret om din data.** Alla appar måste berätta vad de samlar in om dig. Novilas svar är det kortaste som finns:
-  ingenting.
-- **Ett brev till granskaren.** Hur man kommer igång, varför appen vill läsa från Apple Hälsa och att allt fungerar även
-  om man säger nej. Och att Novila ger allmänna råd och inte är vård.
-
-Det svåra var inte att fylla i det. Det svåra var att allt som står där skulle vara sant. Varje mening på butikssidan är
-jämförd med hur appen faktiskt fungerar, och det som inte stämde fick skrivas om.
-
-## Tack vare Revyl och kompisarna
-
-En iPhone-app kan bara byggas på en Mac. Jag bygger Novila från en Android-telefon. Egentligen borde berättelsen ha tagit
-slut där.
-
-**[Revyl](https://revyl.com)** är skälet till att den inte gjorde det. De har Mac-datorer i molnet, och en iPhone som jag
-kan se och styra i telefonens webbläsare. Där provade vi den allra första skärmen. Jag såg inspelningen på min telefon och
-bestämde att det här håller. Två dagar senare startade hela appen där för första gången. Den första versionen i TestFlight
-byggdes också hos dem, och skärmbilderna i App Store är tagna på deras iPhone. Utan Revyl hade iPhone-appen fortfarande
-varit en rad på en lista.
-
-**[Hive](https://hive.codes)** är skälet till att jag hittade Revyl. Det var där jag fick tipset. Hive låter flera agenter
-dela på ett större jobb, var och en på sin egen maskin, och det har burit mycket av arbetet.
-
-**[Claude Code](https://claude.com/product/claude-code)** är den jag bygger med varje dag. Jag säger på svenska vad jag
-vill, och den skriver koden, kör testerna och visar mig resultatet. Appen själv har ingen AI, men den är byggd med en.
-
-**[Kotlin och Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/)** från JetBrains gjorde att
-Android-appen kunde bli en iPhone-app i stället för att skrivas en gång till.
-
-**[fastlane](https://fastlane.tools), [GitHub](https://github.com) och [1Password](https://1password.com)** tog den sista
-biten. GitHubs Mac-datorer bygger versionen som går till Apple, fastlane skickar in den, och 1Password vaktar nycklarna.
-
-Det är lätt att säga att man har byggt något själv. Jag har bestämt vad Novila ska vara och hur den ska kännas. Men vägen
-till iPhone är byggd av många, och de flesta av dem har jag aldrig träffat. Tack.
-
-Vill du veta hur det gick till i detalj, med alla vägval och allt som bråkade, finns det i
-[En iPhone-app utan Mac](https://novila.app/sv/blogg/iphone-without-a-mac/).
+Den 5 december syntes en enda skärm från Novila på en iPhone för första gången. På juldagen skickade jag hela appen till
+Apple, och dagen efter var den ute. Jag äger fortfarande ingen Mac.
 
 ## En app för den som undrar
 
@@ -127,14 +84,50 @@ iCloud.
 Du kan spara en egen kopia när du vill, och radera allt när du vill. Kopian fungerar dessutom mellan Android och iPhone,
 så byter du telefon kan du ta med dig dina dagar.
 
-## Vad som händer nu
+## Tre veckor och ett brev till Apple
 
-Nu är det Apples tur. De kan godkänna appen, ställa frågor eller vilja att jag ändrar något. Får jag ett nej rättar jag
-det och skickar in den igen. Därför lovar jag inget datum.
+Att få in en app i App Store är mer än att skicka en fil. De som granskade Novila fick appen, en butikssida på två språk
+och ett brev: hur man kommer igång, varför appen vill läsa från Apple Hälsa och att allt fungerar även om man säger nej.
+De fick också svaret på vad Novila samlar in om dig. Det är det kortaste som finns: ingenting.
 
-När de säger ja släpps den inte av sig själv. Jag trycker på knappen, från telefonen förstås, och skriver här samma dag.
+Det svåra var inte att fylla i det. Det svåra var att allt som står där skulle vara sant. Varje mening på butikssidan är
+jämförd med hur appen faktiskt fungerar, och det som inte stämde fick skrivas om.
 
-Vill du ställa en fråga eller berätta vad du skulle vilja testa på dig själv, skriv till novila@joeldenke.se.
+## Tack vare Revyl och kompisarna
 
-Har du en Android-telefon behöver du inte vänta. Novila finns redan på
-[Google Play](https://play.google.com/store/apps/details?id=se.novila&hl=sv).
+En iPhone-app kan bara byggas på en Mac. Jag bygger Novila från en Android-telefon. Egentligen borde berättelsen ha tagit
+slut där.
+
+**[Revyl](https://revyl.com)** är skälet till att den inte gjorde det. De har Mac-datorer i molnet, och en iPhone som jag
+kan se och styra i telefonens webbläsare. Där provade vi den allra första skärmen. Jag såg inspelningen på min telefon och
+bestämde att det här håller. Två dagar senare startade hela appen där för första gången. Den första versionen i TestFlight
+byggdes också hos dem, och skärmbilderna i App Store är tagna på deras iPhone. Utan Revyl hade iPhone-appen fortfarande
+varit en rad på en lista.
+
+**[Hive](https://hive.codes)** är skälet till att jag hittade Revyl. Det var där jag fick tipset. Hive låter flera agenter
+dela på ett större jobb, var och en på sin egen maskin, och det har burit mycket av arbetet.
+
+**[Claude Code](https://claude.com/product/claude-code)** är den jag bygger med varje dag. Jag säger på svenska vad jag
+vill, och den skriver koden, kör testerna och visar mig resultatet. Appen själv har ingen AI, men den är byggd med en.
+
+**[Kotlin och Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/)** från JetBrains gjorde att
+Android-appen kunde bli en iPhone-app i stället för att skrivas en gång till.
+
+**[fastlane](https://fastlane.tools), [GitHub](https://github.com) och [1Password](https://1password.com)** tog den sista
+biten. GitHubs Mac-datorer bygger versionen som går till Apple, fastlane skickar in den, och 1Password vaktar nycklarna.
+
+Det är lätt att säga att man har byggt något själv. Jag har bestämt vad Novila ska vara och hur den ska kännas. Men vägen
+till iPhone är byggd av många, och de flesta av dem har jag aldrig träffat. Tack.
+
+Vill du veta hur det gick till i detalj, med alla vägval och allt som bråkade, finns det i
+[En iPhone-app utan Mac](https://novila.app/sv/blogg/iphone-without-a-mac/).
+
+## Prova, och berätta för mig
+
+Nu är det din tur. Välj något du har undrat över och låt dina egna nätter svara.
+
+- **iPhone:** [Novila i App Store](https://apps.apple.com/se/app/id6846831843), i stora delar av Europa.
+- **Android:** [Novila på Google Play](https://play.google.com/store/apps/details?id=se.novila&hl=sv).
+
+Det här är den första versionen på iPhone, så jag vill gärna höra vad som känns bra och vad som skaver. Skriv till
+novila@joeldenke.se, och berätta gärna vad du testar på dig själv.
