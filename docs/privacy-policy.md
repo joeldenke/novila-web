@@ -10,7 +10,7 @@ Health Connects länk till integritetsinformation (*Privacy policy / rationale s
 `HealthDataInfoActivity` i `:feature:settings`, en sammanfattning med en knapp till den här sidan.
 
 <!-- [jurist] Rättslig grund i *Why Novila may handle it* / *Varför Novila får hantera det*: låt en
-jurist läsa formuleringen, och om utvecklaren alls är
+jurist läsa formuleringen och samtyckestexterna i appen (`consent_*_statement` i `:core:ui`), och om utvecklaren alls är
 personuppgiftsansvarig för data som bara finns på telefonen (docs/data-protection.md). Kommentaren står här, före
 första ---, eftersom webbplatsens byggskript inte publicerar den här delen och stoppar på HTML i avsnitten. -->
 
@@ -18,7 +18,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 23 December 2026*
+*Updated 26 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -69,7 +69,8 @@ everything else; it is replaced at every read and removed as soon as access is t
 data. Novila never writes to Health Connect, never sends or shares the data, and never puts it in backups or in your
 copy of your data. An insight Novila drew from it can leave the phone only in a picture you choose to share yourself
 (see *Sharing a picture*), never the data as it was read. Novila's use of data from Health Connect follows the Health Connect permissions policy, including
-its Limited Use requirements. You can turn off access at any time in Health Connect.
+its Limited Use requirements. Novila asks for your consent to this before Android's own dialog, and reads nothing without
+it. You can take it back under *Consent* in Settings, or turn off access in Health Connect, at any time.
 
 ### Your calendar
 
@@ -172,15 +173,32 @@ in Health Connect.
 
 What you log is kept on the phone until you change or delete it, use *Delete all data* or uninstall Novila. The days
 of your period and your symptoms are deleted when you turn off *Periods and menopause*, each part's when you turn off that part. The copy of what was read from
-Health Connect is replaced at every read and removed when access is turned off or you delete your data.
+Health Connect is replaced at every read and removed when access is turned off, you take your consent back or you delete your
+data. Your answers about consent are kept until you uninstall Novila, so a no stays a no.
 
 ### Why Novila may handle it
 
-Novila handles what you log only because you ask it to, and only on your phone, so that the app can do what you use
-it for. For health data, and the days of your period in particular, the basis is your own explicit choice
-(Article 9(2)(a) GDPR): every part is optional and off until you fill it in or turn it on, and access to Health
-Connect is asked for in Android's own dialog. You withdraw that choice by turning the part off, deleting what you have
-logged or turning off access in Health Connect.
+Novila handles your health data only if you have given your explicit consent (Article 9(2)(a) GDPR), also though it
+stays on your phone. Novila asks before anything about your health is asked, read or saved, and nothing is ticked
+beforehand. There are three consents, each asked on its own:
+
+- **Your health data**: what you log about sleep, training, food, measurements, energy and habits, to give you advice
+  and show how you are doing. Asked the first time you open the app.
+- **Health Connect** (on iPhone, the Health app): what Novila reads there, for the same advice. Asked before the
+  system's own dialog.
+- **Periods and menopause**: the days of your period and the symptoms you log. Asked when you turn it on.
+
+If you say no you can look around in the app, but nothing about your health is read or saved. If you used Novila before
+this question existed, what you had logged is kept as it is, and is neither shown nor used until you have answered.
+
+You can take a consent back at any time under *Consent* in Settings, as easily as you gave it. Novila then stops using
+the data at once: no advice, no reminders, no widget, nothing read from Health Connect and nothing sent to a watch.
+What you had logged stays encrypted on the phone until you delete it, and Novila offers to delete it for you; the copy of
+what was read from Health Connect is removed by itself. Saving a copy of your data and deleting it work without
+consent. Taking a consent back does not affect what was done before.
+
+Novila keeps your answers on the phone, encrypted: yes or no, the date and which version of the text you answered. If
+what you consented to changes, Novila asks again. A copy you read in on another phone never brings a consent with it.
 
 ### Your own copy
 
@@ -193,7 +211,7 @@ what Novila has on the phone.
 If you want, you can choose a folder with Android's own folder picker, and Novila then saves a new copy there once a
 week by itself, keeping the four latest. These copies are not encrypted either. If the folder belongs to a cloud
 service, that service's app sends each new copy off your phone, and its terms apply to them; choose a folder on the
-phone if you want them to stay there. Novila gets access to that folder only, and loses it when you turn the
+phone if you want them to stay there. No new copy is made while Novila doesn't have your consent. Novila gets access to that folder only, and loses it when you turn the
 automatic copy off or delete all data. If there has been no copy for a month, Novila reminds you once with a
 notification. Novila remembers the date of the last copy on the phone, to show it in Settings.
 
@@ -253,7 +271,8 @@ stays on your phone, the developer never holds any of it.
 
 ### Questions and changes
 
-Questions about privacy go to novila@joeldenke.se. You can also
+Questions about privacy go to novila@joeldenke.se. If you write there, the developer gets your email address and what you
+write, so leave out anything about your health you don't want to share. You can also
 complain to the Swedish Authority for Privacy Protection ([IMY](https://www.imy.se)). If this policy changes, the
 new version is published on this page, with its date above.
 
@@ -261,7 +280,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 23 december 2026*
+*Uppdaterad 26 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -315,7 +334,8 @@ aldrig uppgifterna och lägger dem aldrig i säkerhetskopior eller i din kopia a
 av dem kan lämna telefonen bara i en bild du själv väljer att dela (se *Dela en bild*), aldrig uppgifterna som de
 lästes. Novilas användning av
 data från Health Connect följer Health Connects behörighetspolicy, inklusive kraven på begränsad användning (Limited
-Use). Du kan när som helst stänga av åtkomsten i Health Connect.
+Use). Novila frågar om ditt samtycke till det här före Androids egen dialog och läser inget utan det. Du kan när
+som helst ta tillbaka det under *Samtycke* i Inställningar, eller stänga av åtkomsten i Health Connect.
 
 ### Din kalender
 
@@ -416,15 +436,33 @@ hanteras i Health Connect.
 
 Det du loggar sparas i telefonen tills du ändrar eller raderar det, använder *Radera all data* eller avinstallerar
 Novila. Mensdagarna och symtomen raderas när du stänger av *Mens och klimakteriet*, varje dels när du stänger av den delen. Kopian av det som lästes från Health
-Connect ersätts vid varje läsning och tas bort när åtkomsten stängs av eller du raderar dina data.
+Connect ersätts vid varje läsning och tas bort när åtkomsten stängs av, du tar tillbaka ditt samtycke eller du raderar
+dina data. Dina svar om samtycke finns kvar tills du avinstallerar Novila, så att ett nej förblir ett nej.
 
 ### Varför Novila får hantera det
 
-Novila hanterar det du loggar bara för att du ber om det, och bara i din telefon, så att appen kan göra det du
-använder den till. För hälsodata, och särskilt mensdagarna, är grunden ditt eget uttryckliga val (artikel 9.2 a i
-dataskyddsförordningen): varje del är frivillig och avstängd tills du fyller i den eller slår på den, och åtkomsten
-till Health Connect frågas i Androids egen dialog. Du tar tillbaka valet genom att stänga av delen, radera det du har
-loggat eller stänga av åtkomsten i Health Connect.
+Novila hanterar dina hälsouppgifter bara om du har gett ditt uttryckliga samtycke (artikel 9.2 a i
+dataskyddsförordningen), även om de stannar i din telefon. Novila frågar innan något om din hälsa efterfrågas, läses
+eller sparas, och inget är ikryssat i förväg. Det finns tre samtycken, och du får frågan om vart och ett för sig:
+
+- **Dina hälsouppgifter**: det du loggar om sömn, träning, kost, mått, ork och vanor, för att ge dig råd och visa din
+  utveckling. Frågas första gången du öppnar appen.
+- **Health Connect** (på iPhone appen Hälsa): det Novila läser där, för samma råd. Frågas före systemets egen dialog.
+- **Mens och klimakteriet**: mensdagarna och besvären du loggar. Frågas när du slår på det.
+
+Säger du nej kan du titta runt i appen, men inget om din hälsa läses eller sparas. Använde du Novila innan frågan fanns
+ligger det du har loggat kvar som det är, och det varken visas eller används förrän du har svarat.
+
+Du kan när som helst ta tillbaka ett samtycke under *Samtycke* i Inställningar, lika enkelt som du gav det. Då slutar
+Novila använda uppgifterna direkt: inga råd, inga påminnelser, ingen widget, inget läses från Health Connect och inget
+skickas till en klocka. Det du har loggat ligger kvar krypterat i telefonen tills du raderar det, och Novila erbjuder
+sig att radera det åt dig; kopian av det som lästes från Health Connect tas bort av sig själv. Att spara en kopia av
+dina data och att radera dem fungerar utan samtycke. Att du tar tillbaka ett samtycke påverkar inte det som gjorts
+innan.
+
+Novila sparar dina svar i telefonen, krypterat: ja eller nej, datumet och vilken version av texten du svarade på.
+Ändras det du har samtyckt till frågar Novila igen. En kopia som du läser in i en annan telefon har aldrig med sig ett
+samtycke.
 
 ### Din egen kopia
 
@@ -437,7 +475,7 @@ ersätts det Novila har i telefonen.
 Om du vill kan du välja en mapp med Androids egen mappväljare, så sparar Novila en ny kopia där en gång i veckan av sig
 själv och behåller de fyra senaste. De kopiorna är inte heller krypterade. Hör mappen till en molntjänst skickar den
 tjänstens app varje ny kopia från telefonen, och dess villkor gäller för dem; välj en mapp i telefonen om du vill att
-de stannar där. Novila får bara tillgång till den mappen, och förlorar den när du stänger av den
+de stannar där. Ingen ny kopia görs medan Novila saknar ditt samtycke. Novila får bara tillgång till den mappen, och förlorar den när du stänger av den
 automatiska kopian eller raderar all data. Har det gått en månad utan en kopia påminner Novila dig en gång med en
 notis. Novila minns datumet för den senaste kopian i telefonen, för att visa det i Inställningar.
 
@@ -498,6 +536,7 @@ stannar i din telefon har utvecklaren aldrig något av det.
 
 ### Frågor och ändringar
 
-Frågor om integritet skickas till novila@joeldenke.se. Du kan också klaga hos
+Frågor om integritet skickas till novila@joeldenke.se. Skriver du dit får utvecklaren din e-postadress och det du skriver,
+så lämna bort sådant om din hälsa som du inte vill dela. Du kan också klaga hos
 Integritetsskyddsmyndigheten ([IMY](https://www.imy.se)). Ändras policyn publiceras den nya versionen på
 den här sidan, med datum ovan.
