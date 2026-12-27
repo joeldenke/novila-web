@@ -90,6 +90,11 @@ PAGES = {
 
 CONTACT = "novila@joeldenke.se"
 PLAY = "https://play.google.com/store/apps/details?id=se.novila"
+# Sweden's store page: the app is in most of Europe only, and an address without a country can end up in the US.
+APP_STORE = {
+    "en": "https://apps.apple.com/se/app/id6846831843?l=en-GB",
+    "sv": "https://apps.apple.com/se/app/id6846831843",
+}
 
 DOCUMENTS = {"privacy": ROOT / "docs" / "privacy-policy.md", "terms": ROOT / "docs" / "terms-of-use.md"}
 
@@ -220,6 +225,7 @@ def render(page, lang, title, description, body, paths=None, switch=None, head="
         "contact": CONTACT,
         "play_url": f"{PLAY}&amp;hl={lang}",
         "play_label": strings["play"],
+        "app_store_url": APP_STORE[lang],
         "contact_label": strings["contact"],
         "footer": html.escape(strings["footer"]),
         "skip": strings["skip"],

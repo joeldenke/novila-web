@@ -13,13 +13,15 @@ läsa texten innan den publiceras.
 
 ## English
 
-*Updated 12 November 2026*
+*Updated 26 December 2026*
 
 These terms say what Novila is, what you can expect of it and what it is not. You don't have to accept anything to use the app, and nothing here limits the rights you have by law as a consumer.
 
 ### What Novila is
 
-Novila is a free app for training, sleep and food that gives general advice for everyday health. It plans and explains with fixed rules on your phone, from what you log and what you let it read from Health Connect. It has no account, no subscription and no ads.
+Novila is a free app for training, sleep and food that gives general advice for everyday health. It plans and explains with fixed rules on your phone, from what you log and what you let it read from Health Connect on Android or the Health app on iPhone. It has no account, no subscription and no ads.
+
+Novila for Android is installed through Google Play and Novila for iPhone through the App Store. The store's own terms apply to the download.
 
 ### Not care
 
@@ -53,13 +55,15 @@ Swedish law applies. Novila is developed by Joel Denke in Sweden. Questions go t
 
 ## Svenska
 
-*Uppdaterad 12 november 2026*
+*Uppdaterad 26 december 2026*
 
 Villkoren säger vad Novila är, vad du kan förvänta dig av appen och vad den inte är. Du behöver inte godkänna något för att använda appen, och inget här begränsar de rättigheter du har enligt lag som konsument.
 
 ### Vad Novila är
 
-Novila är en gratis app för träning, sömn och kost som ger allmänna råd för vardagshälsan. Den planerar och förklarar med fasta regler i din telefon, utifrån det du loggar och det du låter den läsa från Health Connect. Den har inget konto, ingen prenumeration och ingen reklam.
+Novila är en gratis app för träning, sömn och kost som ger allmänna råd för vardagshälsan. Den planerar och förklarar med fasta regler i din telefon, utifrån det du loggar och det du låter den läsa från Health Connect på Android eller appen Hälsa på iPhone. Den har inget konto, ingen prenumeration och ingen reklam.
+
+Novila för Android installeras via Google Play och Novila för iPhone via App Store. Butikens egna villkor gäller för nedladdningen.
 
 ### Inte vård
 
