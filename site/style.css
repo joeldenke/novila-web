@@ -5,21 +5,21 @@
 
 @font-face {
   font-family: "Hanken Grotesk";
-  src: url("fonts/hanken_grotesk_regular.ttf") format("truetype");
+  src: url("fonts/hanken_grotesk_regular.woff2") format("woff2");
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Hanken Grotesk";
-  src: url("fonts/hanken_grotesk_semibold.ttf") format("truetype");
+  src: url("fonts/hanken_grotesk_semibold.woff2") format("woff2");
   font-weight: 600;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Hanken Grotesk";
-  src: url("fonts/hanken_grotesk_bold.ttf") format("truetype");
+  src: url("fonts/hanken_grotesk_bold.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
@@ -29,21 +29,21 @@
    sets all other text. */
 @font-face {
   font-family: "Bricolage Grotesque";
-  src: url("fonts/bricolage_grotesque_light.ttf") format("truetype");
+  src: url("fonts/bricolage_grotesque_light.woff2") format("woff2");
   font-weight: 300;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Bricolage Grotesque";
-  src: url("fonts/bricolage_grotesque_medium.ttf") format("truetype");
+  src: url("fonts/bricolage_grotesque_medium.woff2") format("woff2");
   font-weight: 500;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Bricolage Grotesque";
-  src: url("fonts/bricolage_grotesque_semibold.ttf") format("truetype");
+  src: url("fonts/bricolage_grotesque_semibold.woff2") format("woff2");
   font-weight: 600;
   font-display: swap;
 }
@@ -221,6 +221,13 @@ p {
 
 .top-links a:hover {
   color: var(--cream);
+}
+
+/* The narrowest phones have no room for every link; the blog is in the footer too. */
+@media (max-width: 419px) {
+  .top-links .top-blog {
+    display: none;
+  }
 }
 
 main {
@@ -1057,6 +1064,29 @@ body > main.document {
 
 .post-back {
   margin-top: 36px;
+}
+
+/* Guides: who wrote it under the title, and the app at the end. */
+
+.document .byline {
+  margin-bottom: 24px;
+  font-size: 0.9375rem;
+}
+
+.guide-app {
+  margin: 48px 0;
+  padding: 28px 24px;
+  border-radius: var(--tile-radius);
+  background: var(--card);
+  text-align: center;
+}
+
+.document .guide-app h2 {
+  margin-top: 0;
+}
+
+.document .guide-app .badges {
+  margin: 12px 0 0;
 }
 
 /* Footer */

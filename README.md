@@ -17,6 +17,20 @@ on a merge to `main`. The custom domain and HTTPS are set under Settings → Pag
 Posts are Markdown files in `blog/` (`<slug>.en.md`, `<slug>.sv.md`), each at its own address (`/blog/<slug>/`,
 `/sv/blogg/<slug>/`), with a list and an RSS feed per language. How to write one: `blog/README.md`.
 
+## The guides
+
+Answers to what people search for, in `guides/` (`/guides/<slug>/`, `/sv/guider/<slug>/`), with the studies behind them.
+How to write one: `guides/README.md`.
+
+## Found by search engines
+
+The builder gives every page a title, a description, its translation, a picture for shared links and, where it fits,
+structured data; `sitemap.xml` lists every address. The home page's title is `home_title` in the builder. Nothing on the
+site measures visitors: Google Search Console and Bing Webmaster Tools show what people searched for, without a script.
+
+- `site/fonts/*.woff2` – the app's fonts made small for the web: `python3 tools/site/fonts.py`
+- `site/share/*.png` – the picture a shared link shows: `node tools/site/share_image.js`
+
 ## Nordic light
 
 The site looks like the app: Nordic light (`brand/sketches/nordic-light-2026-11.md` in the app repository), a dark ink

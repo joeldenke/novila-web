@@ -9,6 +9,17 @@
   <meta name="theme-color" content="#0B110F">
   <link rel="canonical" href="{{canonical}}">
   {{alternates}}
+  <meta property="og:site_name" content="Novila">
+  <meta property="og:type" content="{{kind}}">
+  <meta property="og:locale" content="{{locale}}">
+  <meta property="og:title" content="{{share_title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{share_image}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/hanken_grotesk_regular.woff2" crossorigin>
   {{head}}
   <link rel="icon" type="image/png" href="/icon.png">
   <link rel="apple-touch-icon" href="/icon.png">
@@ -39,7 +50,8 @@
     <div class="top-inner">
       <a class="brand" href="/{{home}}"><img src="/icon.png" alt="" width="28" height="28"><span>Novila</span></a>
       <nav class="top-links">
-        <a href="/{{blog}}">{{blog_label}}</a>
+        <a href="/{{guides}}">{{guides_label}}</a>
+        <a class="top-blog" href="/{{blog}}">{{blog_label}}</a>
         <a href="/{{faq}}">{{faq_label}}</a>
         <a class="language" href="/{{switch}}" hreflang="{{switch_lang}}" lang="{{switch_lang}}">{{switch_label}}</a>
       </nav>
@@ -51,6 +63,7 @@
   <footer class="bottom">
     <nav>
       <a href="/{{home}}">{{home_label}}</a>
+      <a href="/{{guides}}">{{guides_label}}</a>
       <a href="/{{blog}}">{{blog_label}}</a>
       <a href="/{{faq}}">{{faq_label}}</a>
       <a href="/{{privacy}}">{{privacy_label}}</a>
