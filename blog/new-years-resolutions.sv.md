@@ -20,7 +20,7 @@ också att göra något för sig själv, fast det sällan är det man lovar när
 
 ## Hur lång tid tar en vana?
 
-Längre än januari, för de flesta. I [en studie från 2010](https://doi.org/10.1002/ejsp.674) fick 96 personer välja en
+Längre än januari, för de flesta. I en studie från 2010 fick 96 personer välja en
 liten sak att göra varje dag, som att dricka en flaska vatten till lunchen. Det tog ungefär 66 dagar innan det gick av
 sig självt. För den snabbaste räckte 18 dagar, och för den långsammaste beräknades det ta 254.
 
@@ -39,6 +39,21 @@ Vill du ändå lova något i år, prova så här:
 
 Och börjar du i februari, eller en torsdag i mars, är det precis lika bra.
 
+## Sex små saker att välja bland
+
+Du behöver bara en. Resten finns kvar om du blir nyfiken senare.
+
+- **Drick sista kaffet tidigare.** Ungefär nio timmar före läggdags är en bra utgångspunkt, alltså runt klockan 14 om du
+  lägger dig 23. [Läs om koffein och sömn](https://novila.app/sv/guider/koffein-och-somn/).
+- **Gå upp samma tid.** Välj en tid som fungerar alla dagar i veckan och håll den i ett par veckor.
+  [Läs om hur mycket sömn du behöver](https://novila.app/sv/guider/hur-mycket-somn-behover-jag/).
+- **Ta en kort tupplur.** Tio till tjugo minuter räcker för de flesta, helst före klockan tre.
+  [Läs om tupplurar](https://novila.app/sv/guider/hur-lang-tupplur/).
+- **Gör passet lättare när natten var kort.** En promenad eller några färre set räcker gott, och ibland är vila bäst.
+  [Läs om att träna trött](https://novila.app/sv/guider/trana-trott-eller-vila/).
+- **Lägg till något på tallriken.** En näve frysta ärtor eller en frukt till mellanmålet. Du behöver inte ta bort något.
+- **Gå ut en stund i dagsljus.** Runt kvarteret duger, särskilt i januari när dagen är kort.
+
 ## Där Novila kommer in
 
 Jag byggde Novila för att jag saknade en hälsoapp som är snäll. Den är en vän som går bredvid, i den takt du har just
@@ -53,7 +68,8 @@ den dagen.
   och utan, och dina egna nätter svarar. Räcker de inte för ett svar säger Novila det.
 
 Det finns ingen svit att förlora, inga röda siffror och inget betyg. Har du varit borta ett tag fortsätter ni där du är
-i dag. Och det du loggar stannar på din telefon, så ingen annan tittar på.
+i dag. Och det du loggar stannar på din telefon, så ingen annan tittar på. Är du nyfiken på
+varför det spelar roll finns en guide om [hälsoappar utan konto](https://novila.app/sv/guider/halsoapp-utan-konto/).
 
 ![Dina vanor i Novila: det du håller den här veckan, och ett förslag från dina egna mönster](screens/habits.webp)
 

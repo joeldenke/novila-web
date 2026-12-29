@@ -20,7 +20,7 @@ doing something for yourself, though it's rarely what we promise at midnight.
 
 ## How long does a habit take?
 
-Longer than January, for most people. In [a study from 2010](https://doi.org/10.1002/ejsp.674), 96 people each picked one
+Longer than January, for most people. In a study from 2010, 96 people each picked one
 small thing to do every day, like drinking a bottle of water with lunch. It took about 66 days before it ran by itself.
 For the fastest, 18 days were enough, and for the slowest it was estimated to take 254.
 
@@ -39,6 +39,22 @@ If you still want to promise something this year, try this:
 
 And if you start in February, or on a Thursday in March, that's just as good.
 
+## Six small things to choose from
+
+You only need one. The rest will still be here if you get curious later.
+
+- **Have your last coffee earlier.** About nine hours before bed is a good starting point, so around 2 pm if you go to bed
+  at 11. [Read about caffeine and sleep](https://novila.app/guides/caffeine-and-sleep/).
+- **Get up at the same time.** Pick a time that works every day of the week and keep it for a couple of weeks.
+  [Read about how much sleep you need](https://novila.app/guides/how-much-sleep-do-i-need/).
+- **Take a short nap.** Ten to twenty minutes is enough for most people, ideally before three in the afternoon.
+  [Read about naps](https://novila.app/guides/how-long-should-a-nap-be/).
+- **Make the workout easier after a short night.** A walk or a few sets fewer is plenty, and sometimes rest is best.
+  [Read about working out tired](https://novila.app/guides/work-out-tired-or-rest/).
+- **Add something to your plate.** A handful of frozen peas, or a piece of fruit as a snack. You don't have to take
+  anything away.
+- **Get outside in daylight for a while.** Around the block will do, especially in January when the days are short.
+
 ## Where Novila comes in
 
 I built Novila because I was missing a health app that is kind. It's a friend who walks beside you, at the pace you have
@@ -54,7 +70,8 @@ that day.
   with and without, and your own nights answer. If they aren't enough for an answer, Novila says so.
 
 There's no streak to lose, no red numbers and no grade. If you've been away for a while, you carry on from where you are
-today. And what you log stays on your phone, so nobody else is looking.
+today. And what you log stays on your phone, so nobody else is looking. If you're curious why that matters, there's a guide to
+[health apps without an account](https://novila.app/guides/health-app-without-account/).
 
 ![Your habits in Novila: what you keep this week, and a suggestion from your own patterns](screens/habits.webp)
 
