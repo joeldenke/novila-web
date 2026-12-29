@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "id": "site",
+      "name": "Webbplatsen byggs",
+      "proves": "Alla sidor, bloggen, integritetspolicyn och villkoren går att bygga på svenska och engelska.",
+      "run": "python3 tools/site/build_site.py",
+      "minutes": 5
+    }
+  ],
+  "review": [
+    {
+      "owner": true,
+      "read": false,
+      "when": ["*"],
+      "why": "En merge publicerar novila.app för alla direkt, så ägaren säger ja först"
+    },
+    {
+      "when": [".claude/*", "AGENTS.md", "CLAUDE.md", "REVIEW.md", ".github/*", "tools/*"],
+      "why": "Rör vad agenter får göra eller hur sidan byggs och publiceras"
+    },
+    {
+      "when": ["docs/privacy-policy.md", "docs/terms-of-use.md"],
+      "why": "Rör integritetspolicyn eller villkoren"
+    }
+  ]
+}
