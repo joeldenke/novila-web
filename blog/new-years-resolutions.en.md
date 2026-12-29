@@ -62,10 +62,10 @@ that day.
   next step.
 - **Movement with what you have.** The week's workouts start from your days, your time and your equipment. Just your body
   and a floor will do. If you're low on energy the day gets calmer, and rest days count too.
-- **Habits that can take real life.** They're counted in whole weeks. A missed day breaks nothing, and you can pause when
-  you need to.
-- **Find out what works for you.** Wondering if an evening without screens makes a difference? Novila draws fourteen days
-  with and without, and your own nights answer. If they aren't enough for an answer, Novila says so.
+- **Habits that can take real life.** You choose how many days a week, and Novila counts whole weeks. That leaves room
+  for days that don't happen, and you can pause when you need to.
+- **Find out what works for you.** Wondering if an evening without screens makes a difference? Novila shuffles fourteen
+  days with and without, and your own nights answer. If they aren't enough for an answer, Novila says so.
 
 There's no streak to lose, no red numbers and no grade. If you've been away for a while, you carry on from where you are
 today. And what you log stays on your phone, so nobody else is looking. If you're curious why that matters, there's a guide to
