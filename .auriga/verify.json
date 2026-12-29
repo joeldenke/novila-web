@@ -14,11 +14,15 @@
       "owner": true,
       "read": false,
       "when": ["*"],
-      "why": "En merge publicerar novila.app för alla direkt, så ägaren säger ja först"
+      "why": "En merge kan publicera novila.app för alla direkt, så ägaren säger ja först"
     },
     {
-      "when": [".claude/*", "AGENTS.md", "CLAUDE.md", "REVIEW.md", ".github/*", "tools/*"],
+      "when": [".claude/*", ".mcp.json", "*AGENTS.md", "*CLAUDE.md", "REVIEW.md", ".github/*", "tools/*"],
       "why": "Rör vad agenter får göra eller hur sidan byggs och publiceras"
+    },
+    {
+      "when": ["site/*", "guides/*", "blog/*"],
+      "why": "Rör det besökarna läser: inga medicinska påståenden, inga trasiga sidor"
     },
     {
       "when": ["docs/privacy-policy.md", "docs/terms-of-use.md"],
