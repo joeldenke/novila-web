@@ -20,12 +20,9 @@ också att göra något för sig själv, fast det sällan är det man lovar när
 
 ## Hur lång tid tar en vana?
 
-Längre än januari, för de flesta. I en studie från 2010 fick 96 personer välja en
-liten sak att göra varje dag, som att dricka en flaska vatten till lunchen. Det tog ungefär 66 dagar innan det gick av
-sig självt. För den snabbaste räckte 18 dagar, och för den långsammaste beräknades det ta 254.
+Längre än januari, för de flesta. Och din takt är din: någon annans tre veckor säger ingenting om dina tre månader.
 
-Två saker tar jag med mig därifrån. Den ena är att din takt är din: någon annans tre veckor säger ingenting om dina tre
-månader. Den andra är att en missad dag knappt märktes. Det som spelade roll var att man kom tillbaka till det för det mesta.
+En missad dag gör inte så mycket. Det som spelar roll är att du kommer tillbaka till det för det mesta.
 
 ## Ett mindre löfte
 

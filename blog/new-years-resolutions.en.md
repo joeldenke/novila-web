@@ -20,12 +20,10 @@ doing something for yourself, though it's rarely what we promise at midnight.
 
 ## How long does a habit take?
 
-Longer than January, for most people. In a study from 2010, 96 people each picked one
-small thing to do every day, like drinking a bottle of water with lunch. It took about 66 days before it ran by itself.
-For the fastest, 18 days were enough, and for the slowest it was estimated to take 254.
+Longer than January, for most people. And your pace is yours: someone else's three weeks say nothing about your three
+months.
 
-I take two things from that. One is that your pace is yours: someone else's three weeks say nothing about your three
-months. The other is that a missed day hardly showed. What mattered was coming back to it most of the time.
+A missed day doesn't matter much. What matters is coming back to it most of the time.
 
 ## A smaller promise
 
