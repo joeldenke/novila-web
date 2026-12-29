@@ -60,7 +60,8 @@ den dagen.
   steg.
 - **Rörelse med det du har.** Veckans pass utgår från dina dagar, din tid och dina redskap. Bara kroppen och ett golv går
   bra. Har du lite ork blir dagen lugnare, och vilodagar räknas också.
-- **Vanor som tål livet.** De räknas i hela veckor. En missad dag bryter ingenting, och du kan pausa när du behöver.
+- **Vanor som tål livet.** Du väljer hur många dagar i veckan, och Novila räknar hela veckor. Då finns det plats
+  för dagar som inte blir av, och du kan pausa när du behöver.
 - **Ta reda på vad som fungerar för dig.** Undrar du om en kväll utan skärm gör skillnad? Novila lottar fjorton dagar med
   och utan, och dina egna nätter svarar. Räcker de inte för ett svar säger Novila det.
 
