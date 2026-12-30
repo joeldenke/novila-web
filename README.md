@@ -41,10 +41,8 @@ screens; there are no painted scenes or stock photos.
 
 ## Copied from the app
 
-The site shows the app as it is, so some files are copies from `joeldenke/Novila`, at the same paths, so the
-builder is the same script in both repositories:
-
-- `site/`, `tools/site/build_site.py` – the pages and the builder
+The site shows the app as it is, so some files are copies from `joeldenke/Novila`, at the same paths. The pages and
+the builder (`site/`, `tools/site/`) live only here.
 
 The questions and answers (`site/faq.*.html`, at `/faq/` and `/sv/fragor/`) are the site's own, not a copy. Each
 answer is a `<section class="faq-item" id="…">` with an `<h3>` and a `<div class="faq-answer">`; the builder turns
