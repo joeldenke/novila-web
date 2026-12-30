@@ -125,7 +125,7 @@ APP_STORE = {
     "sv": "https://apps.apple.com/se/app/id6846831843",
 }
 
-AUTHOR = {"@type": "Person", "name": "Joel Denke"}
+AUTHOR = {"@type": "Person", "@id": "https://www.joeldenke.com/#joel", "name": "Joel Denke", "url": "https://www.joeldenke.com/"}
 ORGANIZATION = {
     "@type": "Organization",
     "@id": f"{DOMAIN}/#organization",
