@@ -18,7 +18,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 27 December 2026*
+*Updated 26 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -60,9 +60,7 @@ novila.app in your browser; the site has no cookies, analytics or scripts.
 If you allow it, Novila reads your steps per day up to two years back (kept in memory only, never saved, for Trends
 and the links between your steps and your sleep), today's active calories (during a movement breaks experiment also
 the steps since the last break, read when needed and never kept), your workouts and your sleep up to two years back,
-and your resting heart rate and heart rate variability from the last two months. It also reads which app recorded a
-workout, a night, a resting heart rate or a heart rate variability (kept in memory only, never saved), to show you where
-workouts and nights came from and which apps already write, to count a workout two apps recorded once, and to compare your recovery from one app. If you also allow it, Novila reads
+and your resting heart rate and heart rate variability from the last two months. If you also allow it, Novila reads
 what was recorded before you connected (history) and reads the same data a few times a day while the app is closed
 (background), so your history is there when you open the app; neither adds any other kind of data. The data is used
 only to show your day, your nights, your trends and your recovery and to plan your training. So the app opens with
@@ -282,7 +280,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 27 december 2026*
+*Uppdaterad 26 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -325,9 +323,7 @@ skript.
 Om du tillåter det läser Novila dina steg per dag upp till två år bakåt (bara i minnet, aldrig sparade, för Trender och
 sambanden mellan stegen och sömnen), dagens aktiva kalorier (under ett experiment med rörelsepauser också stegen sedan
 förra pausen, lästa när de behövs och aldrig sparade), dina träningspass och din sömn upp till två år
-bakåt samt din vilopuls och hjärtfrekvensvariabilitet de senaste två månaderna. Novila läser också vilken app som
-spelade in ett pass, en natt, en vilopuls eller en hjärtfrekvensvariabilitet (bara i minnet, aldrig sparat), för att visa
-var pass och nätter kommer ifrån och vilka appar som redan skriver, räkna ett pass som två appar spelat in en gång och jämföra din återhämtning från en app. Tillåter du det också läser Novila
+bakåt samt din vilopuls och hjärtfrekvensvariabilitet de senaste två månaderna. Tillåter du det också läser Novila
 det som registrerades innan du anslöt (historik) och samma uppgifter några gånger om dagen medan appen är stängd
 (bakgrund), så att din historik finns där när du öppnar appen; inget av dem lägger till någon annan sorts uppgift.
 Uppgifterna används bara för att visa din dag, dina nätter, dina trender och din återhämtning och för att planera din
