@@ -231,17 +231,17 @@ whether you wrote a review.
 
 ### On iPhone
 
-Novila for iPhone handles the same things in the same way, with Apple's parts in place of Android's and Google's.
-What you log is encrypted on the phone with a key kept in the iPhone's Keychain, only on that phone, and is left out
-of iCloud and computer backups. In place of Health Connect, Novila can read steps, active energy, workouts and sleep
-from the Health app (resting heart rate and heart rate variability are not read on iPhone), only what you allow in
-Apple's own dialog, for the same purposes and with the same limits as above: Novila never writes to the Health app,
-never puts what it read in iCloud and never sends or shares it. You turn off access in the Health app's settings.
-Parts that depend on Android, such as Bedtime mode, Quick Settings tiles and Android's pickers, are not on iPhone
-or use Apple's counterpart, which follows the same rules. The widget and the Control Center controls show the same
-as on Android. For them, the app keeps a short summary of today and your habits' names on the phone, encrypted with a
-key that only Novila and its own widget can read, and left out of backups; nothing in it leaves the phone. What you
-log from them is logged only once the iPhone is unlocked.
+Novila for iPhone handles the same things in the same way, with Apple's parts in place of Android's and Google's. What
+you log is encrypted on the phone with a key kept in the iPhone's Keychain, only on that phone, and is left out of
+iCloud and computer backups. In place of Health Connect, Novila can read steps, active energy, workouts and sleep from
+the Health app (resting heart rate, heart rate variability and which app recorded a workout or a night are not read on
+iPhone), only what you allow in Apple's own dialog, for the same purposes and with the same limits as above: Novila
+never writes to the Health app, never puts what it read in iCloud and never sends or shares it. You turn off access in
+the Health app's settings. Parts that depend on Android, such as Bedtime mode, Quick Settings tiles and Android's
+pickers, are not on iPhone or use Apple's counterpart, which follows the same rules. The widget and the Control Center
+controls show the same as on Android. For them, the app keeps a short summary of today and your habits' names on the
+phone, encrypted with a key that only Novila and its own widget can read, and left out of backups; nothing in it
+leaves the phone. What you log from them is logged only once the iPhone is unlocked.
 
 On iPhone, reminders are local notifications. Novila asks whether it may notify only when you turn a reminder on, and
 plans the next few days ahead on the phone, with their words already written, because iOS runs no app code when a
@@ -251,10 +251,15 @@ reminder off, or *Delete data*, removes what is planned.
 
 During a strength session, a breathing exercise or a recipe you are cooking, Novila shows a Live Activity on the Lock
 Screen and in the Dynamic Island, for example the exercise, the set and the time left. It is made on the phone, never
-pushed from a server. If your iPhone hides sensitive content while locked, what you are doing is hidden and it only says that
-something is going on. With Siri, the Shortcuts app and Spotlight you can open Novila at a certain place, log a glass of water and mark
-a habit done; water and habits are logged only while the iPhone is unlocked. If you ask Siri, Apple handles what you
-say, and the answer, such as the day's glasses, under Apple's privacy policy.
+pushed from a server. If your iPhone hides sensitive content while locked, the name of the exercise or the recipe and
+what to do are hidden, but the time, how far you have come and the buttons can still show. A breathing exercise is not
+hidden: its name and time show on the locked phone.
+
+With Siri, the Shortcuts app and Spotlight you can open Novila at a certain place, log a glass of water and mark a
+habit done, and in Control Center you can also turn quiet mode on or off. Logging and quiet mode work only while the
+iPhone is unlocked. The names of your habits are offered as choices to Siri and Shortcuts. If you ask Siri, Apple
+handles what you say and Novila's answer, such as the day's glasses or the name of the habit you marked, under Apple's
+privacy policy.
 
 After something went well, such as a finished session, Novila can ask iOS to show Apple's rating dialog. Apple decides
 whether it shows; Novila sends nothing and never learns whether you left a rating.
@@ -511,14 +516,15 @@ skrev en recension.
 Novila för iPhone hanterar samma saker på samma sätt, med Apples delar i stället för Androids och Googles. Det du
 loggar krypteras i telefonen med en nyckel i iPhonens nyckelring, bara i den telefonen, och hålls utanför
 säkerhetskopior i iCloud och på datorn. I stället för Health Connect kan Novila läsa steg, aktiva kalorier,
-träningspass och sömn från appen Hälsa (vilopuls och hjärtfrekvensvariabilitet läses inte på iPhone), bara det du
-tillåter i Apples egen dialog, för samma syften och med samma gränser som ovan: Novila skriver aldrig till appen
-Hälsa, lägger aldrig det den läst i iCloud och skickar eller delar det aldrig. Du stänger av åtkomsten i
-inställningarna för appen Hälsa. Delar som hänger på Android, som Läggdagsläge, snabbinställningarnas rutor och
-Androids väljare, finns inte på iPhone eller använder Apples motsvarighet, som följer samma regler. Widgeten och
-reglagen i Kontrollcenter visar samma sak som på Android. För dem sparar appen en kort sammanfattning av dagen och dina
-vanors namn i telefonen, krypterad med en nyckel som bara Novila och dess egen widget kan läsa, och utanför
-säkerhetskopior; inget i den lämnar telefonen. Det du loggar från dem loggas först när iPhonen är upplåst.
+träningspass och sömn från appen Hälsa (vilopuls, hjärtfrekvensvariabilitet och vilken app som spelat in ett pass
+eller en natt läses inte på iPhone), bara det du tillåter i Apples egen dialog, för samma syften och med samma gränser
+som ovan: Novila skriver aldrig till appen Hälsa, lägger aldrig det den läst i iCloud och skickar eller delar det
+aldrig. Du stänger av åtkomsten i inställningarna för appen Hälsa. Delar som hänger på Android, som Läggdagsläge,
+snabbinställningarnas rutor och Androids väljare, finns inte på iPhone eller använder Apples motsvarighet, som följer
+samma regler. Widgeten och reglagen i Kontrollcenter visar samma sak som på Android. För dem sparar appen en kort
+sammanfattning av dagen och dina vanors namn i telefonen, krypterad med en nyckel som bara Novila och dess egen widget
+kan läsa, och utanför säkerhetskopior; inget i den lämnar telefonen. Det du loggar från dem loggas först när iPhonen
+är upplåst.
 
 På iPhone är påminnelserna lokala notiser. Novila frågar om den får skicka notiser först när du slår på en
 påminnelse, och planerar de närmaste dagarna i förväg i telefonen, med orden redan skrivna, eftersom iOS inte kör
@@ -528,10 +534,15 @@ påminnelse, eller väljer *Radera data*, försvinner det som är planerat.
 
 Under ett styrkepass, en andningsövning eller ett recept du lagar visar Novila en liveaktivitet på låsskärmen och i
 Dynamic Island, till exempel övningen, setet och hur lång tid som är kvar. Den skapas i telefonen, aldrig med push
-från en server. Döljer din iPhone känsligt innehåll när den är låst döljs vad du gör och det står bara att något pågår. Med Siri,
-appen Genvägar och Spotlight kan du öppna Novila på ett visst ställe, logga ett glas vatten och markera en vana som
-gjord; vatten och vanor loggas bara när iPhonen är upplåst. Säger du det till Siri hanterar Apple det du säger, och
-svaret, till exempel dagens antal glas, enligt Apples integritetspolicy.
+från en server. Döljer din iPhone känsligt innehåll när den är låst döljs övningens eller receptets namn och vad du
+ska göra, men tiden, hur långt du kommit och knapparna kan fortfarande synas. En andningsövning döljs inte: dess namn
+och tid syns på den låsta telefonen.
+
+Med Siri, appen Genvägar och Spotlight kan du öppna Novila på ett visst ställe, logga ett glas vatten och markera en
+vana som gjord, och i Kontrollcenter kan du även slå på och av lugnt läge. Loggning och lugnt läge fungerar bara när
+iPhonen är upplåst. Namnen på dina vanor erbjuds som val för Siri och Genvägar. Frågar du Siri hanterar Apple det du
+säger och Novilas svar, till exempel dagens antal glas eller namnet på vanan du markerade, enligt Apples
+integritetspolicy.
 
 När något har gått bra, till exempel ett avslutat pass, kan Novila be iOS visa Apples dialog för betyg. Apple avgör om
 den visas; Novila skickar inget och får aldrig veta om du satte ett betyg.
