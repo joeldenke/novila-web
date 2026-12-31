@@ -49,11 +49,12 @@ Novila works without a name or an account.
 
 ### Where it is kept
 
-Only on your phone, encrypted with a key from the phone's Android Keystore. Novila has no account and no server,
-and the app has no access to the internet, so nothing you log can leave the phone through Novila, except the short
-summary for a paired Wear OS watch, described under *On a Wear OS watch*. Novila's data is
-left out of Android's backup and of transfers to a new phone. The links to this policy and the terms of use in Settings open
-novila.app in your browser; the site has no cookies, analytics or scripts.
+Only on your phone, encrypted with a key from the phone's Android Keystore. Novila has no account and no server, and
+the app has no access to the internet, so nothing you log can leave the phone through Novila, except the short summary
+for a paired Wear OS watch, described under *On a Wear OS watch*. What differs on an iPhone, such as Siri's answers,
+is under *On iPhone*. Novila's data is left out of Android's backup and of transfers to a new phone. The links to this
+policy and the terms of use in Settings open novila.app in your browser; the site has no cookies, analytics or
+scripts.
 
 ### Health Connect
 
@@ -240,8 +241,9 @@ never writes to the Health app, never puts what it read in iCloud and never send
 the Health app's settings. Parts that depend on Android, such as Bedtime mode, Quick Settings tiles and Android's
 pickers, are not on iPhone or use Apple's counterpart, which follows the same rules. The widget and the Control Center
 controls show the same as on Android. For them, the app keeps a short summary of today and your habits' names on the
-phone, encrypted with a key that only Novila and its own widget can read, and left out of backups; nothing in it
-leaves the phone. What you log from them is logged only once the iPhone is unlocked.
+phone, encrypted with a key that only Novila and its own widget can read, and left out of backups; the summary itself
+is not sent anywhere, but your habits' names are also offered to Siri and Shortcuts (below). What you log from them is
+logged only once the iPhone is unlocked.
 
 On iPhone, reminders are local notifications. Novila asks whether it may notify only when you turn a reminder on, and
 plans the next few days ahead on the phone, with their words already written, because iOS runs no app code when a
@@ -256,10 +258,10 @@ what to do are hidden, but the time, how far you have come and the buttons can s
 hidden: its name and time show on the locked phone.
 
 With Siri, the Shortcuts app and Spotlight you can open Novila at a certain place, log a glass of water and mark a
-habit done, and in Control Center you can also turn quiet mode on or off. Logging and quiet mode work only while the
-iPhone is unlocked. The names of your habits are offered as choices to Siri and Shortcuts. If you ask Siri, Apple
-handles what you say and Novila's answer, such as the day's glasses or the name of the habit you marked, under Apple's
-privacy policy.
+habit done, and from Control Center or Shortcuts you can also turn quiet mode on or off. Logging and quiet mode work
+only while the iPhone is unlocked. The names of your habits are offered as choices to Siri and Shortcuts. If you ask
+Siri, Apple handles what you say and Novila's answer, such as the day's glasses or the name of the habit you marked,
+under Apple's privacy policy.
 
 After something went well, such as a finished session, Novila can ask iOS to show Apple's rating dialog. Apple decides
 whether it shows; Novila sends nothing and never learns whether you left a rating.
@@ -328,12 +330,12 @@ konto.
 
 ### Var det sparas
 
-Bara i din telefon, krypterat med en nyckel från telefonens Android Keystore. Novila har inget konto och ingen
-server, och appen har ingen åtkomst till internet, så inget du loggar kan lämna telefonen genom Novila, utom den korta
-sammanfattningen till en parkopplad Wear OS-klocka som beskrivs under *På en Wear OS-klocka*. Novilas data lämnas
-utanför Androids säkerhetskopiering och överföringar till en ny telefon. Länkarna till den här policyn och
-användarvillkoren under Inställningar öppnar novila.app i din webbläsare; sajten har inga kakor, analysverktyg eller
-skript.
+Bara i din telefon, krypterat med en nyckel från telefonens Android Keystore. Novila har inget konto och ingen server,
+och appen har ingen åtkomst till internet, så inget du loggar kan lämna telefonen genom Novila, utom den korta
+sammanfattningen till en parkopplad Wear OS-klocka som beskrivs under *På en Wear OS-klocka*. Det som skiljer sig på
+iPhone, till exempel Siris svar, står under *På iPhone*. Novilas data lämnas utanför Androids säkerhetskopiering och
+överföringar till en ny telefon. Länkarna till den här policyn och användarvillkoren under Inställningar öppnar
+novila.app i din webbläsare; sajten har inga kakor, analysverktyg eller skript.
 
 ### Health Connect
 
@@ -523,8 +525,8 @@ aldrig. Du stänger av åtkomsten i inställningarna för appen Hälsa. Delar so
 snabbinställningarnas rutor och Androids väljare, finns inte på iPhone eller använder Apples motsvarighet, som följer
 samma regler. Widgeten och reglagen i Kontrollcenter visar samma sak som på Android. För dem sparar appen en kort
 sammanfattning av dagen och dina vanors namn i telefonen, krypterad med en nyckel som bara Novila och dess egen widget
-kan läsa, och utanför säkerhetskopior; inget i den lämnar telefonen. Det du loggar från dem loggas först när iPhonen
-är upplåst.
+kan läsa, och utanför säkerhetskopior; själva sammanfattningen skickas ingenstans, men dina vanors namn erbjuds också
+till Siri och Genvägar (se nedan). Det du loggar från dem loggas först när iPhonen är upplåst.
 
 På iPhone är påminnelserna lokala notiser. Novila frågar om den får skicka notiser först när du slår på en
 påminnelse, och planerar de närmaste dagarna i förväg i telefonen, med orden redan skrivna, eftersom iOS inte kör
@@ -539,10 +541,10 @@ ska göra, men tiden, hur långt du kommit och knapparna kan fortfarande synas. 
 och tid syns på den låsta telefonen.
 
 Med Siri, appen Genvägar och Spotlight kan du öppna Novila på ett visst ställe, logga ett glas vatten och markera en
-vana som gjord, och i Kontrollcenter kan du även slå på och av lugnt läge. Loggning och lugnt läge fungerar bara när
-iPhonen är upplåst. Namnen på dina vanor erbjuds som val för Siri och Genvägar. Frågar du Siri hanterar Apple det du
-säger och Novilas svar, till exempel dagens antal glas eller namnet på vanan du markerade, enligt Apples
-integritetspolicy.
+vana som gjord, och från Kontrollcenter eller Genvägar kan du även slå på och av lugnt läge. Loggning och lugnt läge
+fungerar bara när iPhonen är upplåst. Namnen på dina vanor erbjuds som val för Siri och Genvägar. Frågar du Siri
+hanterar Apple det du säger och Novilas svar, till exempel dagens antal glas eller namnet på vanan du markerade,
+enligt Apples integritetspolicy.
 
 När något har gått bra, till exempel ett avslutat pass, kan Novila be iOS visa Apples dialog för betyg. Apple avgör om
 den visas; Novila skickar inget och får aldrig veta om du satte ett betyg.
