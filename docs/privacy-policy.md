@@ -18,7 +18,7 @@ första ---, eftersom webbplatsens byggskript inte publicerar den här delen och
 
 ## English
 
-*Updated 26 December 2026*
+*Updated 31 December 2026*
 
 Novila is built so that your health data stays with you. This policy says what the app handles, where it is
 kept, who can see it and what you can do about it.
@@ -60,7 +60,9 @@ novila.app in your browser; the site has no cookies, analytics or scripts.
 If you allow it, Novila reads your steps per day up to two years back (kept in memory only, never saved, for Trends
 and the links between your steps and your sleep), today's active calories (during a movement breaks experiment also
 the steps since the last break, read when needed and never kept), your workouts and your sleep up to two years back,
-and your resting heart rate and heart rate variability from the last two months. If you also allow it, Novila reads
+and your resting heart rate and heart rate variability from the last two months. It also reads which app recorded a
+workout, a night, a resting heart rate or a heart rate variability (kept in memory only, never saved), to show you where
+workouts and nights came from and which apps already write, to count a workout two apps recorded once, and to compare your recovery from one app. If you also allow it, Novila reads
 what was recorded before you connected (history) and reads the same data a few times a day while the app is closed
 (background), so your history is there when you open the app; neither adds any other kind of data. The data is used
 only to show your day, your nights, your trends and your recovery and to plan your training. So the app opens with
@@ -247,6 +249,16 @@ notification comes. Until then they wait in the iPhone's own notification list f
 anywhere. Whether their text shows on the lock screen follows the iPhone's *Show Previews* setting. Turning a
 reminder off, or *Delete data*, removes what is planned.
 
+During a strength session, a breathing exercise or a recipe you are cooking, Novila shows a Live Activity on the Lock
+Screen and in the Dynamic Island, for example the exercise, the set and the time left. It is made on the phone, never
+pushed from a server. If your iPhone hides sensitive content while locked, what you are doing is hidden and it only says that
+something is going on. With Siri, the Shortcuts app and Spotlight you can open Novila at a certain place, log a glass of water and mark
+a habit done; water and habits are logged only while the iPhone is unlocked. If you ask Siri, Apple handles what you
+say, and the answer, such as the day's glasses, under Apple's privacy policy.
+
+After something went well, such as a finished session, Novila can ask iOS to show Apple's rating dialog. Apple decides
+whether it shows; Novila sends nothing and never learns whether you left a rating.
+
 Novila for iPhone is installed through the App Store, or TestFlight while it is being tested, which follow
 [Apple's privacy policy](https://www.apple.com/legal/privacy/). If you share analytics with app developers, Apple
 may give the developer crash reports, which do not contain what you log in Novila. In TestFlight, Apple shows the
@@ -280,7 +292,7 @@ new version is published on this page, with its date above.
 
 ## Svenska
 
-*Uppdaterad 26 december 2026*
+*Uppdaterad 31 december 2026*
 
 Novila är byggd så att din hälsodata stannar hos dig. Den här policyn säger vad appen hanterar, var det sparas,
 vem som kan se det och vad du kan göra åt det.
@@ -323,7 +335,9 @@ skript.
 Om du tillåter det läser Novila dina steg per dag upp till två år bakåt (bara i minnet, aldrig sparade, för Trender och
 sambanden mellan stegen och sömnen), dagens aktiva kalorier (under ett experiment med rörelsepauser också stegen sedan
 förra pausen, lästa när de behövs och aldrig sparade), dina träningspass och din sömn upp till två år
-bakåt samt din vilopuls och hjärtfrekvensvariabilitet de senaste två månaderna. Tillåter du det också läser Novila
+bakåt samt din vilopuls och hjärtfrekvensvariabilitet de senaste två månaderna. Novila läser också vilken app som
+spelade in ett pass, en natt, en vilopuls eller en hjärtfrekvensvariabilitet (bara i minnet, aldrig sparat), för att visa
+var pass och nätter kommer ifrån och vilka appar som redan skriver, räkna ett pass som två appar spelat in en gång och jämföra din återhämtning från en app. Tillåter du det också läser Novila
 det som registrerades innan du anslöt (historik) och samma uppgifter några gånger om dagen medan appen är stängd
 (bakgrund), så att din historik finns där när du öppnar appen; inget av dem lägger till någon annan sorts uppgift.
 Uppgifterna används bara för att visa din dag, dina nätter, dina trender och din återhämtning och för att planera din
@@ -511,6 +525,16 @@ påminnelse, och planerar de närmaste dagarna i förväg i telefonen, med orden
 någon kod i appen när en notis kommer. Tills dess väntar de i iPhonens egen notislista för Novila, och ingenting
 skickas någonstans. Om texten syns på låsskärmen följer iPhonens inställning *Visa förhandsvisningar*. Slår du av en
 påminnelse, eller väljer *Radera data*, försvinner det som är planerat.
+
+Under ett styrkepass, en andningsövning eller ett recept du lagar visar Novila en liveaktivitet på låsskärmen och i
+Dynamic Island, till exempel övningen, setet och hur lång tid som är kvar. Den skapas i telefonen, aldrig med push
+från en server. Döljer din iPhone känsligt innehåll när den är låst döljs vad du gör och det står bara att något pågår. Med Siri,
+appen Genvägar och Spotlight kan du öppna Novila på ett visst ställe, logga ett glas vatten och markera en vana som
+gjord; vatten och vanor loggas bara när iPhonen är upplåst. Säger du det till Siri hanterar Apple det du säger, och
+svaret, till exempel dagens antal glas, enligt Apples integritetspolicy.
+
+När något har gått bra, till exempel ett avslutat pass, kan Novila be iOS visa Apples dialog för betyg. Apple avgör om
+den visas; Novila skickar inget och får aldrig veta om du satte ett betyg.
 
 Novila för iPhone installeras via App Store, eller TestFlight medan den testas, som följer
 [Apples integritetspolicy](https://www.apple.com/se/legal/privacy/). Delar du analysdata med apputvecklare kan Apple
