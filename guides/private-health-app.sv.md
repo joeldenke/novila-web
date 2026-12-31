@@ -36,7 +36,8 @@ analysverktyg och ingen AI. På Android har den inte ens behörighet att använd
 telefonen, och du kan spara en egen kopia eller radera allt i inställningarna.
 
 Har du en klocka kan Novila läsa steg, pass och nätter från Health Connect på Android eller Apple Hälsa på iPhone, bara
-det du säger ja till. Inget skrivs tillbaka och inget skickas vidare.
+det du säger ja till. Inget skrivs tillbaka. Inget skickas vidare,
+utom en kort sammanfattning, som hur länge du sov, till en Wear OS-klocka du har parkopplat med telefonen.
 
 Läs gärna [integritetspolicyn](https://novila.app/sv/integritet/) och [vanliga frågor om dina
 data](https://novila.app/sv/fragor/#dina-data).

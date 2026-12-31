@@ -35,7 +35,8 @@ On Android it doesn't even have permission to use the internet. What you log is 
 can save your own copy or delete everything in the settings.
 
 If you have a watch, Novila can read steps, workouts and nights from Health Connect on Android or Apple Health on iPhone,
-only what you say yes to. Nothing is written back and nothing is passed on.
+only what you say yes to. Nothing is written back. Nothing is passed on,
+except a short summary, such as how long you slept, to a Wear OS watch you have paired with your phone.
 
 Feel free to read the [privacy policy](https://novila.app/privacy/) and [common questions about your
 data](https://novila.app/faq/#your-data).
