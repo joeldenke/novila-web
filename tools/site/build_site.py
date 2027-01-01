@@ -362,7 +362,7 @@ def home(lang, guides):
         ]
     }
     body = body.replace(GUIDES_MARK, teaser) + "\n" + structured_data(data)
-    hero = '<link rel="preload" as="image" href="/screens/today.webp" fetchpriority="high">'
+    hero = '<link rel="preload" as="image" href="/screens/today-low.webp" fetchpriority="high">'
     render("home", lang, strings["home_title"], description, body, head=hero)
 
 
