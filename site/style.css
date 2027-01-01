@@ -315,6 +315,13 @@ h2 {
   text-wrap: pretty;
 }
 
+/* The everyday moment under a section's answer. */
+.example {
+  margin-top: 16px;
+  font-style: italic;
+  opacity: 0.8;
+}
+
 /* The horizon under the title, the app's signature: here it shows where the visitor's day is now, lit in the sun's
    color up to a small glowing sun at the hour. Only with the script that knows the hour; never decoration. */
 

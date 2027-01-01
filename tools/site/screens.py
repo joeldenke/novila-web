@@ -36,6 +36,13 @@ D = "feature/today/" + REFS + ".today."
 # width in px)
 SCREENS = {
     "today": (D + "TodayScreenKt.TodayScreenPreview.H1400dp.png", PHONE, PHONE_WIDTH),
+    "today-low": (D + "TodayScreenKt.TodayScreenLowEnergyPreview.H1400dp.png", PHONE, PHONE_WIDTH),
+    "experiment-day": (
+        "feature/settings/" + REFS + ".settings.ExperimentsScreenKt.ExperimentRunningSheetPreview.H1100dp.png",
+        PHONE,
+        PHONE_WIDTH,
+    ),
+    "food-log": (N + "NutritionScreenKt.FoodSheetPreview.H1100dp_WITH_BACKGROUND.png", PHONE, PHONE_WIDTH),
     "training": (T + "TrainingScreenKt.TrainingScreenPreview.H1600dp_WITH_BACKGROUND.png", PHONE, PHONE_WIDTH),
     "sleep": (S + "SleepScreenKt.SleepScreenPreview.H1000dp_WITH_BACKGROUND.png", PHONE, PHONE_WIDTH),
     "nutrition": (N + "NutritionScreenKt.NutritionScreenPreview.H1200dp_WITH_BACKGROUND.png", PHONE, PHONE_WIDTH),
